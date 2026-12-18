@@ -1,0 +1,6 @@
+# Документация: в репозитории остаются только README, THIRD_PARTY_NOTICES и лицензия
+*.md
+!README.md
+!THIRD_PARTY_NOTICES.md
+!LICENSE.md
+!LICENSE
