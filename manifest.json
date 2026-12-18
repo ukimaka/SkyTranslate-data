@@ -1,12 +1,12 @@
 {
   "format_version": 1,
-  "data_version": 2026121815,
-  "generated_at": "2026-12-18T15:18:40Z",
+  "data_version": 2026121816,
+  "generated_at": "2026-12-18T15:28:47Z",
   "license": "MIT",
   "note": "Canonical SkyTranslate base. English keys/lore derived from NEU-REPO (MIT).",
   "files": {
     "items_by_category/SkyBlock_stats.csv": "92f36191dc469c52e5a8cd35ac8a8e2c2fe674935455882dadf53f50a880b883",
-    "items_by_category/ability_names.csv": "22360d2daeeade18b2d2837243cab23d408a6ea31402e8acb8116bb4e812ff81",
+    "items_by_category/ability_names.csv": "5e61651d3728f42130601246b6e2ba474d031e62cd3fe69cf04ad3abb3a9e1d0",
     "items_by_category/abiphone.csv": "d98fd137798a86a43ffc5cceaa33186512ef12a425f57bd2ae5d84057e3bd162",
     "items_by_category/accessories.csv": "fdf383c7f9711cea65c699d7d89df7a4df69df0e8a59a651a9988cda41c9b501",
     "items_by_category/animals.csv": "df3202be79584c7458b490b28f3b6e217cf81d371b1213895dd7a76c3f7d8c3a",
