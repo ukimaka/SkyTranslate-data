@@ -1,5 +1,5 @@
 id,base_id,name_en,kind,category,tags,variants,tier,itemid,ru_name,name_status,lore_en,ru_lore,lore_status,wiki_url,source
-ABIPHONE_BASIC,ABIPHONE_BASIC,Abiphone Basic,item,Abiphone,,1,COMMON,minecraft:paper,,NONE,"A device that can be used to contact
+ABIPHONE_BASIC,ABIPHONE_BASIC,Abiphone Basic,item,Abiphone,,1,COMMON,minecraft:paper,,TODO,"A device that can be used to contact
 people! Click NPCs to add them to
 your contacts!
 Features:

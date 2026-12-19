@@ -190,7 +190,7 @@ Gain {3}% more collection items from
 monsters!
 Right-click to add this pet to your pet menu!
 MYTHIC PET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Black_Cat_Pet,neu
-BLAZE;4,BLAZE,[Lvl {LVL}] Blaze,pet,Pets,pet,5,,minecraft:skull,,NONE,"Combat Pet
+BLAZE;4,BLAZE,[Lvl {LVL}] Blaze,pet,Pets,pet,5,,minecraft:skull,Блейз,TRANSLATED,"Combat Pet
 Defense: +{DEFENSE}
 Intelligence: +{INTELLIGENCE}
 Nether Embodiment
