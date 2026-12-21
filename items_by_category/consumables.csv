@@ -639,9 +639,11 @@ COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Great_Spook_Potion,neu
 POTION_HARVEST_HARBINGER;5,POTION_HARVEST_HARBINGER,Harvest Harbinger V Potion,item,Consumables,farming,1,,minecraft:potion,,NONE,"Harvest Harbinger V (25:00)
 Grants +50 Farming Fortune.
 RARE",,TODO,,neu
-POTION_HASTE;4,POTION_HASTE,Haste IV Potion,item,Consumables,mining,4,,minecraft:potion,,NONE,"Haste IV (3:00)
+POTION_HASTE;4,POTION_HASTE,Haste IV Potion,item,Consumables,mining,4,,minecraft:potion,Зелье спешки IV,TRANSLATED,"Haste IV (3:00)
 Grants +200  Mining Speed.
-UNCOMMON",,TODO,,neu
+UNCOMMON","Спешка IV (3:00)
+Даёет +200  Скорости добычи.
+§aНЕОБЫЧНЫЙ§a",TRANSLATED,,neu
 POTION_HEALING;8,POTION_HEALING,Healing VIII Potion,item,Consumables,,8,,minecraft:potion,,NONE,"Healing VIII (0:05)
 Heals for +40 every second.
 EPIC",,TODO,,neu
@@ -786,9 +788,11 @@ This item will vanish from your
 inventory after leaving the Critter
 Safari!
 SPECIAL CAPSULE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Masterful_Critter_Capsule,neu
-POTION_MINING_XP_BOOST;3,POTION_MINING_XP_BOOST,Mining XP Boost III Potion,item,Consumables,mining,3,,minecraft:potion,,NONE,"Mining XP Boost III (36:00)
+POTION_MINING_XP_BOOST;3,POTION_MINING_XP_BOOST,Mining XP Boost III Potion,item,Consumables,mining,3,,minecraft:potion,Зелье бонуса к опыту шахтёрства III,TRANSLATED,"Mining XP Boost III (36:00)
 Grants +20☯ Mining Wisdom.
-UNCOMMON",,TODO,,neu
+UNCOMMON","Бонус к опыту шахтёрства III (36:00)
+Даёт +20☯ обучаемости шахтёрству.
+UNCOMMON",TRANSLATED,,neu
 MINNOW_BAIT,MINNOW_BAIT,Basic Bait,item,Consumables,fishing,1,,minecraft:paper,,NONE,"Fishing Bait
 Consumes on Catch
 Grants +25 Fishing Speed.
@@ -827,9 +831,11 @@ Current Bonus: +0 Health
 Right-click to open!
 Works while in Accessory Bag!
 UNCOMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/New_Year_Cake_Bag,neu
-POTION_NIGHT_VISION;2,POTION_NIGHT_VISION,Night Vision II Potion,item,Consumables,,2,,minecraft:potion,,NONE,"Night Vision II (3:00)
+POTION_NIGHT_VISION;2,POTION_NIGHT_VISION,Night Vision II Potion,item,Consumables,,2,,minecraft:potion,Зелье ночного зрения II,TRANSLATED,"Night Vision II (3:00)
 Grants greater visibility at night.
-COMMON",,TODO,,neu
+COMMON","Ночное зрение II (3:00)
+Улучшает способность игрока видеть в темноте или под водой
+COMMON",TRANSLATED,,neu
 EPOCH_CAKE_GRAY,EPOCH_CAKE_GRAY,Not-a-lie Century Cake,item,Consumables,,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
 Furniture can be placed on your
 world. Some furniture is interactable
@@ -845,7 +851,7 @@ a boost of 10,000 Exp!
 Right-click on your summoned pet to
 feed it!
 COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Pet_Cake,neu
-POTION_PET_LUCK;4,POTION_PET_LUCK,Pet Luck IV Potion,item,Consumables,pet,4,,minecraft:potion,,NONE,"Pet Luck IV (3:00)
+POTION_PET_LUCK;4,POTION_PET_LUCK,Pet Luck IV Potion,item,Consumables,pet,4,,minecraft:potion,LEGACY,TRANSLATED,"Pet Luck IV (3:00)
 Gain +20% chance to find pets and
 craft higher tier pets.
 UNCOMMON",,TODO,,neu
@@ -864,9 +870,11 @@ attract a certain carrot-craving
 Visitor.
 Right-click to consume!
 LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Poignant_Carrot_Bait,neu
-POTION_POISON;4,POTION_POISON,Poison IV Potion,item,Consumables,,4,,minecraft:potion,,NONE,"Poison IV (3:00)
+POTION_POISON;4,POTION_POISON,Poison IV Potion,item,Consumables,,4,,minecraft:potion,Зелье отравления IV,TRANSLATED,"Poison IV (3:00)
 Deals 60 damage per second.
-UNCOMMON",,TODO,,neu
+UNCOMMON","Отравление IV (3:00)
+Наносит 60 урона в секунду.
+UNCOMMON",TRANSLATED,,neu
 EPOCH_CAKE_YELLOW,EPOCH_CAKE_YELLOW,Potato-Style Century Cake,item,Consumables,,1,UNCOMMON,minecraft:skull,,NONE,"Furniture
 Furniture can be placed on your
 world. Some furniture is interactable
@@ -876,10 +884,12 @@ of cake! Eating this cake grants
 +10 Speed for 48 hours.
 Obtained in Year 500.
 UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Potato-Style_Century_Cake,neu
-POTION_RABBIT;6,POTION_RABBIT,Rabbit VI Potion,item,Consumables,,6,,minecraft:potion,,NONE,"Rabbit VI (3:00)
+POTION_RABBIT;6,POTION_RABBIT,Rabbit VI Potion,item,Consumables,,6,,minecraft:potion,Зелье прыгучести VI,TRANSLATED,"Rabbit VI (3:00)
 Grants Jump Boost III and +60 
 Speed.
-RARE",,TODO,,neu
+RARE","Прыгучесть VI (3:00)
+Даёт эффект прыгучести III уровня и +60  скорости
+RARE",TRANSLATED,,neu
 RANDOM_CENTURY_CAKE_PACK,RANDOM_CENTURY_CAKE_PACK,Random Century Cake Bundle,item,Consumables,,1,LEGENDARY,minecraft:skull,,NONE,"Consumable
 Consume to unwrap a randomized
 assortment of 5 Century Cakes.

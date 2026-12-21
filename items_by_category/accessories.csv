@@ -257,7 +257,7 @@ followers you've slain.
 Your kills: 0/25
 Works while in Accessory Bag!
 COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beastmaster_Crest,neu
-BEASTSLAYERS_CODEX,BEASTSLAYERS_CODEX,Beastslayer's Codex,item,Accessories,slayer,1,COMMON,minecraft:paper,,NONE,"Strength: +1
+BEASTSLAYERS_CODEX,BEASTSLAYERS_CODEX,Beastslayer's Codex,item,Accessories,slayer,1,COMMON,minecraft:paper,Кодекс охотника на зверей,TRANSLATED,"Strength: +1
 Accessory Power: +3
 The rarity and stats of this
 accessory increases every 50
@@ -268,7 +268,13 @@ conquered... and those still waiting to
 meet you.”
 * Soulbound *
 Works while in Accessory Bag!
-COMMON ACCESSORY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Beastslayer%27s_Codex,neu
+COMMON ACCESSORY","Strength: +1
+Accessory Power: +3
+Редкость и характеристики этого аксессуара увеличиваются каждые 50 уровней бестиария!
+""На этих страницах хранится память о существах, которых тебе удалось повергнуть... и о тех, кто ещё ждёт встречи с тобой.""
+* Soulbound *
+Работает пока находится в мешочке для аксессуаров!
+COMMON ACCESSORY",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Beastslayer%27s_Codex,neu
 BIG_BRAIN_TALISMAN,BIG_BRAIN_TALISMAN,Big Brain Talisman,item,Accessories,rift,1,COMMON,minecraft:skull,,NONE,"Intelligence: +1
 * Soulbound *
 X Rift-Transferable X

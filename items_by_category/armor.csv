@@ -391,7 +391,7 @@ Bonus Pest Chance: +16.5%
 This item can be reforged!
 ❣ Requires Garden Level 5.
 UNCOMMON LEGGINGS",,TODO,https://hypixelskyblock.minecraft.wiki/w/Biohazard_Leggings,neu
-BLAZE_BOOTS,BLAZE_BOOTS,Blaze Boots,item,Armor,"fishing,mining",1,EPIC,minecraft:leather_boots,,NONE,"Defense: +80
+BLAZE_BOOTS,BLAZE_BOOTS,Blaze Boots,item,Armor,"fishing,mining",1,EPIC,minecraft:leather_boots,Ботинки ифрита,TRANSLATED,"Defense: +80
 Strength: +30
 Speed: +2
 Gemstones: []
@@ -403,8 +403,20 @@ Blaze Rod Collection: 0
 +100 per 5,000 rods
 This item can be reforged!
 ❣ Requires Combat Skill 22.
-EPIC BOOTS",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blaze_Boots,neu
-BLAZE_HELMET,BLAZE_HELMET,Blaze Helmet,item,Armor,"fishing,mining",1,EPIC,minecraft:skull,,NONE,"Defense: +90
+EPIC BOOTS","Defense: +80
+Strength: +30
+Speed: +2
+Gemstones: []
+Full Set Bonus: Blazing Aura (0/4)
+Каждую секунду наносит урон мобам в радиусе 5 блоков
+в размере 3% от их максимального ❤ здоровья.
+Максимум 500 урона/сек.
+Коллекция огненных стержней: 0
++100 за 5,000 стержней
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC BOOTS",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Blaze_Boots,neu
+BLAZE_HELMET,BLAZE_HELMET,Blaze Helmet,item,Armor,"fishing,mining",1,EPIC,minecraft:skull,Шлем ифрита,TRANSLATED,"Defense: +90
 Strength: +30
 Speed: +2
 Gemstones: []
@@ -416,8 +428,20 @@ Blaze Rod Collection: 0
 +100 per 5,000 rods
 This item can be reforged!
 ❣ Requires Combat Skill 22.
-EPIC HELMET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blaze_Helmet,neu
-BLAZE_LEGGINGS,BLAZE_LEGGINGS,Blaze Leggings,item,Armor,"fishing,mining",1,EPIC,minecraft:leather_leggings,,NONE,"Defense: +130
+EPIC HELMET","Defense: +90
+Strength: +30
+Speed: +2
+Gemstones: []
+Full Set Bonus: Blazing Aura (0/4)
+Каждую секунду наносит урон мобам в радиусе 5 блоков
+в размере 3% от их максимального ❤ здоровья.
+Максимум 500 урона/сек.
+Коллекция огненных стержней: 0
++100 за 5,000 стержней
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC HELMET",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Blaze_Helmet,neu
+BLAZE_LEGGINGS,BLAZE_LEGGINGS,Blaze Leggings,item,Armor,"fishing,mining",1,EPIC,minecraft:leather_leggings,Поножи ифрита,TRANSLATED,"Defense: +130
 Strength: +30
 Speed: +2
 Gemstones: []
@@ -429,7 +453,19 @@ Blaze Rod Collection: 0
 +100 per 5,000 rods
 This item can be reforged!
 ❣ Requires Combat Skill 22.
-EPIC LEGGINGS",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blaze_Leggings,neu
+EPIC LEGGINGS","Defense: +130
+Strength: +30
+Speed: +2
+Gemstones: []
+Full Set Bonus: Blazing Aura (0/4)
+Каждую секунду наносит урон мобам в радиусе 5 блоков
+в размере 3% от их максимального ❤ здоровья.
+Максимум 500 урона/сек.
+Коллекция огненных стержней: 0
++100 за 5,000 стержней
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC LEGGINGS",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Blaze_Leggings,neu
 DIVAN_BOOTS,DIVAN_BOOTS,Boots of Divan,item,Armor,mining,1,LEGENDARY,minecraft:golden_boots,,NONE,"Health: +80
 Defense: +110
 Mining Speed: +80

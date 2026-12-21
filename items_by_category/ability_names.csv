@@ -43,7 +43,7 @@ Big Pull,Сильное притяжение ,MOODY_GRAPPLESHOT,1,Ability: Big P
 Bingo Blast,Бинго-банго-бах!,BINGO_BLASTER,1,Ability: Bingo Blast  RIGHT CLICK
 Bird Discourse,Птичий базар,PARROT;4,1,Bird Discourse
 Black Hole,Чёрная дыра,LARGE_POCKET_BLACK_HOLE;MEDIUM_POCKET_BLACK_HOLE;SMALL_POCKET_BLACK_HOLE,3,Ability: Black Hole  RIGHT CLICK
-Blaze Slayer,Убийца блейзов,DROPLET_WISP;1;FROST_WISP;2;GLACIAL_WISP;3;SUBZERO_WISP;4,4,Blaze Slayer
+Blaze Slayer,Убийца ифритов,DROPLET_WISP;1;FROST_WISP;2;GLACIAL_WISP;3;SUBZERO_WISP;4,4,Blaze Slayer
 Blazing Palisade,Огненный заслон,BLAZE_BELT;VANQUISHED_BLAZE_BELT,2,Ability: Blazing Palisade
 Blazing Restoration,Огненное восстановление,GHAST_CLOAK;VANQUISHED_GHAST_CLOAK,2,Ability: Blazing Restoration
 Blessing from the Dark,Благословение тьмы,MEDIUM_POCKET_BLACK_HOLE,1,Ability: Blessing from the Dark
@@ -414,7 +414,7 @@ Overheal,Избыток сил,SHEEP;2;SHEEP;3;SHEEP;4,3,Overheal
 Overindulgence,Ненасытность,CROWN_OF_AVARICE;CROWN_OF_AVARICE_CELEBRATION,2,Ability: Overindulgence
 Pack Leader,Вожак стаи,WOLF;2;WOLF;3;WOLF;4,3,Pack Leader
 Pack Mentality,Стайный инстинкт,POOCH_SWORD,1,Ability: Pack Mentality
-Pack Slayer,Истребитель стаи,HOUND;4,1,Pack Slayer
+Pack Slayer,Охотник на стаю,HOUND;4,1,Pack Slayer
 Park Enjoyer,Любитель парка,JUNGLE_AXE,1,Ability: Park Enjoyer
 Park Enthusiast,Знаток Парка,TREECAPITATOR_AXE,1,Ability: Park Enthusiast
 Parley,Переговоры,ASPECT_OF_THE_JERRY;ASPECT_OF_THE_JERRY_SIGNATURE,2,Ability: Parley  RIGHT CLICK
@@ -426,7 +426,7 @@ Pest Friends,Друзья-вредители,SLUG;3;SLUG;4,2,Pest Friends
 Pest Tracker,Поиск вредителей,INFINI_VACUUM;INFINI_VACUUM_HOOVERIUS;SKYMART_HYPER_VACUUM;SKYMART_TURBO_VACUUM;SKYMART_VACUUM,5,Ability: Pest Tracker  LEFT CLICK
 Petal Barrage,Шквал лепестков,BOUQUET_OF_LIES,1,Ability: Petal Barrage  RIGHT CLICK
 Phwomp,Пфу!,CARNIVAL_DART_TUBE,1,Ability: Phwomp  RIGHT CLICK
-Piece Bonus: Blaze Consumer,Бонус части: Блейзоед,VANQUISHED_BLAZE_BELT,1,Piece Bonus: Blaze Consumer
+Piece Bonus: Blaze Consumer,Бонус части: Ифритоед,VANQUISHED_BLAZE_BELT,1,Piece Bonus: Blaze Consumer
 Piece Bonus: Bloodrush,Бонус части: Кровавый выпад,SHADOW_ASSASSIN_CLOAK;STARRED_SHADOW_ASSASSIN_CLOAK,2,Piece Bonus: Bloodrush
 Piece Bonus: Enderman Bulwark,Бонус части: Оплот против эндерменов,FINAL_DESTINATION_BOOTS;FINAL_DESTINATION_CHESTPLATE;FINAL_DESTINATION_HELMET;FINAL_DESTINATION_LEGGINGS,4,Piece Bonus: Enderman Bulwark
 Piece Bonus: Florist,Бонус части: Садовник,BLOSSOM_BELT;BLOSSOM_BRACELET;BLOSSOM_CLOAK;BLOSSOM_NECKLACE,4,Piece Bonus: Florist
@@ -615,7 +615,7 @@ Turtle Tactics,Тактика черепахи,TURTLE;3;TURTLE;4,2,Turtle Tactic
 Tusk Luck,Клыкастая удача,MAMMOTH;4,1,Tusk Luck
 Typo,Опечатка,SPELLING_STICK,1,Ability: Typo
 Tyrant,Тиран,TYRANNOSAURUS;4,1,Tyrant
-Undead Slayer,Убийца нежити,GHOUL;3;GHOUL;4,2,Undead Slayer
+Undead Slayer,Охотник на нежить,GHOUL;3;GHOUL;4,2,Undead Slayer
 Unflippable,Неопрокидываемый,TURTLE;4,1,Unflippable
 Unyielding,Несгибаемый,ANKYLOSAURUS;4,1,Unyielding
 Vacuum HOLD,Пылесосить (УДЕРЖИВАТЬ),INFINI_VACUUM;INFINI_VACUUM_HOOVERIUS;SKYMART_HYPER_VACUUM;SKYMART_TURBO_VACUUM;SKYMART_VACUUM;TURBOMAX_VACUUM,6,Ability: Vacuum  HOLD RIGHT CLICK

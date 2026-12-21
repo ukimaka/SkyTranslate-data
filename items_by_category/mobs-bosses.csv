@@ -94,8 +94,9 @@ BIRRIES_MONSTER,BIRRIES_MONSTER,Birries (Monster),mob,Mobs/Bosses,,1,,minecraft:
 BLADESOUL_MINIBOSS,BLADESOUL_MINIBOSS,Bladesoul (Miniboss),mob,Mobs/Bosses,,1,,minecraft:skull,,TODO,"They also call themselves ""the
 Twins"".
 ❤ Health: 50,000,000",,TODO,https://hypixelskyblock.minecraft.wiki/w/Bladesoul,neu
-BLAZE_MONSTER,BLAZE_MONSTER,Blaze (Monster),mob,Mobs/Bosses,,1,,minecraft:skull,,TODO,"They started the fire.
-❤ Health: 700,000",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blaze,neu
+BLAZE_MONSTER,BLAZE_MONSTER,Blaze (Monster),mob,Mobs/Bosses,,1,,minecraft:skull,Ифрит,TRANSLATED,"They started the fire.
+❤ Health: 700,000","Это они развели огонь.
+❤ Health: 700,000",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Blaze,neu
 BLUE_JAY_MONSTER,BLUE_JAY_MONSTER,Blue Jay (Monster),mob,Mobs/Bosses,,1,,minecraft:skull,,TODO,"Mob Types:  Airborne,  Timid,  Critter
 High up in the sky, and your
 problems seem so far away.

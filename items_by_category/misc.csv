@@ -3666,7 +3666,7 @@ health true damage to all enemies in
 a 20 block radius.
 SPECIAL DEPLOYABLE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Miniature_Nuke,neu
 MINING_CORE,MINING_CORE,Mining Core,item,Misc,,1,,FIREWORK_CHARGE,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Mining_Core,api
-MINING_ISLAND,MINING_ISLAND,Mining Island,item,Misc,,1,,SKULL_ITEM,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Mining_Island,api
+MINING_ISLAND,MINING_ISLAND,Mining Island,item,Misc,,1,,SKULL_ITEM,Шахтёрский остров,TRANSLATED,,,,https://hypixelskyblock.minecraft.wiki/w/Mining_Island,api
 MIXED_MITE_GEL,MIXED_MITE_GEL,Mixed Mite Gel,item,Misc,pet,1,MYTHIC,minecraft:dye,,NONE,"Use at Kat to upgrade Endermite
 Pets to Mythic rarity.
 Powerful substance combined from
@@ -5488,13 +5488,16 @@ This exclusive Halloween cosmetic
 can be placed on your island or
 traded.
 EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skull_Vase,neu
-SLAYER_ENERGY_DRINK,SLAYER_ENERGY_DRINK,Slayer© Energy Drink,item,Misc,slayer,1,COMMON,minecraft:skull,,NONE,"Basic Brew
+SLAYER_ENERGY_DRINK,SLAYER_ENERGY_DRINK,Slayer© Energy Drink,item,Misc,slayer,1,COMMON,minecraft:skull,Энергетик «Охотник©»,TRANSLATED,"Basic Brew
 Use this item in place of an
 Awkward Potion for certain
 potions.
 Adds +10 Magic Find to Critical
 potions.
-RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Slayer%C2%A9_Energy_Drink,neu
+RARE","Основа для зелья
+Используйте этот предмет вместо мутного зелья при зельеварении
+Добавляет +10 магического везения к зельям критического урона
+RARE",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Slayer%C2%A9_Energy_Drink,neu
 SLED,SLED,Sled,item,Misc,,1,RARE,minecraft:skull,,NONE,"Furniture
 Holiday Cosmetic
 This exclusive Holiday cosmetic can

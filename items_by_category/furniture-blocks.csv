@@ -314,7 +314,7 @@ PUMPKIN_BOMB,PUMPKIN_BOMB,Blast o' Lantern,item,Furniture & Blocks,event,1,RARE,
 to Spooky enemies and 3,021 damage
 against non-scary enemies!
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blast_o%27_Lantern,neu
-BLAZE_CHESTPLATE,BLAZE_CHESTPLATE,Blaze Chestplate,item,Furniture & Blocks,"fishing,mining",1,EPIC,minecraft:leather_chestplate,,NONE,"Defense: +165
+BLAZE_CHESTPLATE,BLAZE_CHESTPLATE,Blaze Chestplate,item,Furniture & Blocks,"fishing,mining",1,EPIC,minecraft:leather_chestplate,Нагрудник ифрита,TRANSLATED,"Defense: +165
 Strength: +30
 Speed: +2
 Gemstones: []
@@ -326,7 +326,19 @@ Blaze Rod Collection: 0
 +100 per 5,000 rods
 This item can be reforged!
 ❣ Requires Combat Skill 22.
-EPIC CHESTPLATE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blaze_Chestplate,neu
+EPIC CHESTPLATE","Defense: +165
+Strength: +30
+Speed: +2
+Gemstones: []
+Full Set Bonus: Blazing Aura (0/4)
+Каждую секунду наносит урон мобам в радиусе 5 блоков
+в размере 3% от их максимального ❤ здоровья.
+Максимум 500 урона/сек.
+Коллекция огненных стержней: 0
++100 за 5,000 стержней
+This item can be reforged!
+❣ Requires Combat Skill 22.
+EPIC CHESTPLATE",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Blaze_Chestplate,neu
 COAL_BLOCK,COAL_BLOCK,Block of Coal,item,Furniture & Blocks,minion,1,,minecraft:coal_block,,NONE,"Minion Fuel
 Increases the speed of
 your minion by 5% for 5

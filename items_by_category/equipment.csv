@@ -180,7 +180,7 @@ Right-click to equip!
 This item can be reforged!
 * Soulbound *
 LEGENDARY BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Black_Belt,neu
-BLAZE_BELT,BLAZE_BELT,Blaze Belt,item,Equipment,,1,RARE,minecraft:paper,,NONE,"Defense: +7
+BLAZE_BELT,BLAZE_BELT,Blaze Belt,item,Equipment,,1,RARE,minecraft:paper,Пояс ифрита,TRANSLATED,"Defense: +7
 Strength: +7
 Ability: Blazing Palisade
 Gain a 10% chance to reflect
@@ -188,7 +188,15 @@ Fireballs.
 Right-click to equip!
 This item can be reforged!
 ❣ Requires Combat Skill 22.
-RARE BELT",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blaze_Belt,neu
+RARE BELT","Defense: +7
+Strength: +7
+Ability: Blazing Palisade
+Даёт 10% шанс отразить
+огненный шар
+Right-click to equip!
+This item can be reforged!
+❣ Requires Combat Skill 22.
+RARE BELT",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Blaze_Belt,neu
 BLOSSOM_BELT,BLOSSOM_BELT,Blossom Belt,item,Equipment,farming,1,EPIC,minecraft:paper,,NONE,"Health: +15
 Farming Fortune: +7
 Piece Bonus: Florist

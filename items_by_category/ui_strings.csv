@@ -1,0 +1,161 @@
+en,ru,status,note
+Stats & Equipment,Характеристики и снаряжение,TRANSLATED,заголовок окна/категории
+Mining Stats,Характеристики шахтёрства,TRANSLATED,заголовок окна/категории
+Farming Stats,Характеристики фермерства,TRANSLATED,заголовок окна/категории
+Foraging Stats,Характеристики лесоруба,TRANSLATED,заголовок окна/категории
+Fishing Stats,Характеристики рыболовства,TRANSLATED,заголовок окна/категории
+Miscellaneous Stats,Прочие характеристики,Прочие характеристики,заголовок окна/категории
+Wisdom Stats,Характеристики обучаемости,,заголовок окна/категории
+Hunting Stats,Характеристики охоты,,заголовок окна/категории
+Combat Stats,Боевые характеристики,,заголовок окна/категории
+Gathering Stats,legacy,,заголовок окна/категории
+SkyBlock Menu,,,заголовок окна/категории
+Bank,,,заголовок окна/категории
+Election,,,заголовок окна/категории
+Mayor Cole,,,заголовок окна/категории
+Minister Aatrox,,,заголовок окна/категории
+Special Bazaar,,,заголовок окна/категории
+Combat Skill,,,заголовок окна/категории
+Fishing Skill,,,заголовок окна/категории
+Taming Skill,,,заголовок окна/категории
+Wolf Slayer LVL Rewards,,,заголовок окна/категории
+Zombie Slayer LVL Rewards,,,заголовок окна/категории
+Stats Tuning Slot,,,заголовок окна/категории
+Profile Management,,,заголовок окна/категории
+Your Bags,Твои мешочки,TRANSLATED,мешочки: заголовок окна/категории
+Recipe Book,,,заголовок окна/категории
+Collections,,,заголовок окна/категории
+Farming Collections,,,заголовок окна/категории
+Loadouts,,,заголовок окна/категории
+Pets,,,заголовок окна/категории
+Storage,,,заголовок окна/категории
+"View your equipment, stats, achievements, and more!",,,SkyBlock Menu → Stats & Equipment
+and more...,,,хвост списка статов
+Also accessible via /stats,,,подсказка команды
+"Stats that influence what you can break, how quickly you can break it, and how many drops you receive when mining.",,,описание Mining Stats
+Stats that influence how many drops you receive and how many pests spawn when farming.,,,описание Farming Stats
+Stats that augment various aspects of your gameplay.,,,описание Miscellaneous Stats
+Stats that influence how much Skill XP you gain.,,,описание Wisdom Stats
+Stats that influence how quickly you hunt mobs and how many shards you get for doing so.,,,описание Hunting Stats
+Click for details!,,,подсказка-действие
+Rewards:,,,раздел наград Slayer/Skill
+UNLOCKED,,,метка открытого уровня
+Stats:,,,заголовок блока статов
+Right-Click to preview item!,,,подсказка-действие
+Right-Click to preview items!,,,подсказка-действие
+Right-click to manage!,,,подсказка-действие
+Left-click to call!,,,подсказка-действие
+Right-click to open!,,,подсказка-действие
+Shift Right-click to move all!,,,подсказка-действие
+Right-click to view rarity scaling!,,,подсказка-действие
+Click to claim all!,,,подсказка-действие
+Click to clear!,,,подсказка-действие
+Click to open account!,,,подсказка-действие
+Click to pick location!,,,подсказка-действие
+Click to rename!,,,подсказка-действие
+Click to select!,,,подсказка-действие
+Click to start a session!,,,подсказка-действие
+Click to switch!,,,подсказка-действие
+Click to switch sort!,,,подсказка-действие
+Click to trade!,,,подсказка-действие
+Click to view achievements!,,,подсказка-действие
+Click to view boss!,,,подсказка-действие
+Click to view drops!,,,подсказка-действие
+Click to view levels!,,,подсказка-действие
+Click to view recipe!,,,подсказка-действие
+Click to view rewards!,,,подсказка-действие
+Click to view unlocked emblems!,,,подсказка-действие
+Also accessible via /bags,Также доступно через /bags,TRANSLATED,мешочки: подсказка команды
+Also accessible via /calendar,,,подсказка команды
+Also accessible via /collection.,,,подсказка команды
+Also accessible via /loadouts,,,подсказка команды
+Also accessible via /pets.,,,подсказка команды
+Also accessible via /profiles,,,подсказка команды
+Also accessible via /recipes.,,,подсказка команды
+Also accessible via /rodparts,,,подсказка команды
+Also accessible via /scg,,,подсказка команды
+Also accessible via /storage,,,подсказка команды
+Also accessible via /warp,,,подсказка команды
+Also accessible via {0},Также доступно через {0},TRANSLATED,шаблон: {0} — команда
+Click to vote for {0}!,,,шаблон: {0} подставляется из строки
+Amount: {0},,,шаблон: {0} подставляется из строки
+Price: {0} Coins,,,шаблон: {0} подставляется из строки
+Bazaar Buy Price: {0} Coins,,,шаблон: {0} подставляется из строки
+Bazaar Sell Price: {0} Coins,,,шаблон: {0} подставляется из строки
+Balance: {0},,,шаблон: {0} подставляется из строки
+Cost: {0} Gems,,,шаблон: {0} подставляется из строки
+Multiple sacks sum their capacity!,Вместимость нескольких мешочков суммируется!,TRANSLATED,мешочки: общая строка (точное совпадение)
+Right Click to open!,"ПКМ, чтобы открыть!",TRANSLATED,мешочки: подсказка (пробел и заглавная C; не путать с Right-click to open!)
+Capacity: {0} of each item,Вместимость: {0} шт. каждого предмета,TRANSLATED,"мешочки: шаблон; {0} — число из игры (20,160 / 6,720 / 2,240 / 640 / 1,024 / 256 / 64), формат числа не меняется"
+Items you pickup go directly into your sacks.,Подбираемые предметы попадают прямо в мешочки.,TRANSLATED,мешочки: часть шаблона (хвост первого абзаца)
+Capacity: {0} of each gemstone type,Вместимость: {0} шт. каждого типа самоцветов,TRANSLATED,мешочки
+Capacity: {0} of each rune tier,Вместимость: {0} шт. каждого уровня рун,TRANSLATED,мешочки
+Capacity: {0} per trophy,Вместимость: {0} за трофей,TRANSLATED,мешочки
+Sacks sum their capacity.,Вместимость мешочков суммируется.,TRANSLATED,мешочки
+Right Click to open sack!,"ПКМ, чтобы открыть мешочек!",TRANSLATED,мешочки
+❣ Requires Novice Frog Collector.,❣ Требуется: Новичок-собиратель лягушек.,TRANSLATED,мешочки
+❣ Requires Adept Frog Collector.,❣ Требуется: Адепт-собиратель лягушек.,TRANSLATED,мешочки
+Holds various items obtained from Farming! Items you pickup go directly into your sacks.,"Вмещает предметы, добываемые при фермерстве! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds various items obtained from Combat! Items you pickup go directly into your sacks.,"Вмещает предметы, добываемые при сражениях! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds various items obtained from Fishing! Items you pickup go directly into your sacks.,"Вмещает предметы, добываемые при рыбалке! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds various items obtained from Foraging! Items you pickup go directly into your sacks.,"Вмещает предметы, добываемые при рубке леса! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds various items obtained from Husbandry! Items you pickup go directly into your sacks.,"Вмещает предметы, добываемые при забое животных! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds various items obtained from Mining! Items you pickup go directly into your sacks.,"Вмещает предметы, добываемые при шахтёрстве! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds items commonly found in the Crystal Hollows! Items you pickup go directly into your sacks.,"Вмещает предметы, встречающиеся в Кристальных недрах! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds items commonly found in The Catacombs! Items you pickup go directly into your sacks.,"Вмещает предметы, встречающиеся в Катакомбах! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds items commonly found in the Dwarven Mines! Items you pickup go directly into your sacks.,"Вмещает предметы, встречающиеся в шахтах дворфов! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds items commonly found in various Events! Items you pickup go directly into your sacks.,"Вмещает предметы, встречающиеся во время различных событий! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds most commonly found Flowers! Items you pickup go directly into your sacks.,Вмещает самые распространённые цветы! Подбираемые предметы попадают прямо в мешочки.,TRANSLATED,мешочки
+Holds items commonly found in the Garden! Items you pickup go directly into your sacks.,"Вмещает предметы, встречающиеся в саду! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds various Baits for Fishing! Items you pickup go directly into your sacks.,Вмещает наживки для рыбалки! Подбираемые предметы попадают прямо в мешочки.,TRANSLATED,мешочки
+Holds items commonly found on The End! Items you pickup go directly into your sacks.,"Вмещает предметы, встречающиеся в Крае! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds various enchanted items obtained from Farming! Items you pickup go directly into your sacks.,"Вмещает зачарованные предметы, добываемые при фермерстве! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds various enchanted items obtained from Combat! Items you pickup go directly into your sacks.,"Вмещает зачарованные предметы, добываемые при сражениях! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds various enchanted items obtained from Fishing! Items you pickup go directly into your sacks.,"Вмещает зачарованные предметы, добываемые при рыбалке! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds various enchanted items obtained from Foraging! Items you pickup go directly into your sacks.,"Вмещает зачарованные предметы, добываемые при рубке леса! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds various enchanted items obtained from Husbandry! Items you pickup go directly into your sacks.,"Вмещает зачарованные предметы, добываемые при забое животных! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds various enchanted items obtained from Mining! Items you pickup go directly into your sacks.,"Вмещает зачарованные предметы, добываемые при шахтёрстве! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds Gemstones of all types and tiers! Items you pickup go directly into your sacks.,Вмещает самоцветы всех типов и редкостей! Подбираемые предметы попадают прямо в мешочки.,TRANSLATED,мешочки
+Holds Lava Fishing items commonly found in the Crimson Isle! Items you pickup go directly into your sacks.,"Вмещает добычу с лавовой рыбалки, встречающуюся на Crimson Isle! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds Mutations found in the Greenhouse! Items you pickup go directly into your sacks.,"Вмещает мутации, встречающиеся в Теплице! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds items commonly found on the Crimson Isle! Items you pickup go directly into your sacks.,"Вмещает предметы, встречающиеся на Crimson Isle! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds items commonly dropped by Slayers! Items you pickup go directly into your sacks.,"Вмещает предметы, часто выпадающие с целей Охотника! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds most commonly dropped Runes and their tiers! Items you pickup go directly into your sacks,Вмещает самые распространённые руны и их уровни! Подбираемые предметы попадают прямо в мешочки.,TRANSLATED,мешочки
+Holds items commonly found during the Spooky Festival! Items you pickup go directly into your sacks.,"Вмещает предметы, встречающиеся во время Фестиваля страха! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds Vinyls dropped by  Pests! Items you pickup go directly into your sacks.,"Вмещает пластинки, выпадающие с  вредителей! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds items commonly found on Jerry's Workshop! Items you pickup go directly into your sacks.,"Вмещает предметы, встречающиеся в Мастерской Джерри! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Holds items found during the Year of the Witch! Items you pickup go directly into your sacks.,"Вмещает предметы, встречающиеся во время Года ведьмы! Подбираемые предметы попадают прямо в мешочки.",TRANSLATED,мешочки
+Trophy Fish pickups of BRONZE quality go directly into your sacks.,Трофейные рыбы БРОНЗОВОГО качества попадают прямо в твои мешочки.,TRANSLATED,мешочки
+Trophy Frog pickups of BRONZE quality go directly into your sacks.,Трофейные лягушки БРОНЗОВОГО качества попадают прямо в твои мешочки.,TRANSLATED,мешочки
+Trophy Fish pickups of SILVER quality go directly into your sacks.,Трофейные рыбы СЕРЕБРЯНОГО качества попадают прямо в твои мешочки.,TRANSLATED,мешочки
+Trophy Frog pickups of SILVER quality go directly into your sacks.,Трофейные лягушки СЕРЕБРЯНОГО качества попадают прямо в твои мешочки.,TRANSLATED,мешочки
+Trophy Fish pickups of GOLD quality go directly into your sacks.,Трофейные рыбы ЗОЛОТОГО качества попадают прямо в твои мешочки.,TRANSLATED,мешочки
+Trophy Frog pickups of GOLD quality go directly into your sacks.,Трофейные лягушки ЗОЛОТОГО качества попадают прямо в твои мешочки.,TRANSLATED,мешочки
+Trophy Fish pickups of DIAMOND quality go directly into your sacks.,Трофейные рыбы АЛМАЗНОГО качества попадают прямо в твои мешочки.,TRANSLATED,мешочки
+Trophy Frog pickups of DIAMOND quality go directly into your sacks.,Трофейные лягушки АЛМАЗНОГО качества попадают прямо в твои мешочки.,TRANSLATED,мешочки
+❣ Requires Novice Frog Collector. * Soulbound *,"❣ Требуется: Новичок-собиратель лягушек.
+* Привязан к душе *",TRANSLATED,мешочки
+❣ Requires Adept Frog Collector. * Soulbound *,"❣ Требуется: Адепт-собиратель лягушек.
+* Привязан к душе *",TRANSLATED,мешочки
+Different bags allow you to store many different items inside!,Мешочки позволяют хранить множество различных предметов!,TRANSLATED,мешочки: описание Your Bags
+Click to open!,"Нажми, чтобы открыть!",TRANSLATED,мешочки: подсказка-действие
+Sack of Sacks,Мешочек с мешочками,TRANSLATED,мешочки: заголовок
+A sack which contains other sacks. Sackception!,"Мешочек, который хранит в себе другие мешочки. Мешочковая матрёшка!",TRANSLATED,мешочки: описание Sack of Sacks
+A sack which contains other sacks. Sockception!,"Мешочек, который хранит в себе другие мешочки. Мешочковая матрёшка!",TRANSLATED,мешочки: вариант написания Sackception/Sockception
+Also accessible via /sacks,Также доступно через /sacks,TRANSLATED,мешочки: подсказка команды
+Potion Bag,Мешочек для зелий,TRANSLATED,мешочки: заголовок
+A handy bag for holding your Potions in.,Удобный мешочек для хранения твоих зелий.,TRANSLATED,мешочки: описание Potion Bag
+Also accessible via /potionbag,Также доступно через /potionbag,TRANSLATED,мешочки: подсказка команды
+Quiver,Колчан,TRANSLATED,мешочки: заголовок
+A masterfully crafted Quiver which holds any kind of projectile you can think of!,"Искусно сделанный колчан, который вмещает любые снаряды, какие только можно вообразить!",TRANSLATED,мешочки: описание Quiver
+Also accessible via /quiver,Также доступно через /quiver,TRANSLATED,мешочки: подсказка команды
+Accessory Bag,Мешочек для аксессуаров,TRANSLATED,мешочки: заголовок
+"A special bag which can hold Talismans, Rings, Artifacts, and Orbs within it. All will still work while in this bag!","Особый мешочек, в котором можно хранить талисманы, кольца, артефакты и сферы. Все они продолжают работать, находясь в этом мешочке!",TRANSLATED,мешочки: описание Accessory Bag
+Accessory Power: {0},Сила аксессуаров: {0},TRANSLATED,мешочки: Accessory Bag; {0} — число
+Also accessible via /accessorybag,Также доступно через /accessorybag,TRANSLATED,мешочки: подсказка команды
+Time Pocket,Карман времени,TRANSLATED,мешочки: заголовок
+A bag which holds items that evolve over time. Time flows twice as fast in here!,"Мешочек для предметов, которые улучшаются со временем. Время здесь течёт вдвое быстрее!",TRANSLATED,мешочки: описание Time Pocket
+Also accessible via /timepocket,Также доступно через /timepocket,TRANSLATED,мешочки: подсказка команды
+Selected Power: {0},,,Accessory Bag: нужен перевод; {0} — название силы
+Unique Power Bonus:,,,Accessory Bag: нужен перевод
+Tuning:,,,Accessory Bag: нужен перевод

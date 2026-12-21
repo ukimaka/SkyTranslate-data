@@ -179,7 +179,7 @@ Sheep killed with this drop 1
 additional White Wool and Raw Mutton.
 This item can be reforged!
 COMMON SWORD",,TODO,https://hypixelskyblock.minecraft.wiki/w/Basic_Sheep_Axe,neu
-BLAZE_ROD,BLAZE_ROD,Blaze Rod,item,Tools,fishing,1,,minecraft:blaze_rod,,NONE,"Collection Item
+BLAZE_ROD,BLAZE_ROD,Blaze Rod,item,Tools,fishing,1,,minecraft:blaze_rod,Огненный стержень,TRANSLATED,"Collection Item
 COMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Blaze_Rod,neu
 BUILDERS_WAND,BUILDERS_WAND,Builder's Wand,item,Tools,,1,LEGENDARY,minecraft:blaze_rod,,NONE,"Ability: Grand Architect  RIGHT CLICK
 Right-Click the face of a block to

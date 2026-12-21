@@ -34,4 +34,5 @@ items_by_category/storage.csv
 items_by_category/swords.csv
 items_by_category/tools.csv
 items_by_category/travel-scrolls.csv
+items_by_category/ui_strings.csv
 glossary_draft.csv

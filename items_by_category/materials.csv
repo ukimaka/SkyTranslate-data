@@ -1575,10 +1575,13 @@ REVENANT_FLESH,REVENANT_FLESH,Revenant Flesh,material,Materials,slayer,1,UNCOMMO
 UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Revenant_Flesh,neu
 REVENANT_VISCERA,REVENANT_VISCERA,Revenant Viscera,material,Materials,slayer,1,RARE,minecraft:cooked_porkchop,,TODO,"Right-click to view recipes!
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Revenant_Viscera,neu
-RITUAL_RESIDUE,RITUAL_RESIDUE,Ritual Residue,material,Materials,,1,EPIC,minecraft:paper,,TODO,"It's all that's left from a draconic
+RITUAL_RESIDUE,RITUAL_RESIDUE,Ritual Residue,material,Materials,,1,EPIC,minecraft:paper,Остатки ритуала,TRANSLATED,"It's all that's left from a draconic
 sacrifice.
 Right-click to view recipes!
-EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Ritual_Residue,neu
+EPIC","Всё, что осталось после
+драконьего жертвоприношения.
+Нажмите ПКМ, чтобы посмотреть рецепты!
+EPIC",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Ritual_Residue,neu
 ROBOTRON_REFLECTOR,ROBOTRON_REFLECTOR,Robotron Reflector,material,Materials,,1,RARE,minecraft:paper,,TODO,"A key component needed by the
 Professor to repair Automaton Prime
 in the Lost Precursor City!
@@ -2651,7 +2654,7 @@ UNFINISHED_BUSINESS,UNFINISHED_BUSINESS,Unfinished Business,item,Materials,new_2
 SOUL_OF_THE_OMEGA,SOUL_OF_THE_OMEGA,Soul of the Omega,item,Materials,new_2026_12_08,1,LEGENDARY,minecraft:paper,,NONE,The existence of the Soul of the Alpha implies the existence of the Soul of the Omega.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Soul_of_the_Omega,api
 EVER_REGENERATING_HEART,EVER_REGENERATING_HEART,Ever Regenerating Heart,item,Materials,new_2026_12_08,1,LEGENDARY,minecraft:paper,,NONE,The organ used by the Packmaster Soul to keep its Alpha Chiefs alive. A Super Meat Ball of some sort.,,TODO,https://hypixelskyblock.minecraft.wiki/w/Ever_Regenerating_Heart,api
 BOWL_OF_FRESH_AIR,BOWL_OF_FRESH_AIR,Bowl of Fresh Air,item,Materials,new_2026_12_08,1,EPIC,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Bowl_of_Fresh_Air,api
-SLAYER_PROMOTION,SLAYER_PROMOTION,Slayer Promotion,item,Materials,new_2026_12_08,1,EPIC,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Slayer_Promotion,api
+SLAYER_PROMOTION,SLAYER_PROMOTION,Slayer Promotion,item,Materials,new_2026_12_08,1,EPIC,minecraft:paper,Диплом охотника,TRANSLATED,,,,https://hypixelskyblock.minecraft.wiki/w/Slayer_Promotion,api
 SVEN_FRAGMENT,SVEN_FRAGMENT,Sven Fragment,item,Materials,new_2026_12_08,1,EPIC,minecraft:paper,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Sven_Fragment,api
 WALKER_SCUTE,WALKER_SCUTE,Walker Scute,item,Materials,new_2026_12_08,1,COMMON,minecraft:paper,,NONE,"Sinew cut from a Sea Walker. It is used by the residents of the Fishing Outpost to make Common Bait.
 
