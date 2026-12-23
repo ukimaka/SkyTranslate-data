@@ -107,12 +107,12 @@ Time Between Actions: 23s
 Max Storage: 960
 Resources Generated: 0
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Acacia_Minion,neu
-GENERATOR_UPGRADE_STONE_ACACIA_12,GENERATOR_UPGRADE_STONE_ACACIA_12,Acacia Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull,,NONE,"Use this item to upgrade a Acacia
+GENERATOR_UPGRADE_STONE_ACACIA_12,GENERATOR_UPGRADE_STONE_ACACIA_12,Acacia Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull,Камень улучшения миньона акации XII,TRANSLATED,"Use this item to upgrade a Acacia
 Minion from Tier XI to Tier XII.
 Purchased from Ant in Torrhus
 Springs.
 LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Acacia_Minion_XII_Upgrade_Stone,neu
-APOTHEJERRY_PERSONALITY,APOTHEJERRY_PERSONALITY,Apothejerry Minion Skin,item,Minions,"event,minion",1,,minecraft:skull,,NONE,"Minion Skin
+APOTHEJERRY_PERSONALITY,APOTHEJERRY_PERSONALITY,Apothejerry Minion Skin,item,Minions,"event,minion",1,,minecraft:skull,Скин миньона: Джерри-зельевар,TRANSLATED,"Minion Skin
 This Minion skin changes your
 minion's appearance to an
 Apothejerry.
@@ -264,7 +264,7 @@ Time Between Actions: 23s
 Max Storage: 960
 Resources Generated: 0
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Birch_Minion,neu
-GENERATOR_UPGRADE_STONE_BIRCH_12,GENERATOR_UPGRADE_STONE_BIRCH_12,Birch Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull,,NONE,"Use this item to upgrade a Birch
+GENERATOR_UPGRADE_STONE_BIRCH_12,GENERATOR_UPGRADE_STONE_BIRCH_12,Birch Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull,Камень улучшения миньона берёзы XII,TRANSLATED,"Use this item to upgrade a Birch
 Minion from Tier XI to Tier XII.
 Purchased from Ant in Torrhus
 Springs.
@@ -887,7 +887,7 @@ Time Between Actions: 14s
 Max Storage: 960
 Resources Generated: 0
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Clay_Minion,neu
-GENERATOR_UPGRADE_STONE_CLAY_12,GENERATOR_UPGRADE_STONE_CLAY_12,Clay Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull,,NONE,"Use this item to upgrade a Clay
+GENERATOR_UPGRADE_STONE_CLAY_12,GENERATOR_UPGRADE_STONE_CLAY_12,Clay Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull,Камень улучшения миньона глины XII,TRANSLATED,"Use this item to upgrade a Clay
 Minion from Tier XI to Tier XII.
 Purchased from Lukas the Aquarist
 during Year of the Seal.
@@ -1527,7 +1527,7 @@ Time Between Actions: 23s
 Max Storage: 960
 Resources Generated: 0
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Dark_Oak_Minion,neu
-GENERATOR_UPGRADE_STONE_DARK_OAK_12,GENERATOR_UPGRADE_STONE_DARK_OAK_12,Dark Oak Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull,,NONE,"Use this item to upgrade a Dark Oak
+GENERATOR_UPGRADE_STONE_DARK_OAK_12,GENERATOR_UPGRADE_STONE_DARK_OAK_12,Dark Oak Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull,Камень улучшения миньона тёмного дуба XII,TRANSLATED,"Use this item to upgrade a Dark Oak
 Minion from Tier XI to Tier XII.
 Purchased from Ant in Torrhus
 Springs.
@@ -2065,7 +2065,7 @@ Time Between Actions: 30s
 Max Storage: 960
 Resources Generated: 0
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion,neu
-GENERATOR_UPGRADE_STONE_FISHING_12,GENERATOR_UPGRADE_STONE_FISHING_12,Cod Minion XII Upgrade Stone,item,Minions,"fishing,minion",1,LEGENDARY,minecraft:skull,,NONE,"Use this item to upgrade a Fishing
+GENERATOR_UPGRADE_STONE_FISHING_12,GENERATOR_UPGRADE_STONE_FISHING_12,Cod Minion XII Upgrade Stone,item,Minions,"fishing,minion",1,LEGENDARY,minecraft:skull, Камень улучшения миньона трески XII,TRANSLATED,"Use this item to upgrade a Fishing
 Minion from Tier XI to Tier XII.
 Purchased from Lukas the Aquarist
 during Year of the Seal.
@@ -3366,7 +3366,7 @@ Time Between Actions: 23s
 Max Storage: 960
 Resources Generated: 0
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Jungle_Minion,neu
-GENERATOR_UPGRADE_STONE_JUNGLE_12,GENERATOR_UPGRADE_STONE_JUNGLE_12,Jungle Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull,,NONE,"Use this item to upgrade a Jungle
+GENERATOR_UPGRADE_STONE_JUNGLE_12,GENERATOR_UPGRADE_STONE_JUNGLE_12,Jungle Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull, Камень улучшения миньона джунглей XII,TRANSLATED,"Use this item to upgrade a Jungle
 Minion from Tier XI to Tier XII.
 Purchased from Ant in Torrhus
 Springs.
@@ -3587,7 +3587,7 @@ Time Between Actions: 15s
 Max Storage: 960
 Resources Generated: 0
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Lily_Pad_Minion,neu
-GENERATOR_UPGRADE_STONE_LILY_PAD_12,GENERATOR_UPGRADE_STONE_LILY_PAD_12,Lily Pad Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull,,NONE,"Use this item to upgrade a Lily Pad
+GENERATOR_UPGRADE_STONE_LILY_PAD_12,GENERATOR_UPGRADE_STONE_LILY_PAD_12,Lily Pad Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull,Камень улучшения миньона кувшинок XII,TRANSLATED,"Use this item to upgrade a Lily Pad
 Minion from Tier XI to Tier XII.
 Purchased from The Lotus Eater on
 the Lotus Atoll.
@@ -4390,7 +4390,7 @@ Time Between Actions: 23s
 Max Storage: 960
 Resources Generated: 0
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Oak_Minion,neu
-GENERATOR_UPGRADE_STONE_OAK_12,GENERATOR_UPGRADE_STONE_OAK_12,Oak Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull,,NONE,"Use this item to upgrade a Oak Minion
+GENERATOR_UPGRADE_STONE_OAK_12,GENERATOR_UPGRADE_STONE_OAK_12,Oak Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull,Камень улучшения миньона дуба XII,TRANSLATED,"Use this item to upgrade a Oak Minion
 from Tier XI to Tier XII.
 Purchased from Ant in Torrhus
 Springs.
@@ -5387,7 +5387,7 @@ Max Storage: 960
 Resources Generated: 0
 ☠ Requires Zombie Slayer 9.
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Revenant_Minion,neu
-GENERATOR_UPGRADE_STONE_REVENANT_12,GENERATOR_UPGRADE_STONE_REVENANT_12,Revenant Minion XII Upgrade Stone,item,Minions,"minion,slayer",1,LEGENDARY,minecraft:skull,,NONE,"Use this item to upgrade a Revenant
+GENERATOR_UPGRADE_STONE_REVENANT_12,GENERATOR_UPGRADE_STONE_REVENANT_12,Revenant Minion XII Upgrade Stone,item,Minions,"minion,slayer",1,LEGENDARY,minecraft:skull,Камень улучшения миньона ревенанта XII,TRANSLATED,"Use this item to upgrade a Revenant
 Minion from Tier XI to Tier XII.
 Purchased from Bartender.
 Right-click to view recipes!
@@ -6099,7 +6099,7 @@ Time Between Actions: 23s
 Max Storage: 960
 Resources Generated: 0
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Spruce_Minion,neu
-GENERATOR_UPGRADE_STONE_SPRUCE_12,GENERATOR_UPGRADE_STONE_SPRUCE_12,Spruce Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull,,NONE,"Use this item to upgrade a Spruce
+GENERATOR_UPGRADE_STONE_SPRUCE_12,GENERATOR_UPGRADE_STONE_SPRUCE_12,Spruce Minion XII Upgrade Stone,item,Minions,minion,1,LEGENDARY,minecraft:skull,Камень улучшения миньона ели XII,TRANSLATED,"Use this item to upgrade a Spruce
 Minion from Tier XI to Tier XII.
 Purchased from Ant in Torrhus
 Springs.
@@ -6434,7 +6434,7 @@ Time Between Actions: 8s
 Max Storage: 960
 Resources Generated: 0
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Tarantula_Minion,neu
-GENERATOR_UPGRADE_STONE_TARANTULA_12,GENERATOR_UPGRADE_STONE_TARANTULA_12,Tarantula Minion XII Upgrade Stone,item,Minions,"minion,slayer",1,LEGENDARY,minecraft:skull,,NONE,"Use this item to upgrade a Tarantula
+GENERATOR_UPGRADE_STONE_TARANTULA_12,GENERATOR_UPGRADE_STONE_TARANTULA_12,Tarantula Minion XII Upgrade Stone,item,Minions,"minion,slayer",1,LEGENDARY,minecraft:skull,Камень улучшения миньона тарантулы XII,TRANSLATED,"Use this item to upgrade a Tarantula
 Minion from Tier XI to Tier XII.
 Purchased from Bartender.
 Right-click to view recipes!
@@ -6932,4 +6932,4 @@ SALMON_GENERATOR_2,SALMON_GENERATOR_2,Salmon Minion II,item,Minions,"new_2026_12
 SALMON_GENERATOR_5,SALMON_GENERATOR_5,Salmon Minion V,item,Minions,"new_2026_12_08,generator",1,RARE,minecraft:skull_item,Миньон лосося V,TRANSLATED,,,,https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion_V,api
 SALMON_GENERATOR_11,SALMON_GENERATOR_11,Salmon Minion XI,item,Minions,"new_2026_12_08,generator",1,RARE,minecraft:skull_item,Миньон лосося XI,TRANSLATED,,,,https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion_XI,api
 SALMON_GENERATOR_7,SALMON_GENERATOR_7,Salmon Minion VII,item,Minions,"new_2026_12_08,generator",1,RARE,minecraft:skull_item,Миньон лосося VII,TRANSLATED,,,,https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion_VII,api
-GENERATOR_UPGRADE_STONE_SVEN_12,GENERATOR_UPGRADE_STONE_SVEN_12,Sven Minion XII Upgrade Stone,item,Minions,new_2026_12_08,1,LEGENDARY,minecraft:skull_item,,NONE,,,,https://hypixelskyblock.minecraft.wiki/w/Sven_Minion_XII_Upgrade_Stone,api
+GENERATOR_UPGRADE_STONE_SVEN_12,GENERATOR_UPGRADE_STONE_SVEN_12,Sven Minion XII Upgrade Stone,item,Minions,new_2026_12_08,1,LEGENDARY,minecraft:skull_item,Камень улучшения миньона Свена XII,TRANSLATED,,,,https://hypixelskyblock.minecraft.wiki/w/Sven_Minion_XII_Upgrade_Stone,api

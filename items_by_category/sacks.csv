@@ -230,7 +230,7 @@ Multiple sacks sum their capacity!
 Right Click to open!
 EPIC SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Large_Nether_Sack,neu
 LARGE_RUNES_SACK,LARGE_RUNES_SACK,Large Runes Sack,item,Sacks,,1,EPIC,SKULL_ITEM,Большой мешочек для рун,TRANSLATED,,,,https://hypixelskyblock.minecraft.wiki/w/Large_Runes_Sack,api
-LARGE_SLAYER_SACK,LARGE_SLAYER_SACK,Large Slayer Sack,item,Sacks,"sack,slayer",1,EPIC,minecraft:skull,Большой мешочек охотника,TRANSLATED,"Holds items commonly dropped by
+LARGE_SLAYER_SACK,LARGE_SLAYER_SACK,Large Slayer Sack,item,Sacks,"sack,slayer",1,EPIC,minecraft:skull,Большой мешочек убийцы,TRANSLATED,"Holds items commonly dropped by
 Slayers! Items you pickup go directly
 into your sacks.
 Capacity: 20,160 of each item
@@ -322,7 +322,7 @@ Multiple sacks sum their capacity!
 Right Click to open!
 RARE SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Medium_Nether_Sack,neu
 MEDIUM_RUNES_SACK,MEDIUM_RUNES_SACK,Medium Runes Sack,item,Sacks,,1,RARE,SKULL_ITEM,Средний мешочек для рун,TRANSLATED,,,,https://hypixelskyblock.minecraft.wiki/w/Medium_Runes_Sack,api
-MEDIUM_SLAYER_SACK,MEDIUM_SLAYER_SACK,Medium Slayer Sack,item,Sacks,"sack,slayer",1,RARE,minecraft:skull,Средний мешочек охотника,TRANSLATED,"Holds items commonly dropped by
+MEDIUM_SLAYER_SACK,MEDIUM_SLAYER_SACK,Medium Slayer Sack,item,Sacks,"sack,slayer",1,RARE,minecraft:skull,Средний мешочек убийцы,TRANSLATED,"Holds items commonly dropped by
 Slayers! Items you pickup go directly
 into your sacks.
 Capacity: 6,720 of each item
@@ -445,7 +445,7 @@ Multiple sacks sum their capacity!
 Right Click to open!
 UNCOMMON SACK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Small_Nether_Sack,neu
 SMALL_RUNES_SACK,SMALL_RUNES_SACK,Small Runes Sack,item,Sacks,,1,UNCOMMON,SKULL_ITEM,Маленький мешочек для рун,TRANSLATED,,,,https://hypixelskyblock.minecraft.wiki/w/Small_Runes_Sack,api
-SMALL_SLAYER_SACK,SMALL_SLAYER_SACK,Small Slayer Sack,item,Sacks,"sack,slayer",1,UNCOMMON,minecraft:skull,Маленький мешочек охотника,TRANSLATED,"Holds items commonly dropped by
+SMALL_SLAYER_SACK,SMALL_SLAYER_SACK,Small Slayer Sack,item,Sacks,"sack,slayer",1,UNCOMMON,minecraft:skull,Маленький мешочек убийцы,TRANSLATED,"Holds items commonly dropped by
 Slayers! Items you pickup go directly
 into your sacks.
 Capacity: 2,240 of each item

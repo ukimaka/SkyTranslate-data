@@ -97,7 +97,7 @@ BLACKSMITH_RIFT_NPC,BLACKSMITH_RIFT_NPC,Blacksmith (Rift NPC),npc,NPCs,rift,1,,m
 BOBBY_JOE_NPC,BOBBY_JOE_NPC,Bobby Joe (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bobby_Joe,neu
 BOMIN_NPC,BOMIN_NPC,Bomin (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bomin,neu
 BORIS_NPC,BORIS_NPC,Boris (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Boris,neu
-BRAMASS_BEASTSLAYER_NPC,BRAMASS_BEASTSLAYER_NPC,Bramass Beastslayer (NPC),npc,NPCs,slayer,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Bramass_Beastslayer,neu
+BRAMASS_BEASTSLAYER_NPC,BRAMASS_BEASTSLAYER_NPC,Bramass Beastslayer (NPC),npc,NPCs,slayer,1,,minecraft:skull,"Брамасс, Убийца чудовищ",TRANSLATED,,,,https://hypixelskyblock.minecraft.wiki/w/Bramass_Beastslayer,neu
 BRARNAS_NPC,BRARNAS_NPC,Brarnas (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,"Only appears during Cult of the
 Fallen Star meetings.",,TODO,https://hypixelskyblock.minecraft.wiki/w/Brarnas,neu
 BRIAN_NPC,BRIAN_NPC,Brian (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Brian,neu
@@ -383,7 +383,7 @@ MADAME_ELEANOR_Q_GOLDSWORTH_IX_RIFT_NPC,MADAME_ELEANOR_Q_GOLDSWORTH_IX_RIFT_NPC,
 MADAME_ELEANOR_Q_GOLDSWORTH_V_RIFT_NPC,MADAME_ELEANOR_Q_GOLDSWORTH_V_RIFT_NPC,Madame Eleanor Q. Goldsworth V (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Madame_Eleanor_Q._Goldsworth_V,neu
 MADAME_ELEANOR_Q_GOLDSWORTH_VII_RIFT_NPC,MADAME_ELEANOR_Q_GOLDSWORTH_VII_RIFT_NPC,Madame Eleanor Q. Goldsworth VII (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,,neu
 MADAME_ELEANOR_Q_GOLDSWORTH_X_RIFT_NPC,MADAME_ELEANOR_Q_GOLDSWORTH_X_RIFT_NPC,Madame Eleanor Q. Goldsworth X (Rift NPC),npc,NPCs,rift,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Madame_Eleanor_Q._Goldsworth_X,neu
-MADDOX_THE_SLAYER_NPC,MADDOX_THE_SLAYER_NPC,Maddox the Slayer (NPC),npc,NPCs,slayer,1,,minecraft:skull,Охотник Мэддокс,TRANSLATED,,,,https://hypixelskyblock.minecraft.wiki/w/Maddox_the_Slayer,neu
+MADDOX_THE_SLAYER_NPC,MADDOX_THE_SLAYER_NPC,Maddox the Slayer (NPC),npc,NPCs,slayer,1,,minecraft:skull,Палач Мэддокс,TRANSLATED,,,,https://hypixelskyblock.minecraft.wiki/w/Maddox_the_Slayer,neu
 MADDOX_THE_SLAYER_RIFT_NPC,MADDOX_THE_SLAYER_RIFT_NPC,Maddox the Slayer (Rift NPC),npc,NPCs,"rift,slayer",1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Maddox_the_Slayer,neu
 MAGE_EMISSARY_NPC,MAGE_EMISSARY_NPC,Mage Emissary (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Mage_Emissary,neu
 MALIK_NPC,MALIK_NPC,Malik (NPC),npc,NPCs,,1,,minecraft:skull,,TODO,,,,https://hypixelskyblock.minecraft.wiki/w/Malik,neu

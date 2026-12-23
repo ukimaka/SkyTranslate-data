@@ -15,8 +15,8 @@ Combat,Vitality,Целебная энергия,Жизненная сила,,100
 Combat,Mending,Лечебная мощь,Врачевание,,100,,усиливает лечение других; не путать с зачарованием «Починка»
 Mining,Breaking Power,Класс добычи,Мощность добычи,,0,,какие блоки можно копать
 Mining,Mining Speed,Скорость добычи,,,,,
-Mining,Mining Spread,Разброс добычи,,,0,"10,000",каждые 100 = доп. блок; не для самоцветов
-Mining,Gemstone Spread,Разброс добычи самоцветов,,,,"10,000",
+Mining,Mining Spread,Охват,,,0,"10,000",каждые 100 = доп. блок; не для самоцветов
+Mining,Gemstone Spread,Охват самоцветов,,,,"10,000",
 Mining,Pristine,Безупречность,,,,,ЧИСТАЯ РАБОТА! - должно высвечиваться в чате вместо надписи PRISTINE!
 Mining,Mining Fortune,Удача шахтёра,,,,,
 Mining,Ore Fortune,Удача руды,,,,,
@@ -24,14 +24,14 @@ Mining,Block Fortune,Удача блоков,,,,,
 Mining,Dwarven Metal Fortune,Удача дварфийских металлов,,,,,
 Mining,Gemstone Fortune,Удача самоцветов,,,,,
 Farming,Bonus Pest Chance,Шанс доп. вредителей,,,0,,
-Farming,Overbloom,Буйное цветение,,,,,
+Farming,Overbloom,Пышность,,,,,
 Farming,Farming Fortune,Удача фермера,,,,,
 Farming,Wheat Fortune,Удача пшеницы,,,,,
 Farming,Carrot Fortune,Удача моркови,,,,,
 Farming,Potato Fortune,Удача картофеля,,,,,
 Farming,Pumpkin Fortune,Удача тыквы,,,,,
 Farming,Sugar Cane Fortune,Удача сахарного тростника,,,,,
-Farming,Melon Slice Fortune,Удача арбуза,,,,,
+Farming,Melon Slice Fortune,Удача ломтиков арбуза,,,,,
 Farming,Cactus Fortune,Удача кактуса,,,,,
 Farming,Cocoa Beans Fortune,Удача какао-бобов,,,,,
 Farming,Mushroom Fortune,Удача грибов,,,,,
@@ -40,12 +40,12 @@ Farming,Sunflower Fortune,Удача подсолнуха,,,,,
 Farming,Moonflower Fortune,Удача лунного цветка,,,,,
 Farming,Wild Rose Fortune,Удача дикой розы,,,,,
 Farming,Crop Fortune,Удача урожая,,,,,только в таблице иконок; описания нет
-Foraging,Sweep,Охват,Широкий замах,,0,,сколько брёвен срубается за раз
+Foraging,Sweep,Размах,Широкий замах,,0,,сколько брёвен срубается за раз
 Foraging,Foraging Fortune,Удача лесоруба,,,,,
 Foraging,Fig Fortune,Удача инжира,,,,,
 Foraging,Mangrove Fortune,Удача мангрового дерева,,,,,
 Foraging,Helix Fortune,Удача хеликса,,,,,Helix — вид древесины; название проверить в игре
-Foraging,Timber,Лесоповал,,,,,шанс срубить дерево целиком
+Foraging,Timber,вырубка,,,,,шанс срубить дерево целиком
 Fishing,Fishing Speed,Скорость рыбалки,,,0,300,"350 на Crimson Isle, 200 на Backwater Bayou, 250 на Lotus Atoll"
 Fishing,Sea Creature Chance,Шанс морского существа,,,20,,
 Fishing,Double Hook Chance,Шанс двойного улова,,,0,100,
@@ -53,7 +53,7 @@ Fishing,Treasure Chance,Шанс сокровища,,,,,
 Fishing,Trophy Chance,Шанс трофея,,,,150,раньше Trophy Fish Chance
 Hunting,Pull,Тяга,,,0,,для рыболовных сетей
 Hunting,Hunting Fortune,Удача охотника,,,0,,раньше Hunter Fortune
-Hunting,Charm Chance,Шанс очарования,,❣,0,,шанс выпадения осколков-атрибутов
+Hunting,Charm Chance,Шанс приручения,,❣,0,,шанс выпадения осколков-атрибутов
 Miscellaneous,Speed,Скорость,,,100,400,
 Miscellaneous,Magic Find,Магическое везение,,,0,500,
 Miscellaneous,Pet Growth,Рост питомцев,,,,,больше опыта питомцам; в старых источниках Pet Luck
@@ -62,7 +62,7 @@ Miscellaneous,Cold Resistance,Морозостойкость,,,,,
 Miscellaneous,Respiration,Подводное дыхание,,,30,,как в ванильном Minecraft
 Miscellaneous,Pressure Resistance,Стойкость к давлению,,,0,,
 Miscellaneous,Fear,Страх,,,,,Great Spook
-Miscellaneous,Tracking,Выслеживание,,,0,,
+Miscellaneous,Tracking,Чутьё,,,0,,
 Wisdom,Combat Wisdom,Обучаемость бою,,☯,0,,
 Wisdom,Farming Wisdom,Обучаемость фермерству,,☯,,,
 Wisdom,Fishing Wisdom,Обучаемость рыбалке,,☯,,,

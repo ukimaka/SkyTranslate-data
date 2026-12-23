@@ -4,86 +4,159 @@ Mining Stats,Характеристики шахтёрства,TRANSLATED,заг
 Farming Stats,Характеристики фермерства,TRANSLATED,заголовок окна/категории
 Foraging Stats,Характеристики лесоруба,TRANSLATED,заголовок окна/категории
 Fishing Stats,Характеристики рыболовства,TRANSLATED,заголовок окна/категории
-Miscellaneous Stats,Прочие характеристики,Прочие характеристики,заголовок окна/категории
-Wisdom Stats,Характеристики обучаемости,,заголовок окна/категории
-Hunting Stats,Характеристики охоты,,заголовок окна/категории
-Combat Stats,Боевые характеристики,,заголовок окна/категории
+Miscellaneous Stats,Прочие характеристики,TRANSLATED,заголовок окна/категории
+Wisdom Stats,Характеристики обучаемости,TRANSLATED,заголовок окна/категории
+Hunting Stats,Характеристики охоты,TRANSLATED,заголовок окна/категории
+Combat Stats,Боевые характеристики,TRANSLATED,заголовок окна/категории
 Gathering Stats,legacy,,заголовок окна/категории
-SkyBlock Menu,,,заголовок окна/категории
-Bank,,,заголовок окна/категории
-Election,,,заголовок окна/категории
-Mayor Cole,,,заголовок окна/категории
+SkyBlock Menu,SkyBlock меню,TRANSLATED,заголовок окна/категории
+Bank,Банк,TRANSLATED,заголовок окна/категории
+Election,Выборы,TRANSLATED,"Без контекста сложно понять но в ед. числе употребляем в случае конкретного голосования, Elections для выборов в целом"
+Mayor Cole,,,это NPC а не какой-то отдельный элемент интерфеса. Словосочетание должно склеиваться из mayor-мэр cole-коул по аналогии с министром.
 Minister Aatrox,,,заголовок окна/категории
 Special Bazaar,,,заголовок окна/категории
-Combat Skill,,,заголовок окна/категории
-Fishing Skill,,,заголовок окна/категории
-Taming Skill,,,заголовок окна/категории
-Wolf Slayer LVL Rewards,,,заголовок окна/категории
-Zombie Slayer LVL Rewards,,,заголовок окна/категории
-Stats Tuning Slot,,,заголовок окна/категории
-Profile Management,,,заголовок окна/категории
+Combat Skill,Навык боя,TRANSLATED,заголовок окна/категории
+Fishing Skill,Навык рыбалки,TRANSLATED,
+Taming Skill,Навык дрессировки,TRANSLATED,заголовок окна/категории
+Wolf Slayer LVL Rewards,Награды за УР. охотника на волков,,заголовок окна/категории
+Zombie Slayer LVL Rewards,Награды за ур. охотника на зомби,TRANSLATED,"Структура интерфейса сверху вниз (что видит игрок):
+
+1. Заголовок уровня (золотой текст): [Название ветки] LVL [Число] (Zombie Slayer LVL 1 / Zombie Slayer LVL 3).
+2. Ранг / титул уровня (серый текст под заголовком): текстовая подпись статуса игрока на этом уровне (Noob на 1-м уровне, Skilled на 3-м).
+3. Блок наград (Rewards:):
+	• Постоянные бонусы к характеристикам: +2❤ Health, +1✯ Magic Find on Revenant Horror (бонус к стату по конкретному боссу).
+	• Прямые предметы (выдаются в инвентарь): названия без приписки в конце (Undead Catalyst, Maddox Batphone на 2-м скрине).
+	• Разблокируемые рецепты крафта: название предмета + серое слово Recipe (Wand of Healing Recipe, Revenant Falchion Recipe).
+	• Опыт SkyBlock: +15 SkyBlock XP / +35 SkyBlock XP.
+4. Подсказка действия (голубой текст): Right-Click to preview item! (или items!, если наград несколько).
+5. Статус получения (зелёный текст): Rewards claimed! (если награды уже забраны).
+6. Модовые строки снизу (от сторонних модов вроде NEU / SkyHanni): Lowest BIN Price, Museum (Combat), Accessory: Downgrade — к ванильному интерфейсу Hypixel не относятся.
+
+Что именно меняется с ростом уровня прокачки (от 1-го ко 2-му скрину):
+
+• Цифра уровня в заголовке: LVL 1 → LVL 3.
+• Титул игрока под заголовком: меняется текстовый ранг в зависимости от прогресса (Noob → Skilled и выше).
+• Состав и объём списка Rewards:: растут значения статов (+2❤ → +3❤), увеличивается награда SkyBlock XP (+15 → +35), появляются новые строки с предметами и рецептами крафта.
+• Единственное/множественное число в подсказке ПКМ: если в наградах только один предмет/рецепт (1-й скрин), пишется preview item! (ед. число); если предметов/рецептов несколько (2-й скрин) — автоматически меняется на preview items! (множ. число).
+
+У этого тултипа 9 уровней прокачки и выше описано что меняется от 1 к другому нужно это учесть. Этот шаблон работает для все slayer'ов
+
+вот переводы рангов
+1lvl - Нуб
+2lvl - Новичёк
+3lvl - Опытный
+4lvl - Уничтожитель
+5lvl - Бульдозер
+6lvl - Беспощадный
+7lvl - Жнец смерти
+8lvl - 
+9lvl - Палач"
+Stats Tuning Slot,Шаблон Калибровки,TRANSLATED,"Tuning Points - Очки калибровки
+Stats Tuning - Калибровка характеристик
+Stats Tuning Slot - не существует! есть только Tuning Templates - Шаблоны калибровки. В этом пункте это Tuning Template Slot
+
+ТУЛТИП
+"
+Profile Management,Управление профилями,TRANSLATED,"У тебя может быть несколько
+профилей SkyBlock одновременно.
+
+У каждого профиля свой остров,
+инвентарь, задания...
+
+Профили: XXX
+Текущий профиль: XXX
+
+Играй с друзьями через /coopadd <ник>!
+
+Также доступно через /profiles
+
+Нажмите, чтобы посмотреть!"
 Your Bags,Твои мешочки,TRANSLATED,мешочки: заголовок окна/категории
-Recipe Book,,,заголовок окна/категории
-Collections,,,заголовок окна/категории
-Farming Collections,,,заголовок окна/категории
-Loadouts,,,заголовок окна/категории
-Pets,,,заголовок окна/категории
-Storage,,,заголовок окна/категории
-"View your equipment, stats, achievements, and more!",,,SkyBlock Menu → Stats & Equipment
-and more...,,,хвост списка статов
-Also accessible via /stats,,,подсказка команды
-"Stats that influence what you can break, how quickly you can break it, and how many drops you receive when mining.",,,описание Mining Stats
-Stats that influence how many drops you receive and how many pests spawn when farming.,,,описание Farming Stats
-Stats that augment various aspects of your gameplay.,,,описание Miscellaneous Stats
-Stats that influence how much Skill XP you gain.,,,описание Wisdom Stats
-Stats that influence how quickly you hunt mobs and how many shards you get for doing so.,,,описание Hunting Stats
-Click for details!,,,подсказка-действие
-Rewards:,,,раздел наград Slayer/Skill
-UNLOCKED,,,метка открытого уровня
-Stats:,,,заголовок блока статов
-Right-Click to preview item!,,,подсказка-действие
-Right-Click to preview items!,,,подсказка-действие
-Right-click to manage!,,,подсказка-действие
-Left-click to call!,,,подсказка-действие
-Right-click to open!,,,подсказка-действие
-Shift Right-click to move all!,,,подсказка-действие
-Right-click to view rarity scaling!,,,подсказка-действие
-Click to claim all!,,,подсказка-действие
-Click to clear!,,,подсказка-действие
-Click to open account!,,,подсказка-действие
-Click to pick location!,,,подсказка-действие
-Click to rename!,,,подсказка-действие
-Click to select!,,,подсказка-действие
-Click to start a session!,,,подсказка-действие
+Recipe Book,Книга рецептов,TRANSLATED,"Во время приключений ты будешь открывать рецепты самых разных особых предметов! Здесь можно посмотреть, как их создавать."
+Collections,Коллекции,TRANSLATED,"Просматривай все предметы, доступные
+на SkyBlock. Собери как можно больше
+ресурсов каждого типа, чтобы открыть
+награды на твоём пути к вершине SkyBlock!"
+Farming Collections,Фермерские коллекции,TRANSLATED,"Просмотри свои фермерские коллекции!
+
+Коллекций на максимуме: 100%
+
+по аналогии со всеми другими коллекциями
+Нажмите, чтобы посмотреть!"
+Loadouts,Комплекты,TRANSLATED,"Просматривай и редактируй готовые
+комплекты брони, снаряжения и прочих
+деталей сборки, чтобы легко переключаться
+между занятиями."
+Pets,Питомцы,TRANSLATED,"Просматривай и управляй
+своими питомцами.
+
+Прокачивай питомцев быстрее, получая
+опыт в их любимом навыке!
+
+Выбранный питомец: xxx
+Прогресс до уровня xxx: xxx
+
+Также доступно через /pets.
+Нажмите, чтобы посмотреть!"
+Storage,Хранилище,TRANSLATED,"Храни здесь предметы, которые
+должны быть под рукой в любое
+время и в любом месте."
+"View your equipment, stats, achievements, and more!","Просматривай своё снаряжение, характеристики и прочее!",TRANSLATED,SkyBlock Menu → Stats & Equipment
+and more...,и так далее...,,хвост списка статов
+Also accessible via /stats,Также доступно через,,подсказка команды
+"Stats that influence what you can break, how quickly you can break it, and how many drops you receive when mining.","Характеристики, влияющие на то, что ты можешь копать, насколько быстро это делаешь и сколько ресурсов получаешь.",,описание Mining Stats
+Stats that influence how many drops you receive and how many pests spawn when farming.,"Характеристики, влияющие на то, сколько ресурсов ты получаешь во время фермерства и сколько вредителей может появиться одновременно.",,описание Farming Stats
+Stats that augment various aspects of your gameplay.,"Характеристики, усиливающие различные аспекты геймплея.",,описание Miscellaneous Stats
+Stats that influence how much Skill XP you gain.,"Характеристики, влияющие на то, сколько опыта навыков ты получаешь.",,описание Wisdom Stats
+Stats that influence how quickly you hunt mobs and how many shards you get for doing so.,"Характеристики, влияющие на то, насколько быстро ты охотишься на мобов и сколько осколков за это получаешь.",,описание Hunting Stats
+Click for details!,Нажми для подробностей!,,подсказка-действие
+Rewards:,Награды:,,раздел наград Slayer/Skill
+UNLOCKED,РАЗБЛОКИРОВАНО,,метка открытого уровня
+Stats:,Характеристики:,,заголовок блока статов
+Right-Click to preview item!,ПКМ — предпросмотр предмета!,,подсказка-действие
+Right-Click to preview items!,ПКМ — предпросмотр предметов!,,подсказка-действие
+Right-click to manage!,ПКМ — настроить!,,подсказка-действие
+Left-click to call!,ЛКМ — позвонить!,,подсказка-действие
+Right-click to open!,ПКМ — открыть!,,подсказка-действие
+Shift Right-click to move all!,Shift+ПКМ — переместить всё!,,подсказка-действие
+Right-click to view rarity scaling!,ПКМ — посмотреть бонусы от редкости!,,подсказка-действие
+Click to claim all!,"Нажми, чтобы забрать всё!",,подсказка-действие
+Click to clear!,"Нажми, чтобы очистить!",,подсказка-действие
+Click to open account!,"Нажми, чтобы открыть профиль!",,подсказка-действие
+Click to pick location!,"Нажми, чтобы выбрать локацию!",,подсказка-действие
+Click to rename!,"Нажми, чтобы переименовать!",,подсказка-действие
+Click to select!,"Нажми, чтобы выбрать!",,подсказка-действие
+Click to start a session!,"Нажми, чтобы начать!",,подсказка-действие
 Click to switch!,,,подсказка-действие
-Click to switch sort!,,,подсказка-действие
-Click to trade!,,,подсказка-действие
-Click to view achievements!,,,подсказка-действие
-Click to view boss!,,,подсказка-действие
-Click to view drops!,,,подсказка-действие
-Click to view levels!,,,подсказка-действие
-Click to view recipe!,,,подсказка-действие
-Click to view rewards!,,,подсказка-действие
-Click to view unlocked emblems!,,,подсказка-действие
+Click to switch sort!,"Нажми, чтобы поменять сортировку",,"подсказка-действие
+ЛКМ — вперёд, ПКМ — в обратную сторону"
+Click to trade!,"Нажми, чтобы торговаться!",,подсказка-действие
+Click to view achievements!,"Нажми, чтобы посмотреть достижения!",,подсказка-действие
+Click to view boss!,"Нажми, чтобы посмотреть босса!",,подсказка-действие
+Click to view drops!,"Нажми, чтобы посмотреть добычу!",,подсказка-действие
+Click to view levels!,"Нажми, чтобы посмотреть уровни!",,подсказка-действие
+Click to view recipe!,"Нажми, чтобы посмотреть рецепт!",,подсказка-действие
+Click to view rewards!,"Нажми, чтобы посмотреть награды!",,подсказка-действие
+Click to view unlocked emblems!,"Нажми, чтобы посмотреть открытые эмблемы!",,подсказка-действие
 Also accessible via /bags,Также доступно через /bags,TRANSLATED,мешочки: подсказка команды
-Also accessible via /calendar,,,подсказка команды
-Also accessible via /collection.,,,подсказка команды
-Also accessible via /loadouts,,,подсказка команды
-Also accessible via /pets.,,,подсказка команды
-Also accessible via /profiles,,,подсказка команды
-Also accessible via /recipes.,,,подсказка команды
-Also accessible via /rodparts,,,подсказка команды
-Also accessible via /scg,,,подсказка команды
-Also accessible via /storage,,,подсказка команды
-Also accessible via /warp,,,подсказка команды
+Also accessible via /calendar,Также доступно через /calendar,,подсказка команды
+Also accessible via /collection.,Также доступно через /collection,,подсказка команды
+Also accessible via /loadouts,Также доступно через /loadouts,,подсказка команды
+Also accessible via /pets.,Также доступно через /pets,,подсказка команды
+Also accessible via /profiles,Также доступно через /profiles,,подсказка команды
+Also accessible via /recipes.,Также доступно через /recipes,,подсказка команды
+Also accessible via /rodparts,Также доступно через /rodparts,,подсказка команды
+Also accessible via /scg,Также доступно через /scg,,подсказка команды
+Also accessible via /storage,Также доступно через /storage,,подсказка команды
+Also accessible via /warp,Также доступно через /warp,,подсказка команды
 Also accessible via {0},Также доступно через {0},TRANSLATED,шаблон: {0} — команда
-Click to vote for {0}!,,,шаблон: {0} подставляется из строки
-Amount: {0},,,шаблон: {0} подставляется из строки
-Price: {0} Coins,,,шаблон: {0} подставляется из строки
-Bazaar Buy Price: {0} Coins,,,шаблон: {0} подставляется из строки
-Bazaar Sell Price: {0} Coins,,,шаблон: {0} подставляется из строки
-Balance: {0},,,шаблон: {0} подставляется из строки
-Cost: {0} Gems,,,шаблон: {0} подставляется из строки
+Click to vote for {0}!,"Нажми, чтобы проголосовать за",,шаблон: {0} подставляется из строки
+Amount: {0},Колличество:,,шаблон: {0} подставляется из строки
+Price: {0} Coins,Цена: {0} монет,,шаблон: {0} подставляется из строки
+Bazaar Buy Price: {0} Coins,Стоимость на базаре: {0} монет,,шаблон: {0} подставляется из строки
+Bazaar Sell Price: {0} Coins,Стоимость продажи на базаре: {0} монет,,шаблон: {0} подставляется из строки
+Balance: {0},Баланс: {0},,шаблон: {0} подставляется из строки
+Cost: {0} Gems,Стоимость: {0} гемов,,шаблон: {0} подставляется из строки
 Multiple sacks sum their capacity!,Вместимость нескольких мешочков суммируется!,TRANSLATED,мешочки: общая строка (точное совпадение)
 Right Click to open!,"ПКМ, чтобы открыть!",TRANSLATED,мешочки: подсказка (пробел и заглавная C; не путать с Right-click to open!)
 Capacity: {0} of each item,Вместимость: {0} шт. каждого предмета,TRANSLATED,"мешочки: шаблон; {0} — число из игры (20,160 / 6,720 / 2,240 / 640 / 1,024 / 256 / 64), формат числа не меняется"
@@ -156,6 +229,745 @@ Also accessible via /accessorybag,Также доступно через /access
 Time Pocket,Карман времени,TRANSLATED,мешочки: заголовок
 A bag which holds items that evolve over time. Time flows twice as fast in here!,"Мешочек для предметов, которые улучшаются со временем. Время здесь течёт вдвое быстрее!",TRANSLATED,мешочки: описание Time Pocket
 Also accessible via /timepocket,Также доступно через /timepocket,TRANSLATED,мешочки: подсказка команды
-Selected Power: {0},,,Accessory Bag: нужен перевод; {0} — название силы
-Unique Power Bonus:,,,Accessory Bag: нужен перевод
-Tuning:,,,Accessory Bag: нужен перевод
+Selected Power: {0},Выбранная сила,,Accessory Bag: нужен перевод; {0} — название силы
+Unique Power Bonus:,Уникальный бонус силы,,Accessory Bag: нужен перевод
+Tuning:,Калибровка,,Accessory Bag: нужен перевод
+Max Storage: {0},Вместимость: {0},,предметов: 720; пример: Max Storage: 960
+Resources Generated: {0},Ресурсов сгенерировано: {0},,предметов: 720; пример: Resources Generated: 0
+Time Between Actions: {0}s,Время между действиями: {0},,предметов: 719; пример: Time Between Actions: 24s
+Right-click to send to Hunting Box!,ПКМ — отправить в ларец охотника,,предметов: 325
+❣ Requires Hunting Skill {0}.,Требуется навык охоты {0}.,,предметов: 235; пример: ❣ Requires Hunting Skill 10.
+Gear Score: {0},Рейтинг снаряжения: {0},,предметов: 180; пример: Gear Score: 283
+Works while in Accessory Bag!,Работает пока находится в мешочке для аксессуаров!,,предметов: 165
+Applied To:,,,предметов: 156
+Collection Item,,,предметов: 155
+Combinable in Anvil,,,предметов: 155
+Right-click to equip!,,,предметов: 149
+Sources:,,,предметов: 142
+- Enchanting Level {0},,,предметов: 97; пример: - Enchanting Level 22
+Requirements:,,,предметов: 97
+Right-click to add this pet to your pet menu!,,,предметов: 86
+This item can be reforged!,,,предметов: 85
+Right-click to consume!,,,предметов: 79
+❣ Requires Mining Skill {0}.,,,предметов: 72; пример: ❣ Requires Mining Skill 24.
+X Rift-Transferable X,,,предметов: 65
+Right click to add to your Factory!,,,предметов: 60
+Gain +{0} Intelligence while on your head for each SkyBlock year you've been playing.,,,предметов: 55; пример: Gain +1 Intelligence while on your head for each SkyBlock year you've been playing.
+Obtained: {0},,,предметов: 55; пример: Obtained: 2023
+Click to consume!,,,предметов: 52
+Brewing Ingredient Collection Item,,,предметов: 44
+Furniture Holiday Cosmetic This exclusive Holiday cosmetic can be placed on your island or traded.,,,предметов: 42
+Furniture Halloween Cosmetic This exclusive Halloween cosmetic can be placed on your island or traded.,,,предметов: 40
+Furniture Summer Cosmetic This exclusive Summer cosmetic can be placed on your island or traded.,,,предметов: 39
+* Co-op Soulbound *,,,предметов: 38
+* Soulbound *,,,предметов: 35
+This item can be reforged! ❣ Requires Farming Skill {0}. ❣ Requires Garden Level {1}.,,,предметов: 33; пример: This item can be reforged! ❣ Requires Farming Skill 10. ❣ Requires Garden Level 7.
+This item can be reforged! ❣ Requires Heart of the Mountain Tier {0}.,,,предметов: 33; пример: This item can be reforged! ❣ Requires Heart of the Mountain Tier 5.
+Combat Pet,,,предметов: 31
+Furniture Easter Cosmetic This exclusive Easter cosmetic can be placed on your island or traded.,,,предметов: 30
+Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Backpacks.,,,предметов: 29
+- Armor,,,предметов: 26
+- Sword - Longsword - Gauntlet,,,предметов: 26
+Farming Tool,,,предметов: 25
+Level {0} -> {1} ({2}/{3}),,,предметов: 25; пример: Level 1 -> 2 (0/1k)
+At {0} Accessory Power:,,,предметов: 23; пример: At 250 Accessory Power:
+Consume this item to add its destination to your Fast Travel options.,,,предметов: 23
+This item can be reforged! ❣ Requires Foraging Skill {0}.,,,предметов: 23; пример: This item can be reforged! ❣ Requires Foraging Skill 12.
+Decoration Item,,,предметов: 22
+Hunting Tool,,,предметов: 22
+"Mob Types:  Aquatic,  Animal",,,предметов: 21
+- Farming Tool,,,предметов: 20
+"Every 1.5s, attacking a mob grants 1 stack of ҉ Fervor. Lose 1 stack after {0}s of not gaining a stack.",,,"предметов: 20; пример: Every 1.5s, attacking a mob grants 1 stack of ҉ Fervor. Lose 1 stack after 4s of not gaining a stack."
+Lose 1 stack after {0}s of not gaining a stack.,,,предметов: 20; пример: Lose 1 stack after 4s of not gaining a stack.
+Spawns a wither minion every 30 seconds up to a maximum 1 wither. Your withers will travel to and explode on nearby enemies. This item can be reforged! ❣ Requires The Catacombs Floor VII Completion.,,,предметов: 20
+A device that can be used to contact people! Click NPCs to add them to your contacts!,,,предметов: 19
+Bring to Alcina in the Hub to craft it into Stews! * Soulbound *,,,предметов: 19
+Drop Chance: {0}%,,,предметов: 19; пример: Drop Chance: 5%
+Features:,,,предметов: 19
+Maximum Contacts: {0},,,предметов: 19; пример: Maximum Contacts: 13
+Obtained in Year {0}.,,,предметов: 19; пример: Obtained in Year 500.
+Decorate your island with this eco-friendly lamp!,,,предметов: 18
+Next Upgrade: +20 ({0}/{1}),,,предметов: 18; пример: Next Upgrade: +20 (0/50)
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Sheep pets.,,,предметов: 17
+Duration: {0}h {1}m,,,предметов: 16; пример: Duration: 36h 0m
+Gain immunity to Sea Creatures but they are immune to you and you can no longer catch them.,,,предметов: 16
+Grants +{0} Trophy Chance.,,,предметов: 16; пример: Grants +0 Trophy Chance.
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Rat pets.,,,предметов: 15
+Maximum Discs: {0},,,предметов: 15; пример: Maximum Discs: 25
+Speed multiplier: {0}x,,,предметов: 15; пример: Speed multiplier: 20x
+The duration of Mixins can be stacked!,,,предметов: 15
+This item can be reforged! ❣ Requires Fishing Skill {0}.,,,предметов: 15; пример: This item can be reforged! ❣ Requires Fishing Skill 13.
+- Fishing Rod,,,предметов: 14
+Brewing Ingredient,,,предметов: 14
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Elephant pets.,,,предметов: 14
+Source:,,,предметов: 14
+This item can be reforged! * Soulbound *,,,предметов: 14
+- Catacombs (I-V) - Bazaar (I-V),,,предметов: 13
+- Jacob's Farming Contest (I) - Bazaar (I-V) - Turbo Gourd (VI) - Enchanted Turbo Gourd (VII),,,предметов: 13
+- Bow,,,предметов: 12
+"Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Radiant Power Orb, Mana Flux Power Orb, Overflux Power Orb, and Plasmaflux Power Orb. This skin is animated!",,,предметов: 12
+Fishing Pet,,,предметов: 12
+Place this minion and it will start fishing. Requires water nearby. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and chopping acacia logs! Requires an open area to place trees. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and chopping birch logs! Requires an open area to place trees. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and chopping dark oak logs! Requires an open area to place trees. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and chopping jungle logs! Requires an open area to place trees. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and chopping oak logs! Requires an open area to place trees. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and chopping spruce logs! Requires an open area to place trees. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and harvesting cactus. Requires sand nearby so cacti can be planted. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and harvesting carrots. Requires dirt or soil nearby so carrots can be planted. Minions also work when you are offline!,,,предметов: 12
+"Place this minion and it will start generating and harvesting cocoa beans. Requires jungle logs nearby so cocoa can be placed, or air nearby so jungle logs can be placed. Minions also work when you are offline!",,,предметов: 12
+Place this minion and it will start generating and harvesting flowers. Requires grass nearby so flowers can be planted. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and harvesting lily pads. Requires water nearby. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and harvesting melons! Requires an open area to place melons. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and harvesting nether warts. Requires soul sand nearby so nether warts can be planted. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and harvesting potatoes. Requires dirt or soil nearby so potatoes can be planted. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and harvesting pumpkins! Requires an open area to place pumpkins. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and harvesting red and brown mushrooms! Requires an area that is suitable for mushrooms to be placed. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and harvesting sugar canes! Requires an area that is suitable for sugar cane to be placed. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and harvesting wheat. Requires dirt or soil nearby so wheat can be planted. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining Cobblestone! Requires an open area to place Cobblestone. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining Hard Stone! Requires an open area to place Hard Stone. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining clay! Requires an open area to place clay. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining coal ore! Requires an open area to place coal ore. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining diamond ore! Requires an open area to place diamond ore. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining emerald ore! Requires an open area to place emerald ore. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining glowstone! Requires an open area to place glowstone. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining gold ore! Requires an open area to place gold ore. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining ice! Requires an open area to place ice. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining iron ore! Requires an open area to place iron ore. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining lapis ore! Requires an open area to place lapis ore. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining mithril ore! Requires an open area to place mithril ore. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining mycelium! Requires an open area to place mycelium. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining obsidian! Requires an open area to place obsidian. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining quartz ore! Requires an open area to place quartz ore. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining red sand! Requires an open area to place red sand. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and mining redstone ore! Requires an open area to place redstone ore. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and shovelling snow! Requires an open area to place snow. Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and slaying Blazes! Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and slaying Chickens! Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and slaying Cows! Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and slaying Ghasts! BEWARE OF EXPLOSIONS! Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and slaying Magma Cubes! Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and slaying Pigs! Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and slaying Rabbits! Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and slaying Sheep! Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and squashing Tarantulas! Minions also work when you are offline!,,,предметов: 12
+Place this minion and it will start generating and struggling with Revenants! Minions also work when you are offline!,,,предметов: 12
+"Place this minion and it will start generating sunflowers during the day, and moonflowers at night. Minions also work when you are offline!",,,предметов: 12
+Reduces damage taken from  Mythological mobs by {0}%.,,,предметов: 12; пример: Reduces damage taken from  Mythological mobs by 0%.
+Selected Radius: {0},,,предметов: 12; пример: Selected Radius: 3
+Teleport: Spawn,,,предметов: 12
+You can Syphon this shard from your Hunting Box.,,,предметов: 12
+Applies a passive upgrade with part installed. Apply Drill Parts to this Drill by talking to a Drill Mechanic!,,,предметов: 11
+Consume this item to add its destination to your Fast Travel options. Requires MVP+ to consume!,,,предметов: 11
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Bee pets.,,,предметов: 11
+Drill Engine: Not Installed,,,предметов: 11
+Farming Pet,,,предметов: 11
+Fuel Tank: Not Installed,,,предметов: 11
+Fuel: {0}/{1},,,"предметов: 11; пример: Fuel: 3,000/3k"
+Garden Chip,,,предметов: 11
+Increases fuel capacity with part installed.,,,предметов: 11
+Increases  Mining Speed with part installed.,,,предметов: 11
+Mining Pet,,,предметов: 11
+Place this minion and it will start generating and mining end stone! Requires an open area to place end stone. Minions also work when you are offline!,,,предметов: 11
+Place this minion and it will start generating and mining gravel! Requires an open area to place gravel. Minions also work when you are offline!,,,предметов: 11
+Place this minion and it will start generating and mining sand! Requires an open area to place sand. Minions also work when you are offline!,,,предметов: 11
+Place this minion and it will start generating and slaying Cave Spiders! Minions also work when you are offline!,,,предметов: 11
+Place this minion and it will start generating and slaying Creepers! BEWARE OF EXPLOSIONS! Minions also work when you are offline!,,,предметов: 11
+Place this minion and it will start generating and slaying Endermen! Minions also work when you are offline!,,,предметов: 11
+Place this minion and it will start generating and slaying Infernals! Minions also work when you are offline!,,,предметов: 11
+Place this minion and it will start generating and slaying Skeletons! Minions also work when you are offline!,,,предметов: 11
+Place this minion and it will start generating and slaying Slimes! Minions also work when you are offline!,,,предметов: 11
+Place this minion and it will start generating and slaying Spiders! Minions also work when you are offline!,,,предметов: 11
+Place this minion and it will start generating and slaying Vampire Scions! Minions also work when you are offline!,,,предметов: 11
+Place this minion and it will start generating and slaying Voidlings! Minions also work when you are offline!,,,предметов: 11
+Place this minion and it will start generating and slaying Zombies! Minions also work when you are offline!,,,предметов: 11
+Right-Click to redeem!,"ПКМ, чтобы активировать!",,предметов: 11
+Shift Right-Click to redeem all!,Shift+ПКМ — активировать все!,,предметов: 11
+Upgrade Module: Not Installed,,,предметов: 11
+"Archer: +{0} Crit Chance, +{1} Crit Damage",,,"предметов: 10; пример: Archer: +5 Crit Chance, +15 Crit Damage"
+Berserk: +{0} Strength,,,предметов: 10; пример: Berserk: +20 Strength
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Chicken pets.,,,предметов: 10
+Furniture Storage You can store three pages of items in this chest!,,,предметов: 10
+Mage: +{0} Intelligence,,,предметов: 10; пример: Mage: +50 Intelligence
+Mana Cost: {0}% of max,,,предметов: 10; пример: Mana Cost: 50% of max
+Minion Fuel Can be used as minion fuel exclusively in the Inferno minion for 24 hours! Replaces 4/5 of the regular minion production with a specialty item.,,,предметов: 10
+Right-click to toggle!,,,предметов: 10
+Shortbow: Instantly shoots!,,,предметов: 10
+Shot Cooldown: {0}s,,,предметов: 10; пример: Shot Cooldown: 0.5s
+This item can be reforged! * Co-op Soulbound *,,,предметов: 10
+This item can be reforged! ☠ Requires Enderman Slayer {0}.,,,предметов: 10; пример: This item can be reforged! ☠ Requires Enderman Slayer 3.
+"When wearing the full set, grants the wearer with the ability to burst forward when sneaking in water.",,,предметов: 10
+(Requires active Booster Cookie),,,предметов: 9
+"Mob Types:  Aquatic,  Animal,  Elusive",,,предметов: 9
+Show your pride for SkyBlock's 5th Anniversary with a balloon!,,,предметов: 9
+Show your pride for SkyBlock's 6th Anniversary with a balloon!,,,предметов: 9
+Show your pride for SkyBlock's 7th Anniversary!,,,предметов: 9
+This item can be reforged! ❣ Requires The Catacombs Floor III Completion.,,,предметов: 9
+This item can be reforged! ❣ Requires The Catacombs Floor IV Completion.,,,предметов: 9
+This rod is broken and cannot be used to fish. Bring it to Roddy in the Backwater Bayou to convert it into a new rod! This item can be reforged! ❣ Requires Fishing Skill {0}.,,,предметов: 9; пример: This rod is broken and cannot be used to fish. Bring it to Roddy in the Backwater Bayou to convert it into a new rod! This item can be reforged! ❣ Requires Fishing Skill 5.
+* Soulbound * Works while in Accessory Bag!,,,предметов: 8
+"A scroll ingrained with an ancient symbol. If the pattern is mimicked with a powerful artifact, it may be possible to cast a Warding Spell.",,,предметов: 8
+Caught everywhere. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 8
+Complete Garden Visitor Offers to gain  Farming Fortune.,,,предметов: 8
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Ender Dragon pets.,,,предметов: 8
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Mooshroom Cow pets.,,,предметов: 8
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Rock pets.,,,предметов: 8
+Enabled: On,,,предметов: 8
+"Every 5 Catacombs levels, this armor piece gains +{0}% stats. Grants additional bonuses based on your selected dungeon class!",,,"предметов: 8; пример: Every 5 Catacombs levels, this armor piece gains +2% stats. Grants additional bonuses based on your selected dungeon class!"
+Farming Tool Level {0} -> {1} ({2}/{3}),,,предметов: 8; пример: Farming Tool Level 1 -> 2 (0/1k)
+Fishing: Level {0},,,предметов: 8; пример: Fishing: Level 00
+Gain 6❤ per Fishing level.,,,предметов: 8
+Grants +1 walk speed for every 50 defense that you have. This item can be reforged! ❣ Requires Catacombs Skill {0}.,,,предметов: 8; пример: Grants +1 walk speed for every 50 defense that you have. This item can be reforged! ❣ Requires Catacombs Skill 2.
+Grants +{0} Strength for every mob you kill in The Catacombs. (Strength resets after each run) This item can be reforged! ❣ Requires The Catacombs Floor V Completion.,,,предметов: 8; пример: Grants +1 Strength for every mob you kill in The Catacombs. (Strength resets after each run) This item can be reforged! ❣ Requires The Catacombs Floor V Completion.
+Grants +{0} Mining Speed and +{1} Mining Fortune while in the Dwarven Mines.,,,предметов: 8; пример: Grants +30 Mining Speed and +5 Mining Fortune while in the Dwarven Mines.
+Grants +{0} Mining Spread on Ores and Blocks. This item can be reforged!,,,предметов: 8; пример: Grants +0 Mining Spread on Ores and Blocks. This item can be reforged!
+Grants +{0} Treasure Chance while underwater. This item can be reforged! ❣ Requires Fishing Skill {1}.,,,предметов: 8; пример: Grants +0 Treasure Chance while underwater. This item can be reforged! ❣ Requires Fishing Skill 22.
+Grants the ability to breathe permanently while underwater.,,,предметов: 8
+Grants {0}x this armor's stats while in The Hub during Diana's Mythological Ritual.,,,предметов: 8; пример: Grants 2x this armor's stats while in The Hub during Diana's Mythological Ritual.
+Grants {0}x this equipment's stats while in The Hub during Diana's Mythological Ritual.,,,предметов: 8; пример: Grants 2x this equipment's stats while in The Hub during Diana's Mythological Ritual.
+"Healer: +{0} Mending, +{1} Health",,,"предметов: 8; пример: Healer: +5 Mending, +40 Health"
+Kill Spiders to accumulate defense against them.,,,предметов: 8
+Place this timecharm in the Rift Gallery to secure it forever! * Soulbound *,,,предметов: 8
+"Provides a damage bonus while fighting against Dante, and reduces damage taken from Dante. This item can be reforged!",,,предметов: 8
+Reduces the damage taken from Sea Creatures by {0}%.,,,предметов: 8; пример: Reduces the damage taken from Sea Creatures by 3%.
+Right-click to configure!,,,предметов: 8
+Right-click to use your class ability!,,,предметов: 8
+This item can be reforged! ❣ Requires Garden Level {0}. ❣ Requires Farming Skill {1}.,,,предметов: 8; пример: This item can be reforged! ❣ Requires Garden Level 7. ❣ Requires Farming Skill 20.
+This item can be reforged! ❣ Requires Hard Stone Collection V.,,,предметов: 8
+This item is Undead ! This item can be reforged! ☠ Requires Zombie Slayer {0}.,,,предметов: 8; пример: This item is Undead ! This item can be reforged! ☠ Requires Zombie Slayer 7.
+- Axe,,,предметов: 7
+- Community Shop (I) - Bazaar (I),,,предметов: 7
+- Shy: 0/10 kills,,,предметов: 7
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Monkey pets.,,,предметов: 7
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Spirit pets.,,,предметов: 7
+Damage taken from  Magmatic mobs is reduced by {0}% and damage dealt is increased by {1}x. This item can be reforged! ❣ Requires Fishing Skill {2}.,,,предметов: 7; пример: Damage taken from  Magmatic mobs is reduced by 10% and damage dealt is increased by 1.2x. This item can be reforged! ❣ Requires Fishing Skill 36.
+Duration: {0}h,,,предметов: 7; пример: Duration: 12h
+Foraging Pet,,,предметов: 7
+Grants +{0}%  Health and  Strength while in Master Mode Dungeons.,,,предметов: 7; пример: Grants +1%  Health and  Strength while in Master Mode Dungeons.
+Hunted in Torrhus Canyon.,,,предметов: 7
+Increase the damage you deal with arrows by {0}%.,,,предметов: 7; пример: Increase the damage you deal with arrows by 5%.
+Lava Rod,,,предметов: 7
+Left-click to consume!,,,предметов: 7
+Loses motes value when crossing dimensions.,,,предметов: 7
+Vitality Cost: 25,,,предметов: 7
+X Rift-Exportable X,,,предметов: 7
+☠ Requires Vampire Slayer {0}.,,,предметов: 7; пример: ☠ Requires Vampire Slayer 4.
+☠ Requires Zombie Slayer {0}.,,,предметов: 7; пример: ☠ Requires Zombie Slayer 8.
+- Enchantment Table (I-V) - Fishing (VI) - Bazaar (VI),,,предметов: 6
+- Helmet,,,предметов: 6
+- Pickaxe - Drill - Gauntlet,,,предметов: 6
+A key component needed by the Professor to repair Automaton Prime in the Lost Precursor City!,,,предметов: 6
+CLICK Item Ability at an anvil.,,,предметов: 6
+Can be spread across a Garden plot with a Sprayonator or used in Pest Traps.,,,предметов: 6
+Charge: {0}/{1},,,"предметов: 6; пример: Charge: 0/500,000"
+Combinable in Anvil Changes the color of an armor piece to #{0}!,,,предметов: 6; пример: Combinable in Anvil Changes the color of an armor piece to #702963!
+Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Biohazard Helmet.,,,предметов: 6
+Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Thunder Helmet.,,,предметов: 6
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Ammonite pets.,,,предметов: 6
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Jerry pets.,,,предметов: 6
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Rabbit pets.,,,предметов: 6
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Sheep pets. 5th Fire Sale Anniversary Edition,,,предметов: 6
+Defeat crux mobs to gain +{0} Rift Time and +{1} Crux Fortune per kill milestone. Crux Fortune boosts the chance for bonus crux drops. Kill Milestones,,,предметов: 6; пример: Defeat crux mobs to gain +5 Rift Time and +5 Crux Fortune per kill milestone. Crux Fortune boosts the chance for bonus crux drops. Kill Milestones
+Kill Zombies to accumulate defense against them.,,,предметов: 6
+"Mob Types: ☽ Spooky,  Shielded",,,предметов: 6
+Only appears during The Carnival Event when Foxy is Mayor.,,,предметов: 6
+Reduces damage taken by {0}%.,,,предметов: 6; пример: Reduces damage taken by 6%.
+Specialty amount: {0},,,предметов: 6; пример: Specialty amount: 1
+This item can be reforged! ❣ Requires The Catacombs Floor VI Completion.,,,предметов: 6
+This item can be reforged! ❣ Requires The Catacombs Floor VII Completion.,,,предметов: 6
+This item is Arachnal !,,,предметов: 6
+❣ Requires Combat Skill {0}.,,,предметов: 6; пример: ❣ Requires Combat Skill 22.
+- Boots,,,предметов: 5
+- Enchantment Table (I-V) - Dark Auction (VI) - Experiments (VI-VII) - Bazaar (VI-VII) - Scorpius (VII),,,предметов: 5
+- Sword - Longsword - Gauntlet - Bow,,,предметов: 5
+Can be placed on your private island. Grants special buffs to the island owners when powered by Power Crystals obtained from the forge in the Dwarven Mines. ❣ Requires Any of the following: - Heart of the Mountain Tier {0} - Stranded Profile,,,предметов: 5; пример: Can be placed on your private island. Grants special buffs to the island owners when powered by Power Crystals obtained from the forge in the Dwarven Mines. ❣ Requires Any of the following: - Heart of the Mountain Tier 1 - Stranded Profile
+Can be used to damage  Pests.,,,предметов: 5
+Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Glacite Helmet.,,,предметов: 5
+Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Goblin Helmet.,,,предметов: 5
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Baby Yeti pets.,,,предметов: 5
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Bat pets.,,,предметов: 5
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Black Cat pets.,,,предметов: 5
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Enderman pets. This skin is animated!,,,предметов: 5
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Lion pets.,,,предметов: 5
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Ocelot pets.,,,предметов: 5
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Tiger pets.,,,предметов: 5
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Wolf pets.,,,предметов: 5
+Contacts Directory,,,предметов: 5
+Deals {0}  Damage per second to nearby  Pests.,,,предметов: 5; пример: Deals 300  Damage per second to nearby  Pests.
+Decreases the spawn cooldown of  Pests by {0}%.,,,предметов: 5; пример: Decreases the spawn cooldown of  Pests by 10%.
+Drill Part +{0} Mining Speed +{1} Mining Fortune Put this item in the Drill Engine slot of a Drill at a Drill Mechanic! ❣ Requires Heart of the Mountain Tier {2}.,,,предметов: 5; пример: Drill Part +75 Mining Speed +5 Mining Fortune Put this item in the Drill Engine slot of a Drill at a Drill Mechanic! ❣ Requires Heart of the Mountain Tier 3.
+Dropped by a Shark during Fishing Festival.,,,предметов: 5
+"Energetic crystal found deep in the Crystal Hollows. Some say that it can be infused with gemstones, and it is rumored to unlock treasure.",,,предметов: 5
+"Extraordinary crystal found deep in the Glacite Mineshafts. Some say that it can be infused with gemstones, and holds the secrets to a time long past.",,,предметов: 5
+Fished up on Torrhus Canyon.,,,предметов: 5
+Found in Helix Tree Gifts.,,,предметов: 5
+Gain +{0}% more Coins and Skill XP from gifts. Works while in Accessory Bag!,,,предметов: 5; пример: Gain +15% more Coins and Skill XP from gifts. Works while in Accessory Bag!
+"Gains 1 static charge every 30 seconds. Hitting a target will cause a discharge, adding {0}% damage to that hit for each charge collected.",,,"предметов: 5; пример: Gains 1 static charge every 30 seconds. Hitting a target will cause a discharge, adding 15% damage to that hit for each charge collected."
+Gains stats based on how many  Mythological mobs and Minos followers you've slain.,,,предметов: 5
+Grants +{0} Accessory Power per 2 contacts in your Abiphone. Only ONE case will have an effect while in accessory bag. Works while in Accessory Bag!,,,предметов: 5; пример: Grants +1 Accessory Power per 2 contacts in your Abiphone. Only ONE case will have an effect while in accessory bag. Works while in Accessory Bag!
+Grants +{0}  Intelligence. You can Syphon this shard from your Hunting Box.,,,предметов: 5; пример: Grants +1  Intelligence. You can Syphon this shard from your Hunting Box.
+Grants +{0}  Strength. You can Syphon this shard from your Hunting Box.,,,предметов: 5; пример: Grants +1  Strength. You can Syphon this shard from your Hunting Box.
+Grants +{0}  Health. You can Syphon this shard from your Hunting Box.,,,предметов: 5; пример: Grants +2  Health. You can Syphon this shard from your Hunting Box.
+Grants +{0}% chance to get Shark Teeth during Fishing Festivals. Works while in Accessory Bag!,,,предметов: 5; пример: Grants +10% chance to get Shark Teeth during Fishing Festivals. Works while in Accessory Bag!
+Grants immunity to trampling crops. This item can be reforged! ❣ Requires Farming Skill {0}.,,,предметов: 5; пример: Grants immunity to trampling crops. This item can be reforged! ❣ Requires Farming Skill 30.
+Hunted in Torrhus Springs.,,,предметов: 5
+Increases all Combat stats and ,,,предметов: 5
+Leads you in the direction of the nearest  Pest.,,,предметов: 5
+Long lost to the depths of the Catacombs.,,,предметов: 5
+Maximum Charge Capacity: {0},,,предметов: 5; пример: Maximum Charge Capacity: 2
+Mining Deployable,,,предметов: 5
+Minion Fuel Can be used as minion fuel exclusively in the Inferno minion for 24 hours! Replaces 4/5 of the regular minion production with a specialty item. Hypergolic-grade fuels create extra unique items! RARELY!,,,предметов: 5
+Minion Storage Place this chest next to a minion and the minion will store items inside once its storage is full!,,,предметов: 5
+"Mob Types:  Humanoid,  Shielded",,,предметов: 5
+"Mob Types:  Woodland,  Aquatic,  Animal",,,предметов: 5
+Obtained during the Alchemist experiments!,,,предметов: 5
+Only spawns during the Spooky Festival. ❣ Requires wearing Ghostly Boots!,,,предметов: 5
+Pet Exp Boost: +{0}%,,,предметов: 5; пример: Pet Exp Boost: +0.2%
+Prepare for trouble!,,,предметов: 5
+Provides immunity to Crimson Isle Lava.,,,предметов: 5
+"Purchased for: 666,666,666 coins",,,предметов: 5
+This is a Beach Faction Rabbit! Grants +1 Chocolate and {0}x Chocolate per second to your Chocolate Factory.,,,предметов: 5; пример: This is a Beach Faction Rabbit! Grants +1 Chocolate and 0.002x Chocolate per second to your Chocolate Factory.
+This is a City Faction Rabbit! Grants +1 Chocolate and {0}x Chocolate per second to your Chocolate Factory.,,,предметов: 5; пример: This is a City Faction Rabbit! Grants +1 Chocolate and 0.002x Chocolate per second to your Chocolate Factory.
+This is a Country Faction Rabbit! Grants +1 Chocolate and {0}x Chocolate per second to your Chocolate Factory.,,,предметов: 5; пример: This is a Country Faction Rabbit! Grants +1 Chocolate and 0.002x Chocolate per second to your Chocolate Factory.
+This is a Mountain Faction Rabbit! Grants +1 Chocolate and {0}x Chocolate per second to your Chocolate Factory.,,,предметов: 5; пример: This is a Mountain Faction Rabbit! Grants +1 Chocolate and 0.002x Chocolate per second to your Chocolate Factory.
+This item can be reforged! ❣ Requires The Catacombs Floor I Completion.,,,предметов: 5
+This item has x2  Overbloom during Feast events. Works while in Accessory Bag!,,,предметов: 5
+This weapon lets you absorb {0}% of the basic combat stats of any weapon.,,,предметов: 5; пример: This weapon lets you absorb 25% of the basic combat stats of any weapon.
+Total Contributions: {0},,,предметов: 5; пример: Total Contributions: 20
+Use it on plants in the Greenhouse to keep them watered.,,,предметов: 5
+Vacuum Bag: 0 Pests,,,предметов: 5
+Vacuum  Pests in your Garden to increase! ❣ Requires Garden Level {0}.,,,предметов: 5; пример: Vacuum  Pests in your Garden to increase! ❣ Requires Garden Level 5.
+Vitality Cost: 50,,,предметов: 5
+Water: {0}/{1},,,предметов: 5; пример: Water: 0/20k
+What came first the goblin or the egg?,,,предметов: 5
+"When aiming at a water source, fills your can back up with water.",,,предметов: 5
+Your kills: {0}/{1},,,предметов: 5; пример: Your kills: 0/25
+☠ Requires Wolf Slayer {0}. Works while in Accessory Bag!,,,предметов: 5; пример: ☠ Requires Wolf Slayer 7. Works while in Accessory Bag!
+❣ Requires Heart of the Mountain Tier {0}.,,,предметов: 5; пример: ❣ Requires Heart of the Mountain Tier 9.
+❣ Requires Heart of the Mountain Tier {0}. Works while in Accessory Bag!,,,предметов: 5; пример: ❣ Requires Heart of the Mountain Tier 8. Works while in Accessory Bag!
++{0} Attack Speed ❣ Requires Combat Skill {1}.,,,предметов: 4; пример: +10 Attack Speed ❣ Requires Combat Skill 20.
+- Enchantment Table (I),,,предметов: 4
+- Enchantment Table (I-V) - Experiments (VI-VII) - Bazaar (VI-VII),,,предметов: 4
+- Kuudra (I-X) - Bazaar (I-X),,,предметов: 4
+"- Receive -{0}% damage from  Animal mobs. - Gain +{1}%❤ Health per {2} Crit Damage. (Max {3}% HP). - Gain +{4} Crit Damage per {5} Defense. - Heal 150❤ when hit, consuming {6} Vitality. ({7}s cooldown). - Your  Defense is capped at 300. This item can be reforged! ☠ Requires Wolf Slayer {8}.",,,"предметов: 4; пример: - Receive -20% damage from  Animal mobs. - Gain +1%❤ Health per 25 Crit Damage. (Max 40% HP). - Gain +1 Crit Damage per 2 Defense. - Heal 150❤ when hit, consuming 5 Vitality. (1s cooldown). - Your  Defense is capped at 300. This item can be reforged! ☠ Requires Wolf Slayer 4."
+- {0}% (With Enderman Slayer {1}),,,предметов: 4; пример: - 27.02% (With Enderman Slayer 9)
+4 days:,,,предметов: 4
+A set of NPCs that sell the Wyld Armor set.,,,предметов: 4
+Abilities have 2/3 of the mana cost. This item can be reforged! ❣ Requires Combat Skill {0}.,,,предметов: 4; пример: Abilities have 2/3 of the mana cost. This item can be reforged! ❣ Requires Combat Skill 16.
+Alchemy Pet,,,предметов: 4
+"All Combat Stats on this armor piece are multiplied by {0}x at night, or by {1}x during the Spooky Festival! Additionally, it gives a +{2}% chance to get Candy from mobs during the event.",,,"предметов: 4; пример: All Combat Stats on this armor piece are multiplied by 2x at night, or by 3x during the Spooky Festival! Additionally, it gives a +5% chance to get Candy from mobs during the event."
+All stats on this armor piece are multiplied by {0}x while on the End Island! This item can be reforged! ❣ Requires Combat Skill {1}. * Co-op Soulbound *,,,предметов: 4; пример: All stats on this armor piece are multiplied by 2x while on the End Island! This item can be reforged! ❣ Requires Combat Skill 12. * Co-op Soulbound *
+All stats on this piece of equipment are multiplied by {0}x while on the End Island!,,,предметов: 4; пример: All stats on this piece of equipment are multiplied by 2x while on the End Island!
+Allows the wearer to shoot unlimited snowballs when using Frosty the Snow Cannon.,,,предметов: 4
+Allows the wearer to shoot unlimited snowballs when using Frosty the Snow Cannon. Each piece grants a {0}% bonus gift chance for every present you earn from the Gift Attack minigame! All stats of this armor piece are doubled while on Jerry's Workshop!,,,предметов: 4; пример: Allows the wearer to shoot unlimited snowballs when using Frosty the Snow Cannon. Each piece grants a 5% bonus gift chance for every present you earn from the Gift Attack minigame! All stats of this armor piece are doubled while on Jerry's Workshop!
+Allows the wearer to shoot unlimited snowballs when using Frosty the Snow Cannon. Each piece grants a {0}% bonus gift chance for every present you earn from the Gift Attack minigame! All stats of this armor piece are doubled while on Jerry's Workshop! This item can be reforged!,,,предметов: 4; пример: Allows the wearer to shoot unlimited snowballs when using Frosty the Snow Cannon. Each piece grants a 5% bonus gift chance for every present you earn from the Gift Attack minigame! All stats of this armor piece are doubled while on Jerry's Workshop! This item can be reforged!
+An old charred shadow of the real thing leaving behind streaks of coal on the wearer from its shoddy construction. This item can be reforged! ❣ Requires Hard Stone Collection V. * Co-op Soulbound *,,,предметов: 4
+At 10 stacks swipe in a random direction dealing {0}x Swipe Damage to mobs in its path. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Infernal Tier Completion.,,,предметов: 4; пример: At 10 stacks swipe in a random direction dealing 1x Swipe Damage to mobs in its path. This item can be reforged! ❣ Requires Combat Skill 42. ❣ Requires Kuudra Infernal Tier Completion.
+"At 10 stacks, sneak to reset your stacks and perform 2 Ground Pounds dealing damage to mobs within 10 blocks. (Damage scales with your EHP).",,,предметов: 4
+"At 10 stacks, sneak to reset your stacks and perform 2 Ground Pounds dealing damage to mobs within 8 blocks. (Damage scales with your EHP, max 25M).",,,предметов: 4
+"At 10 stacks, sneak to reset your stacks and perform 2 Ground Pounds dealing damage to mobs within 9 blocks. (Damage scales with your EHP, max 25M).",,,предметов: 4
+"At 10 stacks, sneak to reset your stacks and perform a Ground Pound dealing damage to mobs within 6 blocks. (Damage scales with your EHP, max 25M).",,,предметов: 4
+"At 10 stacks, sneak to reset your stacks and perform a Ground Pound dealing damage to mobs within 7 blocks. (Damage scales with your EHP, max 25M).",,,предметов: 4
+"At 10 stacks, sneak to reset your stacks and shoot 3 homing missiles dealing {0} Damage each. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Basic Tier Completion.",,,"предметов: 4; пример: At 10 stacks, sneak to reset your stacks and shoot 3 homing missiles dealing 5,000 Damage each. This item can be reforged! ❣ Requires Combat Skill 22. ❣ Requires Kuudra Basic Tier Completion."
+"At 10 stacks, sneak to reset your stacks and shoot 4 homing missiles dealing {0} Damage each. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Burning Tier Completion.",,,"предметов: 4; пример: At 10 stacks, sneak to reset your stacks and shoot 4 homing missiles dealing 5,000 Damage each. This item can be reforged! ❣ Requires Combat Skill 32. ❣ Requires Kuudra Burning Tier Completion."
+"At 10 stacks, sneak to reset your stacks and shoot 4 homing missiles dealing {0} Damage each. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Hot Tier Completion.",,,"предметов: 4; пример: At 10 stacks, sneak to reset your stacks and shoot 4 homing missiles dealing 5,000 Damage each. This item can be reforged! ❣ Requires Combat Skill 27. ❣ Requires Kuudra Hot Tier Completion."
+"At 10 stacks, sneak to reset your stacks and shoot 5 homing missiles dealing {0} Damage each. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Fiery Tier Completion.",,,"предметов: 4; пример: At 10 stacks, sneak to reset your stacks and shoot 5 homing missiles dealing 5,000 Damage each. This item can be reforged! ❣ Requires Combat Skill 37. ❣ Requires Kuudra Fiery Tier Completion."
+"At 10 stacks, sneak to reset your stacks and shoot 5 homing missiles dealing {0} Damage each. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Infernal Tier Completion.",,,"предметов: 4; пример: At 10 stacks, sneak to reset your stacks and shoot 5 homing missiles dealing 5,000 Damage each. This item can be reforged! ❣ Requires Combat Skill 42. ❣ Requires Kuudra Infernal Tier Completion."
+At {0}%/{1}%/{2}% HP,,,предметов: 4; пример: At 100%/66%/33% HP
+Attacking a mob has a {0}% chance to direct aggro from 3 mobs to you. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Basic Tier Completion.,,,предметов: 4; пример: Attacking a mob has a 50% chance to direct aggro from 3 mobs to you. This item can be reforged! ❣ Requires Combat Skill 22. ❣ Requires Kuudra Basic Tier Completion.
+Attacking a mob has a {0}% chance to direct aggro from 3 mobs to you. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Burning Tier Completion.,,,предметов: 4; пример: Attacking a mob has a 50% chance to direct aggro from 3 mobs to you. This item can be reforged! ❣ Requires Combat Skill 32. ❣ Requires Kuudra Burning Tier Completion.
+Attacking a mob has a {0}% chance to direct aggro from 3 mobs to you. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Fiery Tier Completion.,,,предметов: 4; пример: Attacking a mob has a 50% chance to direct aggro from 3 mobs to you. This item can be reforged! ❣ Requires Combat Skill 37. ❣ Requires Kuudra Fiery Tier Completion.
+Attacking a mob has a {0}% chance to direct aggro from 3 mobs to you. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Hot Tier Completion.,,,предметов: 4; пример: Attacking a mob has a 50% chance to direct aggro from 3 mobs to you. This item can be reforged! ❣ Requires Combat Skill 27. ❣ Requires Kuudra Hot Tier Completion.
+Attacking a mob has a {0}% chance to direct aggro from 3 mobs to you. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Infernal Tier Completion.,,,предметов: 4; пример: Attacking a mob has a 50% chance to direct aggro from 3 mobs to you. This item can be reforged! ❣ Requires Combat Skill 42. ❣ Requires Kuudra Infernal Tier Completion.
+"Attracts: Earthworm, Mosquito",,,предметов: 4
+Automatically delete specific items on pickup.,,,предметов: 4
+Automatically turns certain materials in your inventory into their enchanted form.,,,предметов: 4
+Bobber must be active for {0}s. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4; пример: Bobber must be active for 20s. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *
+Bonus HP: {0}/{1},,,предметов: 4; пример: Bonus HP: 0/100
+Bonus: +0 & +0,,,предметов: 4
+Both players get the rewards!,,,предметов: 4
+Bring this to Researcher Ribery on the Lotus Atoll. * Soulbound *,,,предметов: 4
+Can be placed in the Fossil Excavator alongside a Suspicious Scrap to begin the excavation process!,,,предметов: 4
+Can be used to enable or disable your  Bonus Pest Chance stat.,,,предметов: 4
+Caught after a volcano eruption. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4
+Caught during rain. Bring this to Researcher Ribery on the Lotus Atoll. * Soulbound *,,,предметов: 4
+Caught everywhere. Bring this to Researcher Ribery on the Lotus Atoll. * Soulbound *,,,предметов: 4
+Caught from 8 blocks above. Found in the Blazing Volcano. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4
+Caught in Wormholes on the Lotus Atoll. Bring this to Researcher Ribery on the Lotus Atoll. * Soulbound *,,,предметов: 4
+Caught near Sulphur blocks. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4
+Caught when flying around the Lotus Atoll. Bring this to Researcher Ribery on the Lotus Atoll. * Soulbound *,,,предметов: 4
+Caught while having an active Blessing from throwing a Frogcoin into the waters of the Lotus Eater's Cave. Bring this to Researcher Ribery on the Lotus Atoll. * Soulbound *,,,предметов: 4
+Caught while midair. Bring this to Researcher Ribery on the Lotus Atoll. * Soulbound *,,,предметов: 4
+Caught while standing on leaves. Bring this to Researcher Ribery on the Lotus Atoll. * Soulbound *,,,предметов: 4
+Caught while underwater. Bring this to Researcher Ribery on the Lotus Atoll. * Soulbound *,,,предметов: 4
+Caught while wearing a Red Sweater. Bring this to Researcher Ribery on the Lotus Atoll. * Soulbound *,,,предметов: 4
+Caught with Obfuscated 2 Bait. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4
+Chance:,,,предметов: 4
+Charges: {0},,,предметов: 4; пример: Charges: 16
+Click a stranger while holding to gift!,,,предметов: 4
+Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Shadow Assassin Helmet and  Shadow Assassin Helmet.,,,предметов: 4
+Commemorates the victory of the GREEN team in the Year {0} celebrations.,,,предметов: 4; пример: Commemorates the victory of the GREEN team in the Year 300 celebrations.
+"Consumed on use Pet Items can boost pets in many powerful ways! A pet can only hold one Pet Item, but you can swap it at any time! The pet must be visible to apply the item! Gives +{0}% pet exp for Combat.",,,"предметов: 4; пример: Consumed on use Pet Items can boost pets in many powerful ways! A pet can only hold one Pet Item, but you can swap it at any time! The pet must be visible to apply the item! Gives +30% pet exp for Combat."
+"Consumed on use Pet Items can boost pets in many powerful ways! A pet can only hold one Pet Item, but you can swap it at any time! The pet must be visible to apply the item! Gives +{0}% pet exp for Farming.",,,"предметов: 4; пример: Consumed on use Pet Items can boost pets in many powerful ways! A pet can only hold one Pet Item, but you can swap it at any time! The pet must be visible to apply the item! Gives +30% pet exp for Farming."
+"Consumed on use Pet Items can boost pets in many powerful ways! A pet can only hold one Pet Item, but you can swap it at any time! The pet must be visible to apply the item! Gives +{0}% pet exp for Fishing.",,,"предметов: 4; пример: Consumed on use Pet Items can boost pets in many powerful ways! A pet can only hold one Pet Item, but you can swap it at any time! The pet must be visible to apply the item! Gives +30% pet exp for Fishing."
+"Consumed on use Pet Items can boost pets in many powerful ways! A pet can only hold one Pet Item, but you can swap it at any time! The pet must be visible to apply the item! Gives +{0}% pet exp for Foraging.",,,"предметов: 4; пример: Consumed on use Pet Items can boost pets in many powerful ways! A pet can only hold one Pet Item, but you can swap it at any time! The pet must be visible to apply the item! Gives +30% pet exp for Foraging."
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Ankylosaurus pets.,,,предметов: 4
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Dolphin pets.,,,предметов: 4
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Giraffe pets.,,,предметов: 4
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Hedgehog pets.,,,предметов: 4
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Mammoth pets.,,,предметов: 4
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Parrot pets.,,,предметов: 4
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Reindeer pets.,,,предметов: 4
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Rock pets. This skin is animated!,,,предметов: 4
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Slug pets.,,,предметов: 4
+Converts your Intelligence into Mining Speed. +{0} Mining Speed for every 15 Intelligence removed. This item can be reforged!,,,предметов: 4; пример: Converts your Intelligence into Mining Speed. +1 Mining Speed for every 15 Intelligence removed. This item can be reforged!
+Corpses can be found and looted deep within the Glacite Mineshafts.,,,предметов: 4
+Damages mobs in a 5 block range for 300 base damage + {0}% of their max  Health every second and applies Slowness I for 4 seconds.,,,предметов: 4; пример: Damages mobs in a 5 block range for 300 base damage + 3% of their max  Health every second and applies Slowness I for 4 seconds.
+Does not grant Carpentry XP! Works while in Accessory Bag!,,,предметов: 4
+Doubles this piece's  Defense while on Mining Islands. This item can be reforged!,,,предметов: 4
+Doubles your  Defense while in water.,,,предметов: 4
+Doubles your  Defense while in water. This item can be reforged! ❣ Requires Fishing Skill {0}.,,,предметов: 4; пример: Doubles your  Defense while in water. This item can be reforged! ❣ Requires Fishing Skill 17.
+Dragons ability deals {0}% more damage. This item can be reforged! ❣ Requires Combat Skill {1}.,,,предметов: 4; пример: Dragons ability deals 50% more damage. This item can be reforged! ❣ Requires Combat Skill 20.
+EXPLODE!!,,,предметов: 4
+Each armor piece grants +{0}% chance to get Candy from mobs during the Spooky Festival.,,,предметов: 4; пример: Each armor piece grants +5% chance to get Candy from mobs during the Spooky Festival.
+Each piece grants a 1 second cooldown reduction on bone plating! This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill {0}.,,,предметов: 4; пример: Each piece grants a 1 second cooldown reduction on bone plating! This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill 15.
+Each piece of this armor reduces the cooldown of Seismic Wave by {0}s.,,,предметов: 4; пример: Each piece of this armor reduces the cooldown of Seismic Wave by 1s.
+Earn +5 coins and heal 20❤ each kill. Only against level 10+ mobs! This item can be reforged! ❣ Requires Combat Skill {0}.,,,предметов: 4; пример: Earn +5 coins and heal 20❤ each kill. Only against level 10+ mobs! This item can be reforged! ❣ Requires Combat Skill 8.
+Earn +{0}% more Exp when mining. This item can be reforged! ❣ Requires Mining Skill {1}.,,,предметов: 4; пример: Earn +50% more Exp when mining. This item can be reforged! ❣ Requires Mining Skill 5.
+Effective Radius: {0},,,предметов: 4; пример: Effective Radius: 16
+Emeralds in your collection. Max 350 each. This item can be reforged!,,,предметов: 4
+"Every 0.2s, arrow attacks grant 1 stack of ⁑ Hydra Strike. Lose 1 stack after {0}s of not gaining a stack. Each stack grants +{1}% Damage and +{2}% Arrow Speed. At 10 stacks shoot +2 arrows that deal {3}% Arrow Damage. This item can be reforged! ❣ Requires Combat Skill {4}. ❣ Requires Kuudra Basic Tier Completion.",,,"предметов: 4; пример: Every 0.2s, arrow attacks grant 1 stack of ⁑ Hydra Strike. Lose 1 stack after 4s of not gaining a stack. Each stack grants +2% Damage and +1% Arrow Speed. At 10 stacks shoot +2 arrows that deal 20% Arrow Damage. This item can be reforged! ❣ Requires Combat Skill 22. ❣ Requires Kuudra Basic Tier Completion."
+"Every 0.2s, arrow attacks grant 1 stack of ⁑ Hydra Strike. Lose 1 stack after {0}s of not gaining a stack. Each stack grants +{1}% Damage and +{2}% Arrow Speed. At 10 stacks shoot +2 arrows that deal {3}% Arrow Damage. This item can be reforged! ❣ Requires Combat Skill {4}. ❣ Requires Kuudra Burning Tier Completion.",,,"предметов: 4; пример: Every 0.2s, arrow attacks grant 1 stack of ⁑ Hydra Strike. Lose 1 stack after 4s of not gaining a stack. Each stack grants +3.5% Damage and +2% Arrow Speed. At 10 stacks shoot +2 arrows that deal 40% Arrow Damage. This item can be reforged! ❣ Requires Combat Skill 32. ❣ Requires Kuudra Burning Tier Completion."
+"Every 0.2s, arrow attacks grant 1 stack of ⁑ Hydra Strike. Lose 1 stack after {0}s of not gaining a stack. Each stack grants +{1}% Damage and +{2}% Arrow Speed. At 10 stacks shoot +2 arrows that deal {3}% Arrow Damage. This item can be reforged! ❣ Requires Combat Skill {4}. ❣ Requires Kuudra Fiery Tier Completion.",,,"предметов: 4; пример: Every 0.2s, arrow attacks grant 1 stack of ⁑ Hydra Strike. Lose 1 stack after 4s of not gaining a stack. Each stack grants +4.2% Damage and +2.5% Arrow Speed. At 10 stacks shoot +2 arrows that deal 50% Arrow Damage. This item can be reforged! ❣ Requires Combat Skill 37. ❣ Requires Kuudra Fiery Tier Completion."
+"Every 0.2s, arrow attacks grant 1 stack of ⁑ Hydra Strike. Lose 1 stack after {0}s of not gaining a stack. Each stack grants +{1}% Damage and +{2}% Arrow Speed. At 10 stacks shoot +2 arrows that deal {3}% Arrow Damage. This item can be reforged! ❣ Requires Combat Skill {4}. ❣ Requires Kuudra Hot Tier Completion.",,,"предметов: 4; пример: Every 0.2s, arrow attacks grant 1 stack of ⁑ Hydra Strike. Lose 1 stack after 4s of not gaining a stack. Each stack grants +2.8% Damage and +1.5% Arrow Speed. At 10 stacks shoot +2 arrows that deal 30% Arrow Damage. This item can be reforged! ❣ Requires Combat Skill 27. ❣ Requires Kuudra Hot Tier Completion."
+"Every 0.2s, arrow attacks grant 1 stack of ⁑ Hydra Strike. Lose 1 stack after {0}s of not gaining a stack. Each stack grants +{1}% Damage and +{2}% Arrow Speed. At 10 stacks shoot +2 arrows that deal {3}% Arrow Damage. This item can be reforged! ❣ Requires Combat Skill {4}. ❣ Requires Kuudra Infernal Tier Completion.",,,"предметов: 4; пример: Every 0.2s, arrow attacks grant 1 stack of ⁑ Hydra Strike. Lose 1 stack after 4s of not gaining a stack. Each stack grants +5% Damage and +3% Arrow Speed. At 10 stacks shoot +2 arrows that deal 60% Arrow Damage. This item can be reforged! ❣ Requires Combat Skill 42. ❣ Requires Kuudra Infernal Tier Completion."
+"Every 1.5s, melee attacks grant 1 stack of ᝐ Dominus. Lose 1 stack after {0}s of not gaining a stack. Each stack grants +{1} Swing Range and +{2} Ferocity. At 10 stacks swipe in a random direction dealing {3}x Swipe Damage to mobs in its path. This item can be reforged! ❣ Requires Combat Skill {4}. ❣ Requires Kuudra Burning Tier Completion.",,,"предметов: 4; пример: Every 1.5s, melee attacks grant 1 stack of ᝐ Dominus. Lose 1 stack after 4s of not gaining a stack. Each stack grants +0.1 Swing Range and +1 Ferocity. At 10 stacks swipe in a random direction dealing 0.75x Swipe Damage to mobs in its path. This item can be reforged! ❣ Requires Combat Skill 32. ❣ Requires Kuudra Burning Tier Completion."
+"Every 1.5s, melee attacks grant 1 stack of ᝐ Dominus. Lose 1 stack after {0}s of not gaining a stack. Each stack grants +{1} Swing Range and +{2} Ferocity. At 10 stacks swipe in a random direction dealing {3}x Swipe Damage to mobs in its path. This item can be reforged! ❣ Requires Combat Skill {4}. ❣ Requires Kuudra Fiery Tier Completion.",,,"предметов: 4; пример: Every 1.5s, melee attacks grant 1 stack of ᝐ Dominus. Lose 1 stack after 4s of not gaining a stack. Each stack grants +0.1 Swing Range and +2 Ferocity. At 10 stacks swipe in a random direction dealing 0.88x Swipe Damage to mobs in its path. This item can be reforged! ❣ Requires Combat Skill 37. ❣ Requires Kuudra Fiery Tier Completion."
+"Every 1.5s, melee attacks grant 1 stack of ᝐ Dominus. Lose 1 stack after {0}s of not gaining a stack. Each stack grants +{1} Swing Range. At 10 stacks swipe in a random direction dealing {2}x Swipe Damage to mobs in its path. This item can be reforged! ❣ Requires Combat Skill {3}. ❣ Requires Kuudra Basic Tier Completion.",,,"предметов: 4; пример: Every 1.5s, melee attacks grant 1 stack of ᝐ Dominus. Lose 1 stack after 4s of not gaining a stack. Each stack grants +0.05 Swing Range. At 10 stacks swipe in a random direction dealing 0.5x Swipe Damage to mobs in its path. This item can be reforged! ❣ Requires Combat Skill 22. ❣ Requires Kuudra Basic Tier Completion."
+"Every 1.5s, melee attacks grant 1 stack of ᝐ Dominus. Lose 1 stack after {0}s of not gaining a stack. Each stack grants +{1} Swing Range. At 10 stacks swipe in a random direction dealing {2}x Swipe Damage to mobs in its path. This item can be reforged! ❣ Requires Combat Skill {3}. ❣ Requires Kuudra Hot Tier Completion.",,,"предметов: 4; пример: Every 1.5s, melee attacks grant 1 stack of ᝐ Dominus. Lose 1 stack after 4s of not gaining a stack. Each stack grants +0.1 Swing Range. At 10 stacks swipe in a random direction dealing 0.62x Swipe Damage to mobs in its path. This item can be reforged! ❣ Requires Combat Skill 27. ❣ Requires Kuudra Hot Tier Completion."
+"Every 3rd strike, deal +{0}%  Damage and apply Venom reducing healing by {1}% for 4 seconds.",,,"предметов: 4; пример: Every 3rd strike, deal +50%  Damage and apply Venom reducing healing by 10% for 4 seconds."
+"Every 3s, up to 5 nearby player's attacks grant 1 stack of ⚶ Spirit. (Max 10 Stacks) Lose 1 after {0}s of not gaining a stack. Stacks can be used with a Hollow Wand to cast spells. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Basic Tier Completion.",,,"предметов: 4; пример: Every 3s, up to 5 nearby player's attacks grant 1 stack of ⚶ Spirit. (Max 10 Stacks) Lose 1 after 4s of not gaining a stack. Stacks can be used with a Hollow Wand to cast spells. This item can be reforged! ❣ Requires Combat Skill 22. ❣ Requires Kuudra Basic Tier Completion."
+"Every 3s, up to 5 nearby player's attacks grant 1 stack of ⚶ Spirit. (Max 15 Stacks) Lose 1 after {0}s of not gaining a stack. Stacks can be used with a Hollow Wand to cast spells. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Hot Tier Completion.",,,"предметов: 4; пример: Every 3s, up to 5 nearby player's attacks grant 1 stack of ⚶ Spirit. (Max 15 Stacks) Lose 1 after 4s of not gaining a stack. Stacks can be used with a Hollow Wand to cast spells. This item can be reforged! ❣ Requires Combat Skill 27. ❣ Requires Kuudra Hot Tier Completion."
+"Every 3s, up to 5 nearby player's attacks grant 1 stack of ⚶ Spirit. (Max 20 Stacks) Lose 1 after {0}s of not gaining a stack. Stacks can be used with a Hollow Wand to cast spells. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Burning Tier Completion.",,,"предметов: 4; пример: Every 3s, up to 5 nearby player's attacks grant 1 stack of ⚶ Spirit. (Max 20 Stacks) Lose 1 after 4s of not gaining a stack. Stacks can be used with a Hollow Wand to cast spells. This item can be reforged! ❣ Requires Combat Skill 32. ❣ Requires Kuudra Burning Tier Completion."
+"Every 3s, up to 5 nearby player's attacks grant 1 stack of ⚶ Spirit. (Max 30 Stacks) Lose 1 after {0}s of not gaining a stack. Stacks can be used with a Hollow Wand to cast spells. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Fiery Tier Completion.",,,"предметов: 4; пример: Every 3s, up to 5 nearby player's attacks grant 1 stack of ⚶ Spirit. (Max 30 Stacks) Lose 1 after 4s of not gaining a stack. Stacks can be used with a Hollow Wand to cast spells. This item can be reforged! ❣ Requires Combat Skill 37. ❣ Requires Kuudra Fiery Tier Completion."
+"Every 3s, up to 5 nearby player's attacks grant 1 stack of ⚶ Spirit. (Max 40 Stacks) Lose 1 after {0}s of not gaining a stack. Stacks can be used with a Hollow Wand to cast spells. This item can be reforged! ❣ Requires Combat Skill {1}. ❣ Requires Kuudra Infernal Tier Completion.",,,"предметов: 4; пример: Every 3s, up to 5 nearby player's attacks grant 1 stack of ⚶ Spirit. (Max 40 Stacks) Lose 1 after 4s of not gaining a stack. Stacks can be used with a Hollow Wand to cast spells. This item can be reforged! ❣ Requires Combat Skill 42. ❣ Requires Kuudra Infernal Tier Completion."
+"Every 4th strike, deal +{0}%  Damage and apply Venom reducing healing by {1}% for 4 seconds.",,,"предметов: 4; пример: Every 4th strike, deal +100%  Damage and apply Venom reducing healing by 40% for 4 seconds."
+Every 5 Yogs killed grants the wearer +{0} Mining Speed. (Max 500).,,,предметов: 4; пример: Every 5 Yogs killed grants the wearer +1 Mining Speed. (Max 500).
+Fishing Bait Consumes on Catch Caught with Corrupted Bait. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4
+Fishing Bait Consumes on Catch Caught with Obfuscated 1 Bait. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4
+Found in Volcano Geysers. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4
+Found in the Blazing Volcano. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4
+Found in the Burning Desert. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4
+Found in the Dojo. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4
+Found in the Lotus Eater's Cave. Bring this to Researcher Ribery on the Lotus Atoll. * Soulbound *,,,предметов: 4
+Found in the Lotus Highlands. Bring this to Researcher Ribery on the Lotus Atoll. * Soulbound *,,,предметов: 4
+Found in the Mystic Marsh. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4
+Found in the Stronghold. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4
+Found swimming around in the lava. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4
+"Gabagool Pet, feed to gain XP",,,предметов: 4
+Gain +70 Walk Speed while you are above {0}% HP. +100 Walk Speed Cap This item can be reforged! ❣ Requires Combat Skill {1}.,,,предметов: 4; пример: Gain +70 Walk Speed while you are above 50% HP. +100 Walk Speed Cap This item can be reforged! ❣ Requires Combat Skill 16.
+Gain +{0}% more Carnival Tokens.,,,предметов: 4; пример: Gain +4% more Carnival Tokens.
+Gain +{0} Defense against  Animal mobs. Gain +{1} True Defense.,,,предметов: 4; пример: Gain +50 Defense against  Animal mobs. Gain +5 True Defense.
+Gain +{0} Defense for each Zombie Soldier Set within 30 blocks. This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill {1}.,,,предметов: 4; пример: Gain +30 Defense for each Zombie Soldier Set within 30 blocks. This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill 9.
+Gain +{0} Strength and +{1} Defense for each Armor of the Pack wearer within 30 blocks. Max of 3 players! This item can be reforged! ☠ Requires Wolf Slayer {2}.,,,предметов: 4; пример: Gain +35 Strength and +80 Defense for each Armor of the Pack wearer within 30 blocks. Max of 3 players! This item can be reforged! ☠ Requires Wolf Slayer 6.
+Gain 1❤ per Fairy Soul.,,,предметов: 4
+Gain an additional {0}% knockback resistance to arrows. This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill {1}.,,,предметов: 4; пример: Gain an additional 20% knockback resistance to arrows. This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill 1.
+Gain {0}% damage resistance while fighting Kuudra.,,,предметов: 4; пример: Gain 5% damage resistance while fighting Kuudra.
+Gain {0}x Scavenger Coins.,,,предметов: 4; пример: Gain 1.5x Scavenger Coins.
+Gains +{0} Defense when used with the Zombie Knight Sword This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill {1}.,,,предметов: 4; пример: Gains +50 Defense when used with the Zombie Knight Sword This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill 14.
+Gains +{0} Strength and +{1} Crit Damage every minute spent in the Dungeon. This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill {2}.,,,предметов: 4; пример: Gains +5 Strength and +10 Crit Damage every minute spent in the Dungeon. This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill 25.
+Gains +{0} Strength and +{1} Defense every minute spent in the Dungeon. This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill {2}.,,,предметов: 4; пример: Gains +10 Strength and +10 Defense every minute spent in the Dungeon. This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill 25.
+Grants +{0}  Health. This item can be reforged!,,,предметов: 4; пример: Grants +15  Health. This item can be reforged!
+"Grants +{0}% Gemstone Powder, and +{1} Mining Speed when mining Gemstones.",,,"предметов: 4; пример: Grants +10% Gemstone Powder, and +800 Mining Speed when mining Gemstones."
+Grants +{0}% more Coins from killing  Mythological mobs.,,,предметов: 4; пример: Grants +0% more Coins from killing  Mythological mobs.
+Grants +{0} Attack Speed Cap. This item can be reforged! ❣ Requires Combat Skill {1}.,,,предметов: 4; пример: Grants +50 Attack Speed Cap. This item can be reforged! ❣ Requires Combat Skill 30.
+Grants +{0} Fishing Speed per ✪ Upgrade Star on your armor. This item can be reforged! ❣ Requires Adept Trophy Fisher. * Soulbound *,,,предметов: 4; пример: Grants +0.4 Fishing Speed per ✪ Upgrade Star on your armor. This item can be reforged! ❣ Requires Adept Trophy Fisher. * Soulbound *
+Grants +{0} Fishing Speed per ✪ Upgrade Star on your armor. This item can be reforged! ❣ Requires Expert Trophy Fisher. * Soulbound *,,,предметов: 4; пример: Grants +0.7 Fishing Speed per ✪ Upgrade Star on your armor. This item can be reforged! ❣ Requires Expert Trophy Fisher. * Soulbound *
+Grants +{0} Fishing Speed per ✪ Upgrade Star on your armor. This item can be reforged! ❣ Requires Master Trophy Fisher. * Soulbound *,,,предметов: 4; пример: Grants +1 Fishing Speed per ✪ Upgrade Star on your armor. This item can be reforged! ❣ Requires Master Trophy Fisher. * Soulbound *
+Grants +{0} Fishing Speed per ✪ Upgrade Star on your armor. This item can be reforged! ❣ Requires Novice Trophy Fisher. * Soulbound *,,,предметов: 4; пример: Grants +0.2 Fishing Speed per ✪ Upgrade Star on your armor. This item can be reforged! ❣ Requires Novice Trophy Fisher. * Soulbound *
+Grants +{0} Strength and +1 Crit,,,предметов: 4; пример: Grants +1 Strength and +1 Crit
+Grants +{0} Health and +{1} Defense. This item is Arachnal !,,,предметов: 4; пример: Grants +5 Health and +5 Defense. This item is Arachnal !
+Grants +{0} Health and +{1} Defense. This item is Arachnal ! This item can be reforged! * Co-op Soulbound *,,,предметов: 4; пример: Grants +5 Health and +5 Defense. This item is Arachnal ! This item can be reforged! * Co-op Soulbound *
+"Grants +{0} Health, +{1} Strength, and +{2} Crit Damage while on the Crimson Isle. This item can be reforged! ❣ Requires Combat Skill {3}.",,,"предметов: 4; пример: Grants +50 Health, +20 Strength, and +15 Crit Damage while on the Crimson Isle. This item can be reforged! ❣ Requires Combat Skill 22."
+Grants +{0} Health Regen to you and all players within 10 blocks. Effect only applies once! This item can be reforged! ❣ Requires Combat Skill {1}.,,,предметов: 4; пример: Grants +75 Health Regen to you and all players within 10 blocks. Effect only applies once! This item can be reforged! ❣ Requires Combat Skill 16.
+Grants +{0} Mining Speed per Mining Skill level unlocked. This item can be reforged!,,,предметов: 4; пример: Grants +2 Mining Speed per Mining Skill level unlocked. This item can be reforged!
+Grants +{0} Mining Speed. This item can be reforged!,,,предметов: 4; пример: Grants +40 Mining Speed. This item can be reforged!
+Grants +{0} Magic Find and +50,,,предметов: 4; пример: Grants +1 Magic Find and +50
+Grants +{0} Magic Find on  Mythological mobs. This item can be reforged!,,,предметов: 4; пример: Grants +0 Magic Find on  Mythological mobs. This item can be reforged!
+Grants +{0} Respiration. This item can be reforged! ❣ Requires Foraging Skill {1}.,,,предметов: 4; пример: Grants +2 Respiration. This item can be reforged! ❣ Requires Foraging Skill 16.
+Grants +{0} Sea Creature Chance. Grants +{1} Magic Find on  Magmatic mobs. Damage taken from  Magmatic mobs is reduced by {2}% and damage dealt is increased by {3}x. This item can be reforged! ❣ Requires Fishing Skill {4}.,,,предметов: 4; пример: Grants +1 Sea Creature Chance. Grants +20 Magic Find on  Magmatic mobs. Damage taken from  Magmatic mobs is reduced by 15% and damage dealt is increased by 1.3x. This item can be reforged! ❣ Requires Fishing Skill 45.
+Grants +{0} Farming Fortune when vacuuming up  Pests,,,предметов: 4; пример: Grants +0 Farming Fortune when vacuuming up  Pests
+Grants +{0} Mining Fortune while in the Crystal Hollows.,,,предметов: 4; пример: Grants +25 Mining Fortune while in the Crystal Hollows.
+Grants +{0} Mining Fortune while mining Mithril and Titanium.,,,предметов: 4; пример: Grants +10 Mining Fortune while mining Mithril and Titanium.
+Grants +{0} Mining Fortune while mining Mithril.,,,предметов: 4; пример: Grants +5 Mining Fortune while mining Mithril.
+Grants a +{0}% chance to catch Sharks during the Fishing Festival. This item can be reforged! ❣ Requires Fishing Skill {1}.,,,предметов: 4; пример: Grants a +0% chance to catch Sharks during the Fishing Festival. This item can be reforged! ❣ Requires Fishing Skill 24.
+Grants a +{0}% chance to find rare Candy. This item can be reforged!,,,предметов: 4; пример: Grants a +5% chance to find rare Candy. This item can be reforged!
+Grants immunity to all damage from Lava and Fire. Walking over Lava creates Obsidian under your feet. Disabled in some zones and near Fishing Hotspots. This item can be reforged! ❣ Requires Combat Skill {0}.,,,предметов: 4; пример: Grants immunity to all damage from Lava and Fire. Walking over Lava creates Obsidian under your feet. Disabled in some zones and near Fishing Hotspots. This item can be reforged! ❣ Requires Combat Skill 8.
+Grants the wearer Absorption 3 for 20 seconds when they kill an enemy. This item can be reforged!,,,предметов: 4
+Grants the wearer permanent Night Vision while worn. This item can be reforged! ❣ Requires Farming Skill {0}.,,,предметов: 4; пример: Grants the wearer permanent Night Vision while worn. This item can be reforged! ❣ Requires Farming Skill 7.
+Growth I,,,предметов: 4
+"Hides the wearer in a guise of mist, multiplying damage from ghosts by {0}x. This item can be reforged! ❣ Requires Heart of the Mountain Tier {1}.",,,"предметов: 4; пример: Hides the wearer in a guise of mist, multiplying damage from ghosts by 0.6x. This item can be reforged! ❣ Requires Heart of the Mountain Tier 5."
+"Hunting Traps can be placed near the spawn location of a Shard creature, with time it will eventually catch it.",,,предметов: 4
+Improves Aspect of the End ⋗ +{0} Damage,,,предметов: 4; пример: Improves Aspect of the End ⋗ +75 Damage
+"Increase all of your outgoing burning damage by {0}%. For each second you are on fire additionally increase all burning damage by {1}% up to {2}%. When wearing 2 or more armor pieces of this set, melee attacks from ignited mobs will set you on fire! This item can be reforged! ❣ Requires Combat Skill {3}.",,,"предметов: 4; пример: Increase all of your outgoing burning damage by 200%. For each second you are on fire additionally increase all burning damage by 1.2% up to 50%. When wearing 2 or more armor pieces of this set, melee attacks from ignited mobs will set you on fire! This item can be reforged! ❣ Requires Combat Skill 22."
+Increase the damage of your necromancer summoned mobs by {0}%. Allows the wearer to store and summon an additional 1 souls in their necromancer weapon. This item can be reforged! ❣ Requires The Catacombs Floor VI Completion.,,,предметов: 4; пример: Increase the damage of your necromancer summoned mobs by 20%. Allows the wearer to store and summon an additional 1 souls in their necromancer weapon. This item can be reforged! ❣ Requires The Catacombs Floor VI Completion.
+Increases damage dealt to Sea Creatures by {0}%.,,,предметов: 4; пример: Increases damage dealt to Sea Creatures by 5%.
+Increases damage dealt to Sea Creatures by {0}%. This item can be reforged! ❣ Requires Fishing Skill {1}.,,,предметов: 4; пример: Increases damage dealt to Sea Creatures by 5%. This item can be reforged! ❣ Requires Fishing Skill 5.
+Increases the defense of each armor piece by +{0}%  Defense for each missing percent of HP. This item can be reforged! ❣ Requires Combat Skill {1}.,,,предметов: 4; пример: Increases the defense of each armor piece by +1%  Defense for each missing percent of HP. This item can be reforged! ❣ Requires Combat Skill 16.
+Increases the drop chance of candies from mobs by {0}% during the Spooky Festival. Works while in Accessory Bag!,,,предметов: 4; пример: Increases the drop chance of candies from mobs by 15% during the Spooky Festival. Works while in Accessory Bag!
+Increases the duration of Starfall by {0}x and its range by +1. This item can be reforged! ❣ Requires Combat Skill {1}.,,,предметов: 4; пример: Increases the duration of Starfall by 2x and its range by +1. This item can be reforged! ❣ Requires Combat Skill 8.
+"Increases the strength of Growth, Protection, Feather Falling, Sugar Rush, and True Protection while worn. This item can be reforged! ❣ Requires Combat Skill {0}.",,,"предметов: 4; пример: Increases the strength of Growth, Protection, Feather Falling, Sugar Rush, and True Protection while worn. This item can be reforged! ❣ Requires Combat Skill 16."
+Increases  Speed by +20. This item can be reforged!,,,предметов: 4
+Instant Transmission:,,,предметов: 4
+Island: SkyBlock Hub,,,предметов: 4
+Kill Blazes to gain defense against them and demons.,,,предметов: 4
+Kill Endermen to accumulate defense against them.,,,предметов: 4
+Left-click to pick color!,,,предметов: 4
+Lets you spook other players while worn by punching them with the Great Spook Staff.,,,предметов: 4
+Lured by having a high amount of mana. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4
+Malevolent Hitshield,,,предметов: 4
+Minion Fuel Increases the speed of your minion by {0}%. Unlimited Duration!,,,предметов: 4; пример: Minion Fuel Increases the speed of your minion by 35%. Unlimited Duration!
+"Mob Types:  Glacial,  Humanoid",,,предметов: 4
+"Mob Types:  Magmatic,  Animal",,,предметов: 4
+Monsters at or below your total Fear level will run away from you. Obtained during the Alchemist experiments! This item can be reforged!,,,предметов: 4
+Next Upgrade: +1.5 ({0}/{1}),,,предметов: 4; пример: Next Upgrade: +1.5 (0/1)
+Next Upgrade: +1 ({0}/{1}),,,предметов: 4; пример: Next Upgrade: +1 (0/1)
+Next Upgrade: +30 & +3 ({0}/{1}),,,предметов: 4; пример: Next Upgrade: +30 & +3 (0/100)
+Obtained by combining Lily Pads together until they get so big they,,,предметов: 4
+"Obtained while Mayor Jerry is elected. Contains coins, Skill XP and posh jerry items.",,,предметов: 4
+Only caught with Starter Lava Rod with no enchantments. Bring this to Odger at the top of the Blazing Volcano. * Soulbound *,,,предметов: 4
+Place an orb for {0}m buffing up to 5 players within 30 blocks.,,,предметов: 4; пример: Place an orb for 5m buffing up to 5 players within 30 blocks.
+Position: #{0},,,предметов: 4; пример: Position: #10
+Rebound {0}% of the damage you take back at your enemy. This item can be reforged! ❣ Requires Farming Skill {1}.,,,предметов: 4; пример: Rebound 33% of the damage you take back at your enemy. This item can be reforged! ❣ Requires Farming Skill 5.
+Reduces damage taken from  Mythological mobs by {0}%. This item can be reforged!,,,предметов: 4; пример: Reduces damage taken from  Mythological mobs by 0%. This item can be reforged!
+Reduces the damage you take from withers by {0}% and increases your arrow damage by {1}%.,,,предметов: 4; пример: Reduces the damage you take from withers by 10% and increases your arrow damage by 5%.
+Reduces your health and defense by half and reduces the cost of health-consuming abilities by {0}%. This item can be reforged! ❣ Requires Combat Skill {1}.,,,предметов: 4; пример: Reduces your health and defense by half and reduces the cost of health-consuming abilities by 20%. This item can be reforged! ❣ Requires Combat Skill 22.
+Regen {0} Vitality when killing a mob. Increase the  Health bonus of this armor by 1 (Max 100),,,предметов: 4; пример: Regen 5 Vitality when killing a mob. Increase the  Health bonus of this armor by 1 (Max 100)
+Replenish I,,,предметов: 4
+Scavenger Coins Gained: {0},,,предметов: 4; пример: Scavenger Coins Gained: 0
+Shows that you are a true follower of Kuudra.,,,предметов: 4
+Smash it open to receive experience!,,,предметов: 4
+Sometimes strikes nearby mobs with lightning. It's unstable! This item can be reforged! ❣ Requires Combat Skill {0}.,,,предметов: 4; пример: Sometimes strikes nearby mobs with lightning. It's unstable! This item can be reforged! ❣ Requires Combat Skill 16.
+Spawns a living metal autoarmor which can be assimilated into your own armor.,,,предметов: 4
+"The more  Farming Fortune you have, the more crops you will drop. This item can be reforged! ❣ Requires Farming Skill {0}.",,,"предметов: 4; пример: The more  Farming Fortune you have, the more crops you will drop. This item can be reforged! ❣ Requires Farming Skill 3."
+The stats of this armor change from 0 to {0}% depending on the current light level. Current Light Level,,,предметов: 4; пример: The stats of this armor change from 0 to 200% depending on the current light level. Current Light Level
+This is a Beach Faction Rabbit! Grants +2 Chocolate and {0}x Chocolate per second to your Chocolate Factory.,,,предметов: 4; пример: This is a Beach Faction Rabbit! Grants +2 Chocolate and 0.003x Chocolate per second to your Chocolate Factory.
+This is a City Faction Rabbit! Grants +2 Chocolate and {0}x Chocolate per second to your Chocolate Factory.,,,предметов: 4; пример: This is a City Faction Rabbit! Grants +2 Chocolate and 0.003x Chocolate per second to your Chocolate Factory.
+This is a Country Faction Rabbit! Grants +2 Chocolate and {0}x Chocolate per second to your Chocolate Factory.,,,предметов: 4; пример: This is a Country Faction Rabbit! Grants +2 Chocolate and 0.003x Chocolate per second to your Chocolate Factory.
+This is a Mountain Faction Rabbit! Grants +2 Chocolate and {0}x Chocolate per second to your Chocolate Factory.,,,предметов: 4; пример: This is a Mountain Faction Rabbit! Grants +2 Chocolate and 0.003x Chocolate per second to your Chocolate Factory.
+This item can be reforged! ☠ Requires Spider Slayer {0}.,,,предметов: 4; пример: This item can be reforged! ☠ Requires Spider Slayer 7.
+This item can be reforged! ❣ Requires Catacombs Skill,,,предметов: 4
+This item can be reforged! ❣ Requires Combat Skill {0}. * Co-op Soulbound *,,,предметов: 4; пример: This item can be reforged! ❣ Requires Combat Skill 12. * Co-op Soulbound *
+This item can be reforged! ❣ Requires The Catacombs Floor II Completion.,,,предметов: 4
+This item can be reforged! ❣ Requires The Catacombs Floor V Completion.,,,предметов: 4
+This rotten piece of armor grants {0}% knockback resistance to arrows per piece worn.,,,предметов: 4; пример: This rotten piece of armor grants 15% knockback resistance to arrows per piece worn.
+Throw the Lasso at Forest creatures and hold them still until they lose all their stamina.,,,предметов: 4
+Throw your fishing net at swimming fish to catch them!,,,предметов: 4
+Triple this piece's  Defense and  Strength while on Mining Islands.,,,предметов: 4
+Upgrades your grappling hook and turns you into a true vigilante! Grants a +{0}% chance to find rare Candy. You are the hero this world needs. This item can be reforged!,,,предметов: 4; пример: Upgrades your grappling hook and turns you into a true vigilante! Grants a +5% chance to find rare Candy. You are the hero this world needs. This item can be reforged!
+Upon activating  Ferocity gain 50,,,предметов: 4
+Vitality Cost: 10,,,предметов: 4
+"While on Foraging Islands, throw your Axe at a tree! It will sweep {0}% of the logs it normally would!",,,"предметов: 4; пример: While on Foraging Islands, throw your Axe at a tree! It will sweep 50% of the logs it normally would!"
+"While sneaking, you have permanent Jump Boost II. This item can be reforged!",,,предметов: 4
+Yogs Killed: {0},,,предметов: 4; пример: Yogs Killed: 0
+You are immune to  Heat. This item can be reforged! ❣ Requires Hard Stone Collection II.,,,предметов: 4
+You found: 1 Fairy Soul,,,предметов: 4
+Your arrows have a {0}% chance to bounce to another target after it hits something. This item can be reforged! ❣ Requires Catacombs Skill {1}.,,,предметов: 4; пример: Your arrows have a 25% chance to bounce to another target after it hits something. This item can be reforged! ❣ Requires Catacombs Skill 12.
+⁍ +{0} Strength ⁍ +{1} Attack Speed ⁍ +{2} Speed ⁍ Multiply  Intelligence by {3}x ⁍ +{4} Ferocity against Endermen ⁍ +{5}% damage against Endermen,,,предметов: 4; пример: ⁍ +30 Strength ⁍ +20 Attack Speed ⁍ +10 Speed ⁍ Multiply  Intelligence by 1.25x ⁍ +200 Ferocity against Endermen ⁍ +100% damage against Endermen
+⋗ +2 teleport range ⋗ +3 seconds ⋗ +{0} Strength on cast This item can be reforged! ❣ Requires Combat Skill {1}.,,,предметов: 4; пример: ⋗ +2 teleport range ⋗ +3 seconds ⋗ +5 Strength on cast This item can be reforged! ❣ Requires Combat Skill 16.
+⚑ TIP!,,,предметов: 4
+"❤ Health (MM) : 8,000,000 - 160,000,000",,,предметов: 4
+- Chestplate,,,предметов: 3
+- Enchantment Table (I-II),,,предметов: 3
+- Enchantment Table (I-V) - Experiments (VI) - Bazaar (VI),,,предметов: 3
+- Gloves - Belt - Necklace - Bracelet - Cloak,,,предметов: 3
+Allows you to conceptualize and interact with Wormholes on the Lotus Atoll and Crimson Isle.,,,предметов: 3
+Attuned: Ashen,,,предметов: 3
+Attuned: Spirit,,,предметов: 3
+Backstab Occasionally leaps behind you. Attacks from behind deal +{0}% Damage. Noxious Paralysis Reduces your  Vitality by {1}% and ,,,предметов: 3; пример: Backstab Occasionally leaps behind you. Attacks from behind deal +30% Damage. Noxious Paralysis Reduces your  Vitality by 15% and 
+Basic Brew Use this item in place of an Awkward Potion for certain potions. Adds +{0} Speed to potions with that stat.,,,предметов: 3; пример: Basic Brew Use this item in place of an Awkward Potion for certain potions. Adds +12 Speed to potions with that stat.
+Can be combined with any item with a RIGHT,,,предметов: 3
+Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Frozen Blaze Helmet.,,,предметов: 3
+Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Shark Scale Helmet. Features! ▶ This skin is swappable between 20 hoodie variants.,,,предметов: 3
+Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Superior Dragon Helmet.,,,предметов: 3
+Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Water Hydra Head.,,,предметов: 3
+Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Wither Goggles.,,,предметов: 3
+Combinable in Anvil What happens if you open it? The answer may shock you.,,,предметов: 3
+"Combines the Tiered Bonuses of wearing 0 pieces of the Tater Armor, Cropie Armor, Squash Armor, and Fermento Armor. Grants {0} Farming Fortune. This item can be reforged! ❣ Requires Farming Skill {1}.",,,"предметов: 3; пример: Combines the Tiered Bonuses of wearing 0 pieces of the Tater Armor, Cropie Armor, Squash Armor, and Fermento Armor. Grants 0 Farming Fortune. This item can be reforged! ❣ Requires Farming Skill 50."
+"Consumed on use Pet Items can boost pets in many powerful ways! A pet can only hold one Pet Item, but you can swap it at any time! The pet must be visible to apply the item! Gives +{0}% pet exp for Mining.",,,"предметов: 3; пример: Consumed on use Pet Items can boost pets in many powerful ways! A pet can only hold one Pet Item, but you can swap it at any time! The pet must be visible to apply the item! Gives +30% pet exp for Mining."
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Armadillo pets. This skin is animated!,,,предметов: 3
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Enderman pets.,,,предметов: 3
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Frog pets.,,,предметов: 3
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Goblin pets.,,,предметов: 3
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Griffin pets.,,,предметов: 3
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Monkey pets. This skin is animated!,,,предметов: 3
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Phoenix pets.,,,предметов: 3
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Pigman pets.,,,предметов: 3
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Scatha pets. This skin is animated!,,,предметов: 3
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Silverfish pets.,,,предметов: 3
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Snowman pets.,,,предметов: 3
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Wither Skeleton pets.,,,предметов: 3
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Zombie pets.,,,предметов: 3
+"Consumed on use Use on a Tree with an active Tree Protection Order to lather it with Honeycomb! After {0}m, a unique  Critter will be attracted to the Honeycomb! Type of mob depends upon type of tree lathered.",,,"предметов: 3; пример: Consumed on use Use on a Tree with an active Tree Protection Order to lather it with Honeycomb! After 30m, a unique  Critter will be attracted to the Honeycomb! Type of mob depends upon type of tree lathered."
+Contacts Directory Do Not Disturb Mode,,,предметов: 3
+Contacts Directory Do Not Disturb Mode Ringtones Tic Tac Toe Snake,,,предметов: 3
+Contacts Directory Do Not Disturb Mode Ringtones Tic Tac Toe Snake Speed Dial,,,предметов: 3
+Contacts Directory Do Not Disturb Mode Tic Tac Toe Snake,,,предметов: 3
+Counter: None yet!,,,предметов: 3
+Current Bonus: +0,,,предметов: 3
+Current Bonuses:,,,предметов: 3
+Deal +{0}% damage to Endermen. Receive {1}% less damage from Endermen when held. Gain +{2}☯ Combat Wisdom against Endermen.,,,предметов: 3; пример: Deal +300% damage to Endermen. Receive 12% less damage from Endermen when held. Gain +45☯ Combat Wisdom against Endermen.
+Deal {0}x damage to  Infernal mobs. Deal {1}x damage to  Skeletal mobs. Gain +{2}☯ Combat Wisdom against  Infernal mobs.,,,предметов: 3; пример: Deal 3.5x damage to  Infernal mobs. Deal 2x damage to  Skeletal mobs. Gain +45☯ Combat Wisdom against  Infernal mobs.
+Deal {0}x damage to  Infernal mobs. Deal {1}x damage to  Wither mobs. Gain +{2}☯ Combat Wisdom against  Infernal mobs.,,,предметов: 3; пример: Deal 1.2x damage to  Infernal mobs. Deal 1.1x damage to  Wither mobs. Gain +15☯ Combat Wisdom against  Infernal mobs.
+Deals +{0}% damage to  Undead Mobs for every 1% of your missing health.,,,предметов: 3; пример: Deals +2% damage to  Undead Mobs for every 1% of your missing health.
+Dungeons only!,,,предметов: 3
+"Enrage for {0}s gaining {1} Speed, {2} Damage, and {3} Strength.",,,"предметов: 3; пример: Enrage for 6s gaining 100 Speed, 100 Damage, and 100 Strength."
+Every 10 Magma Cubes killed gives the wearer +{0}  Health and  Intelligence while wearing the set. Max 200 each. This item can be reforged!,,,предметов: 3; пример: Every 10 Magma Cubes killed gives the wearer +1  Health and  Intelligence while wearing the set. Max 200 each. This item can be reforged!
+Every 50 Zombies killed gives the wearer +{0}  Health while wearing the set. Max 500. This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill {1}.,,,предметов: 3; пример: Every 50 Zombies killed gives the wearer +5  Health while wearing the set. Max 500. This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill 18.
+"Farming Pumpkins, Melons, and Cocoa Beans have a {0}% chance of dropping a Squash. Inside the Greenhouse gives a {1}% chance to drop one from any crop grown inside. Grants {2} Farming Fortune. This item can be reforged! ❣ Requires Farming Skill {3}.",,,"предметов: 3; пример: Farming Pumpkins, Melons, and Cocoa Beans have a 0.01% chance of dropping a Squash. Inside the Greenhouse gives a 4.0% chance to drop one from any crop grown inside. Grants 0 Farming Fortune. This item can be reforged! ❣ Requires Farming Skill 30."
+"Farming Sugar Cane, Cacti, Mushrooms, and Nether Warts has a {0}% chance of dropping a Fermento. Inside the Greenhouse gives a {1}% chance to drop one from any crop grown inside. Grants {2} Farming Fortune. This item can be reforged! ❣ Requires Farming Skill {3}.",,,"предметов: 3; пример: Farming Sugar Cane, Cacti, Mushrooms, and Nether Warts has a 0.005% chance of dropping a Fermento. Inside the Greenhouse gives a 2.0% chance to drop one from any crop grown inside. Grants 0 Farming Fortune. This item can be reforged! ❣ Requires Farming Skill 35."
+Farming Tool Slices through cactus instantly!,,,предметов: 3
+"Farming Wheat, Carrots, and Potatoes has a {0}% chance of dropping a Cropie. Inside the Greenhouse gives a {1}% chance to drop one from any crop grown inside. Grants {2} Farming Fortune. This item can be reforged! ❣ Requires Farming Skill {3}.",,,"предметов: 3; пример: Farming Wheat, Carrots, and Potatoes has a 0.03% chance of dropping a Cropie. Inside the Greenhouse gives a 12.0% chance to drop one from any crop grown inside. Grants 0 Farming Fortune. This item can be reforged! ❣ Requires Farming Skill 20."
+"Farming Wild Rose, Sunflower, and Moonflower have a {0}% chance of dropping a Helianthus. Inside the Greenhouse gives a {1}% chance to drop one from any crop grown inside. Also combines the Tiered Bonuses of wearing 0 pieces of the Tater Armor, Cropie Armor, and Squash Armor. Grants {2} Farming Fortune. This item can be reforged! ❣ Requires Farming Skill {3}.",,,"предметов: 3; пример: Farming Wild Rose, Sunflower, and Moonflower have a 0.002% chance of dropping a Helianthus. Inside the Greenhouse gives a 0.8% chance to drop one from any crop grown inside. Also combines the Tiered Bonuses of wearing 0 pieces of the Tater Armor, Cropie Armor, and Squash Armor. Grants 0 Farming Fortune. This item can be reforged! ❣ Requires Farming Skill 40."
+Found in The Catacombs.,,,предметов: 3
+Found when lathering Fig Trees.,,,предметов: 3
+Found when lathering Helix Trees.,,,предметов: 3
+Found when lathering Mangrove Trees.,,,предметов: 3
+"Gain +{0}  Defense,  Strength, and  Intelligence for each bat you have summoned. Works with Spirit Sceptre, Witch Mask, and the Bat Pet! Works while in Accessory Bag!",,,"предметов: 3; пример: Gain +10  Defense,  Strength, and  Intelligence for each bat you have summoned. Works with Spirit Sceptre, Witch Mask, and the Bat Pet! Works while in Accessory Bag!"
+Gain +{0} Ferocity against Endermen for {1}s,,,предметов: 3; пример: Gain +400 Ferocity against Endermen for 4s
+Get {0}% off on most shops. * Soulbound * Works while in Accessory Bag!,,,предметов: 3; пример: Get 2% off on most shops. * Soulbound * Works while in Accessory Bag!
+Grants +{0}☯ Mining Wisdom on Jerry's Workshop. Works while in Accessory Bag!,,,предметов: 3; пример: Grants +15☯ Mining Wisdom on Jerry's Workshop. Works while in Accessory Bag!
+Grants +{0} Intelligence.,,,предметов: 3; пример: Grants +25 Intelligence.
+Grants +{0} Fishing Speed.,,,предметов: 3; пример: Grants +30 Fishing Speed.
+Grants +{0} Health Regen.,,,предметов: 3; пример: Grants +10 Health Regen.
+Grants +{0} Treasure Chance while on the Backwater Bayou. One man's trash is another man's treasure. Works while in Accessory Bag!,,,предметов: 3; пример: Grants +7.5 Treasure Chance while on the Backwater Bayou. One man's trash is another man's treasure. Works while in Accessory Bag!
+Grants +{0} Hunting Fortune on Water Shards caught with this net.,,,предметов: 3; пример: Grants +10 Hunting Fortune on Water Shards caught with this net.
+Grants a random +{0} Farming Fortune stat during Jacob's Farming Contest. Works while in Accessory Bag!,,,предметов: 3; пример: Grants a random +25 Farming Fortune stat during Jacob's Farming Contest. Works while in Accessory Bag!
+Healing Wands heal +{0}%. Gain +100 against  Undead mobs.,,,предметов: 3; пример: Healing Wands heal +50%. Gain +100 against  Undead mobs.
+Healing Wands heal +{0}%. Gain +100 against  Undead mobs. Deal +{1}% damage to  Undead mobs but {2}% to all other mobs.,,,предметов: 3; пример: Healing Wands heal +50%. Gain +100 against  Undead mobs. Deal +100% damage to  Undead mobs but 1% to all other mobs.
+Heals the wearer for 10 per second for 5 seconds when hit by a projectile. This item can be reforged!,,,предметов: 3
+Hunting Tool Grants {0}❣ Charm Chance.,,,предметов: 3; пример: Hunting Tool Grants 1❣ Charm Chance.
+Increase the damage you deal with arrows by an extra {0}%. This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill {1}.,,,предметов: 3; пример: Increase the damage you deal with arrows by an extra 25%. This item is Undead ! This item can be reforged! ❣ Requires Catacombs Skill 9.
+Increases bow damage by {0}%.,,,предметов: 3; пример: Increases bow damage by 75%.
+Increases damage dealt to Dragons by {0}%. Created from ripping The End of its fauna. Works while in Accessory Bag!,,,предметов: 3; пример: Increases damage dealt to Dragons by 5%. Created from ripping The End of its fauna. Works while in Accessory Bag!
+Increases the chance for crops to mutate by {0}%. * Soulbound * Works while in Accessory Bag!,,,предметов: 3; пример: Increases the chance for crops to mutate by 15%. * Soulbound * Works while in Accessory Bag!
+Increases the duration of any consumed Potion by {0}%. Works while in Accessory Bag!,,,предметов: 3; пример: Increases the duration of any consumed Potion by 50%. Works while in Accessory Bag!
+Increases the speed of your Pocket Black Holes by {0}%. Works while in Accessory Bag!,,,предметов: 3; пример: Increases the speed of your Pocket Black Holes by 15%. Works while in Accessory Bag!
+Internalized: {0}⸎ Soulflow,,,предметов: 3; пример: Internalized: 0⸎ Soulflow
+Island: Crimson Isle,,,предметов: 3
+Island: Dwarven Mines,,,предметов: 3
+Island: Mushroom Desert,,,предметов: 3
+Island: Spider's Den,,,предметов: 3
+Island: The End,,,предметов: 3
+Island: The Park,,,предметов: 3
+Island: Torrhus Canyon,,,предметов: 3
+Left-click to speed dial!,,,предметов: 3
+"Lets you break fire pillars {0}x faster, healing you for {1}% of your max ❤ over {2}s.",,,"предметов: 3; пример: Lets you break fire pillars 2x faster, healing you for 15% of your max ❤ over 3s."
+"Life Drain Drains health every few seconds. Pestilence Deals AOE damage every second, shredding armor by {0}%.",,,"предметов: 3; пример: Life Drain Drains health every few seconds. Pestilence Deals AOE damage every second, shredding armor by 25%."
+Limit of 3 Traps,,,предметов: 3
+Logs Cut: {0},,,предметов: 3; пример: Logs Cut: 0
+Max Souls: {0},,,предметов: 3; пример: Max Souls: 2
+Max health set to 150❤. Deal +{0}% damage! Very stylish. This item can be reforged!,,,предметов: 3; пример: Max health set to 150❤. Deal +100% damage! Very stylish. This item can be reforged!
+Max health set to 250❤. Deal +{0}% damage! Very stylish. This item can be reforged!,,,предметов: 3; пример: Max health set to 250❤. Deal +150% damage! Very stylish. This item can be reforged!
+Max health set to 75❤. Deal +{0}% damage! Very stylish. This item can be reforged!,,,предметов: 3; пример: Max health set to 75❤. Deal +50% damage! Very stylish. This item can be reforged!
+Maximum Burrow Chain Length: {0},,,предметов: 3; пример: Maximum Burrow Chain Length: 4
+Mob Type:  Undead,,,предметов: 3
+"Mob Type:  Woodland,  Airborne",,,предметов: 3
+"Mob Types:  Airborne,  Critter",,,предметов: 3
+"Mob Types:  Animal,  Arcane",,,предметов: 3
+"Mob Types:  Aquatic,  Critter",,,предметов: 3
+"Mob Types:  Construct,  Woodland",,,предметов: 3
+"Mob Types:  Humanoid,  Subterranean",,,предметов: 3
+"Mob Types:  Magmatic,  Cubic",,,предметов: 3
+"Mob Types:  Woodland,  Animal,  Critter",,,предметов: 3
+"Mob Types:  Woodland,  Aquatic,  Undead",,,предметов: 3
+Monster melee attacks reduce 1 less  Rift Time.,,,предметов: 3
+Monsters at or below Level {0} will no longer target you. Works while in Accessory Bag!,,,предметов: 3; пример: Monsters at or below Level 25 will no longer target you. Works while in Accessory Bag!
+Next Upgrade: +1 ({0}/{1}),,,"предметов: 3; пример: Next Upgrade: +1 (0/2,000)"
+Obtained during the Alchemist experiments! Works while in Accessory Bag!,,,предметов: 3
+"On hit, heal for 200 + {0}%❤ after {1}s if the Hellion Shield has switched attunement. This item can be reforged! ☠ Requires Blaze Slayer {2}.",,,"предметов: 3; пример: On hit, heal for 200 + 4%❤ after 6s if the Hellion Shield has switched attunement. This item can be reforged! ☠ Requires Blaze Slayer 6."
+Only appears during Cult of the Fallen Star meetings.,,,предметов: 3
+Pet Luck: +{0},,,предметов: 3; пример: Pet Luck: +{PET_LUCK}
+Place an orb for {0}m buffing up to 5 players within 18 blocks.,,,предметов: 3; пример: Place an orb for 1m buffing up to 5 players within 18 blocks.
+Place in a Garden plot and fill with bait to catch  Pests while offline.,,,предметов: 3
+"Place the Black Hole for {0}s, and it'll start pulling low HP monsters towards it.",,,"предметов: 3; пример: Place the Black Hole for 180s, and it'll start pulling low HP monsters towards it."
+Playtime: {0}h,,,предметов: 3; пример: Playtime: 15h
+Precursor Drone to give it this item!,,,предметов: 3
+RARE and above Garden Visitors have a {0}% higher chance to arrive. Works while in Accessory Bag!,,,предметов: 3; пример: RARE and above Garden Visitors have a 12% higher chance to arrive. Works while in Accessory Bag!
+Reduces the cooldown for throwing your Foraging Axe by {0}%. Works while in Accessory Bag!,,,предметов: 3; пример: Reduces the cooldown for throwing your Foraging Axe by 15%. Works while in Accessory Bag!
+Reduces the effect of poison by {0}%. Works while in Accessory Bag!,,,предметов: 3; пример: Reduces the effect of poison by 50%. Works while in Accessory Bag!
+Reel in creatures caught by the Lasso each time their stamina depletes.  Critters lose stamina {0}% faster.,,,предметов: 3; пример: Reel in creatures caught by the Lasso each time their stamina depletes.  Critters lose stamina 40% faster.
+Right click to shoot!,,,предметов: 3
+Right-click on your wisp to upgrade it!,,,предметов: 3
+Score: {0},,,"предметов: 3; пример: Score: 5,175"
+Select a nozzle and material for spraying. Certain materials attract certain types of  Pests.,,,предметов: 3
+Selected Material: Compost,,,предметов: 3
+"Sends out a Ding when within 20 blocks of an unlooted Frozen Corpse! It's an opt-out system, after all. * Soulbound * Works while in Accessory Bag!",,,предметов: 3
+Ship Part Bring this item to Captain Baha. Grants +{0}☯ Fishing Wisdom when attached to your Ship. * Soulbound *,,,предметов: 3; пример: Ship Part Bring this item to Captain Baha. Grants +0.5☯ Fishing Wisdom when attached to your Ship. * Soulbound *
+Shoot the flare up in the sky for {0}m buffing up to 8 players within 40 blocks.,,,предметов: 3; пример: Shoot the flare up in the sky for 3m buffing up to 8 players within 40 blocks.
+Shoots a spirit that deals {0} damage on impact.,,,предметов: 3; пример: Shoots a spirit that deals 8000 damage on impact.
+Show the way to the next or nearby Griffin burrow.,,,предметов: 3
+Snowballs: {0}/{1},,,"предметов: 3; пример: Snowballs: 0/10,000"
+Soulflow from abilities is drained from your internalized ⸎. ☠ Requires Enderman Slayer {0}. Works while in Accessory Bag!,,,предметов: 3; пример: Soulflow from abilities is drained from your internalized ⸎. ☠ Requires Enderman Slayer 5. Works while in Accessory Bag!
+Specialty amount: 1 to 3,,,предметов: 3
+Specialty amount: 2 to 3,,,предметов: 3
+Specialty amount: 3 to 7,,,предметов: 3
+Specialty: Blaze Rod,,,предметов: 3
+Specialty: Crude Gabagool,,,предметов: 3
+Specialty: Glowstone Dust,,,предметов: 3
+Specialty: Magma Cream,,,предметов: 3
+Specialty: Nether Wart,,,предметов: 3
+Sprays your selected material onto the Garden plot you are on. Lasts for {0}m.,,,предметов: 3; пример: Sprays your selected material onto the Garden plot you are on. Lasts for 45m.
+Spreads water in a larger area at once.,,,предметов: 3
+Stinks up your entire accessory bag - somebody clearly didn't wash their hands after making a stew. Works while in Accessory Bag!,,,предметов: 3
+Swap between Ashen and Auric mode in order to attack through Hellion Shields.,,,предметов: 3
+Swap between Spirit and Crystal mode in order to attack through Hellion Shields.,,,предметов: 3
+Take {0}% less damage from Sea Creatures. Works while in Accessory Bag!,,,предметов: 3; пример: Take 15% less damage from Sea Creatures. Works while in Accessory Bag!
+Talk to all three brothers to unlock the Wyld Sword,,,предметов: 3
+They are a little washed up.,,,предметов: 3
+"They lie dormant but aware, looking to spook fatigued explorers.",,,предметов: 3
+"This bottle is empty, I wonder if there is a way to charge it up...",,,предметов: 3
+This is a Beach Faction Rabbit! Grants +4 Chocolate and {0}x Chocolate per second to your Chocolate Factory.,,,предметов: 3; пример: This is a Beach Faction Rabbit! Grants +4 Chocolate and 0.004x Chocolate per second to your Chocolate Factory.
+This is a City Faction Rabbit! Grants +4 Chocolate and {0}x Chocolate per second to your Chocolate Factory.,,,предметов: 3; пример: This is a City Faction Rabbit! Grants +4 Chocolate and 0.004x Chocolate per second to your Chocolate Factory.
+This is a Country Faction Rabbit! Grants +4 Chocolate and {0}x Chocolate per second to your Chocolate Factory.,,,предметов: 3; пример: This is a Country Faction Rabbit! Grants +4 Chocolate and 0.004x Chocolate per second to your Chocolate Factory.
+This is a Mountain Faction Rabbit! Grants +4 Chocolate and {0}x Chocolate per second to your Chocolate Factory.,,,предметов: 3; пример: This is a Mountain Faction Rabbit! Grants +4 Chocolate and 0.004x Chocolate per second to your Chocolate Factory.
+This item can be reforged! ☠ Requires Blaze Slayer {0}.,,,предметов: 3; пример: This item can be reforged! ☠ Requires Blaze Slayer 7.
+This weapon can be used to clear webs left by the Tarantula Broodfather! This item can be reforged! ☠ Requires Spider Slayer {0}.,,,предметов: 3; пример: This weapon can be used to clear webs left by the Tarantula Broodfather! This item can be reforged! ☠ Requires Spider Slayer 2.
+Throw Distance: +{0}%,,,предметов: 3; пример: Throw Distance: +150%
+Trees smeared with Honeycomb attract mobs {0}% faster. Works while in Accessory Bag!,,,предметов: 3; пример: Trees smeared with Honeycomb attract mobs 15% faster. Works while in Accessory Bag!
+Use to reveal and dig up Griffin Burrows in the hub while Diana's Mythological Ritual is active.,,,предметов: 3
+Visitors give +{0}% Copper. Works while in Accessory Bag!,,,предметов: 3; пример: Visitors give +5% Copper. Works while in Accessory Bag!
+"Wear to prove you love Jerry, or wear to prove you hate Jerry.",,,предметов: 3
+When fishing in Wormholes:,,,предметов: 3
+"While in combat on the Crimson Isle, spawn a pool every 8s. Bathing in it heals {0}%❤ now and {1}%❤/s for {2}s.",,,"предметов: 3; пример: While in combat on the Crimson Isle, spawn a pool every 8s. Bathing in it heals 15%❤ now and 4%❤/s for 8s."
+Why are we still here? Just to suffer? Works while in Accessory Bag!,,,предметов: 3
+You can only have 1 Ultimate Enchantment on an item!,,,предметов: 3
+You pick up crates {0}% faster. You build the ballista {1}% faster. Works while in Accessory Bag!,,,предметов: 3; пример: You pick up crates 30% faster. You build the ballista 15% faster. Works while in Accessory Bag!
+☠ Requires Blaze Slayer {0}.,,,предметов: 3; пример: ☠ Requires Blaze Slayer 6.
+☠ Requires Enderman Slayer {0}.,,,предметов: 3; пример: ☠ Requires Enderman Slayer 7.
+❣ Requires Combat Skill {0}. ❣ Requires Target Practice I. Stats added when shot!,,,предметов: 3; пример: ❣ Requires Combat Skill 8. ❣ Requires Target Practice I. Stats added when shot!
+❣ Requires Garden Level {0}.,,,предметов: 3; пример: ❣ Requires Garden Level 5.
+➜ +{0} Bonus Pest Chance while in a sprayed plot. ➜  Pests are {1}x more likely to spawn in sprayed plots.,,,предметов: 3; пример: ➜ +50 Bonus Pest Chance while in a sprayed plot. ➜  Pests are 2x more likely to spawn in sprayed plots.
+Right-click on your summoned pet to,,,"предметов: 450; это начало фразы, дальше: give it this item! | ФРАГМЕНТ (начало фразы). Продолжения в соседней строке: give it this item! / apply this skin! / feed it! / remove its item! / use! — переводи как начало, чтобы подходило к ним."
+apply this skin!,,,"предметов: 370; это конец фразы, начало: Right-click on your summoned pet to | ФРАГМЕНТ (конец фразы), начало: Right-click on your summoned pet to"
+with the item's rarity:,,,"предметов: 86; это конец фразы, начало: Reforge Stone Combinable in Anvil Applies the Jerry's reforge when combined with Aspect of the Jerry and Aspect of the Jerry, Signature Edition. Use with your favorite Aspect of the Jerry. Grants the following stats that scale | ФРАГМЕНТ (продолжение). Предыдущая строка «Grants the following stats that scale» переводится нейросетью; переводи как продолжение."
+give it this item!,,,"предметов: 66; это конец фразы, начало: Right-click on your summoned pet to | ФРАГМЕНТ (конец фразы), начало: Right-click on your summoned pet to"
+"Every 1s, dealing Magic Damage from an",,,"предметов: 20; это начало фразы, дальше: ability grants 1 stack of Ѫ Arcane Energy. | ФРАГМЕНТ (начало фразы), дальше: ability grants 1 stack of Ѫ Arcane Energy."
+ability grants 1 stack of Ѫ Arcane Energy.,,,"предметов: 20; это конец фразы, начало: Every 1s, dealing Magic Damage from an | ФРАГМЕНТ (конец фразы), начало: Every 1s, dealing Magic Damage from an"
+Right-click to use or Left-click to,,,"предметов: 12; это начало фразы, дальше: change the radius it effects. | ФРАГМЕНТ (начало фразы), дальше: change the radius it effects."
+change the radius it effects.,,,"предметов: 12; это конец фразы, начало: Right-click to use or Left-click to | ФРАГМЕНТ (конец фразы), начало: Right-click to use or Left-click to"
+feed it!,,,"предметов: 8; это конец фразы, начало: Right-click on your summoned pet to | ФРАГМЕНТ (конец фразы), начало: Right-click on your summoned pet to"
+Right-click to open this bundle,,,"предметов: 5; это начало фразы, дальше: containing 5 enchanted books. * Soulbound * | ФРАГМЕНТ (начало фразы); дальше идёт «containing 5 enchanted books. * Soulbound *» (переводится нейросетью)."
+Consume to gain the Cookie Buff for,,,"предметов: 4 | ФРАГМЕНТ (начало фразы), следующая строка: 4 days:"
+Costs {0}⸎ Soulflow per {1}s in combat,,,"предметов: 4; пример: Costs 2⸎ Soulflow per 5s in combat; это начало фразы, дальше: while sneaking: | ФРАГМЕНТ (начало фразы), дальше: while sneaking:. Плейсхолдеры {0} и {1} сохранить."
+Reduces damage from Withers by,,,"предметов: 4 | ФРАГМЕНТ (начало фразы), следующая строка: 5%"
+Right-click on your Kuudra Pet to,,,"предметов: 4; это начало фразы, дальше: apply this upgrade! * Soulbound * | ФРАГМЕНТ (начало фразы), дальше: apply this upgrade! * Soulbound *"
+apply this upgrade! * Soulbound *,,,"предметов: 4; это конец фразы, начало: Right-click on your Kuudra Pet to | ФРАГМЕНТ (конец фразы), начало: Right-click on your Kuudra Pet to"
+respective commands:,,,"предметов: 4; это конец фразы, начало: ‣ Ability to gain Bits! ‣ +25☯ on all Wisdom stats ‣ +15 Magic Find ‣ Keep coins on death ‣ Permafly on private islands and gardens ‣ Quick access to some menus using their | ФРАГМЕНТ (продолжение). Предыдущая строка «Quick access to some menus using their» переводится нейросетью; переводи как продолжение."
+while sneaking:,,,"предметов: 4; это конец фразы, начало: Costs 2⸎ Soulflow per 5s in combat | ФРАГМЕНТ (конец фразы), начало: Costs 2⸎ Soulflow per 5s in combat"
+Right-click your summoned pet to,,,"предметов: 3; это начало фразы, дальше: ride it! Moves faster based on your  Speed. | ФРАГМЕНТ (начало фразы), дальше: ride it! / morph into it! / ride it! Moves faster based on your Speed."
+"Spirit Item: When turned into a ghost,",,,"предметов: 3; это начало фразы, дальше: this item becomes a Ghost Ability. | ФРАГМЕНТ (начало фразы), дальше: this item becomes a Ghost Ability."
+team while holding this item to feed it to them! Feeding a slice of cake to another player gives both of you a reward! * Soulbound *,,,"предметов: 3; это конец фразы, начало: Right-Click on a player on the BLUE | ФРАГМЕНТ (продолжение). Предыдущая строка «Right-Click on a player on the BLUE» переводится нейросетью; переводи как продолжение."
+this item becomes a Ghost Ability.,,,"предметов: 3; это конец фразы, начало: Spirit Item: When turned into a ghost, | ФРАГМЕНТ (конец фразы), начало: Spirit Item: When turned into a ghost,"

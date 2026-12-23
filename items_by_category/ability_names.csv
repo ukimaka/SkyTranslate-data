@@ -414,7 +414,7 @@ Overheal,Избыток сил,SHEEP;2;SHEEP;3;SHEEP;4,3,Overheal
 Overindulgence,Ненасытность,CROWN_OF_AVARICE;CROWN_OF_AVARICE_CELEBRATION,2,Ability: Overindulgence
 Pack Leader,Вожак стаи,WOLF;2;WOLF;3;WOLF;4,3,Pack Leader
 Pack Mentality,Стайный инстинкт,POOCH_SWORD,1,Ability: Pack Mentality
-Pack Slayer,Охотник на стаю,HOUND;4,1,Pack Slayer
+Pack Slayer,Убийца стаи,HOUND;4,1,Pack Slayer
 Park Enjoyer,Любитель парка,JUNGLE_AXE,1,Ability: Park Enjoyer
 Park Enthusiast,Знаток Парка,TREECAPITATOR_AXE,1,Ability: Park Enthusiast
 Parley,Переговоры,ASPECT_OF_THE_JERRY;ASPECT_OF_THE_JERRY_SIGNATURE,2,Ability: Parley  RIGHT CLICK
@@ -529,7 +529,7 @@ Soiling! Soiling! Soiling!,Грязюка! Грязюка! Грязюка!,ARMAD
 Sonar,Сонар,BAT;5,1,Sonar
 Soulcry,Крик души,ATOMSPLIT_KATANA;VOIDEDGE_KATANA;VORPAL_KATANA,3,Ability: Soulcry  RIGHT CLICK
 Soulward,Оберег души,SOUL_ESOWARD,1,Ability: Soulward  RIGHT CLICK
-Sowledge,Мудросев,SOWLEDGE_GARDEN_CHIP,1,Ability: Sowledge
+Sowledge,Ростки знаний,SOWLEDGE_GARDEN_CHIP,1,Ability: Sowledge
 Sparkle,Искриться,SUNFLOWER_HEAD,1,Ability: Sparkle  RIGHT CLICK
 Spawn,Призвать,LM_EGG_BOOTS;LM_EGG_CAP;LM_EGG_CHEST;LM_EGG_LEGS,4,Ability: Spawn  RIGHT CLICK
 Speed Boost,Ускорение,ROGUE_SWORD,1,Ability: Speed Boost  RIGHT CLICK
@@ -604,7 +604,7 @@ Triple Shot,Тройной выстрел,RUNAANS_BOW,1,Ability: Triple Shot
 Trophy Bait,Трофейная наживка,KUUDRA;3;KUUDRA;4,2,Trophy Bait
 Trophy Fish pickups of BRONZE,Трофейная рыба БРОНЗОВОГО качества,BRONZE_TROPHY_FISHING_SACK,1,Trophy Fish pickups of BRONZE
 Trophy Fish pickups of SILVER,Трофейная рыба СЕРЕБРЯНОГО качества,SILVER_TROPHY_FISHING_SACK,1,Trophy Fish pickups of SILVER
-True Dwarth,Истинный дварвер,ROYAL_COMPASS,1,Ability: True Dwarth  RIGHT CLICK
+True Dwarth,Истинный дварф,ROYAL_COMPASS,1,Ability: True Dwarth  RIGHT CLICK
 Trunk Efficiency,КПД хобота,ELEPHANT;4;ELEPHANT;5,2,Trunk Efficiency
 Try Your Luck,Испытать удачу,ARCHFIEND_DICE;HIGH_CLASS_ARCHFIEND_DICE,2,Ability: Try Your Luck  RIGHT CLICK
 Tug,Рывок,ENTANGLER_LASSO,1,Ability: Tug
@@ -615,7 +615,7 @@ Turtle Tactics,Тактика черепахи,TURTLE;3;TURTLE;4,2,Turtle Tactic
 Tusk Luck,Клыкастая удача,MAMMOTH;4,1,Tusk Luck
 Typo,Опечатка,SPELLING_STICK,1,Ability: Typo
 Tyrant,Тиран,TYRANNOSAURUS;4,1,Tyrant
-Undead Slayer,Охотник на нежить,GHOUL;3;GHOUL;4,2,Undead Slayer
+Undead Slayer,Убийца нежити,GHOUL;3;GHOUL;4,2,Undead Slayer
 Unflippable,Неопрокидываемый,TURTLE;4,1,Unflippable
 Unyielding,Несгибаемый,ANKYLOSAURUS;4,1,Unyielding
 Vacuum HOLD,Пылесосить (УДЕРЖИВАТЬ),INFINI_VACUUM;INFINI_VACUUM_HOOVERIUS;SKYMART_HYPER_VACUUM;SKYMART_TURBO_VACUUM;SKYMART_VACUUM;TURBOMAX_VACUUM,6,Ability: Vacuum  HOLD RIGHT CLICK

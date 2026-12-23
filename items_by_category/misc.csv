@@ -5095,7 +5095,12 @@ Shows the way towards the nearest Emissary
 while in the Dwarven Mines.
 Cooldown: 3s
 * Co-op Soulbound *
-RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Royal_Compass,neu
+RARE","Ability: True Dwarth  RIGHT CLICK
+Указывает путь к ближайшему
+эмиссару в Шахтах дворфов.
+Перезарядка: 3 сек.
+* Co-op Soulbound *
+RARE",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Royal_Compass,neu
 ROYAL_JELLY,ROYAL_JELLY,Royal Jelly,item,Misc,pet,1,MYTHIC,minecraft:skull,,NONE,"Use at Kat to upgrade Bee Pets to
 Mythic rarity.
 MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Royal_Jelly,neu
@@ -5488,7 +5493,7 @@ This exclusive Halloween cosmetic
 can be placed on your island or
 traded.
 EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Skull_Vase,neu
-SLAYER_ENERGY_DRINK,SLAYER_ENERGY_DRINK,Slayer© Energy Drink,item,Misc,slayer,1,COMMON,minecraft:skull,Энергетик «Охотник©»,TRANSLATED,"Basic Brew
+SLAYER_ENERGY_DRINK,SLAYER_ENERGY_DRINK,Slayer© Energy Drink,item,Misc,slayer,1,COMMON,minecraft:skull,Энергетик «Убийца©»,TRANSLATED,"Basic Brew
 Use this item in place of an
 Awkward Potion for certain
 potions.
