@@ -7,7 +7,15 @@ Redeem Chips to increase their rarity!
 Right-Click to redeem!
 Shift Right-Click to redeem all!
 * Soulbound *
-RARE GARDEN CHIP",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cropshot_Chip,neu
+RARE GARDEN CHIP","Garden Chip
+Ability: Cropshot
+Даёт +3 фермерской удачи за каждый уровень
+чипа!
+Redeem Chips to increase their rarity!
+Right-Click to redeem!
+Shift Right-Click to redeem all!
+* Soulbound *
+RARE GARDEN CHIP",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Cropshot_Chip,neu
 CROPSHOT_GARDEN_CHIP,CROPSHOT_GARDEN_CHIP,Cropshot Chip,item,Skills,farming,1,RARE,minecraft:paper,Чип Культуромёт,TRANSLATED,"Garden Chip
 Ability: Cropshot
 Grants +3 Farming Fortune per
@@ -15,7 +23,14 @@ Chip Level!
 Redeem Chips to increase their rarity!
 Right-Click to redeem!
 Shift Right-Click to redeem all!
-RARE GARDEN CHIP",,TODO,https://hypixelskyblock.minecraft.wiki/w/Cropshot_Chip,neu
+RARE GARDEN CHIP","Garden Chip
+Ability: Cropshot
+Даёт +3 фермерской удачи за каждый уровеь
+чипа!
+Redeem Chips to increase their rarity!
+Right-Click to redeem!
+Shift Right-Click to redeem all!
+RARE GARDEN CHIP",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Cropshot_Chip,neu
 EVERGREEN_GARDEN_CHIP,EVERGREEN_GARDEN_CHIP,Evergreen Chip,item,Skills,"farming,mining",1,RARE,minecraft:paper,Вечнозелёный чип,TRANSLATED,"Garden Chip
 Ability: Evergreen
 Gain 2% more base crops when
@@ -24,7 +39,14 @@ Chip Level!
 Redeem Chips to increase their rarity!
 Right-Click to redeem!
 Shift Right-Click to redeem all!
-RARE GARDEN CHIP",,TODO,https://hypixelskyblock.minecraft.wiki/w/Evergreen_Chip,neu
+RARE GARDEN CHIP","Garden Chip
+Ability: Evergreen
+Даёт на 2% больше базовых культур в теплице за
+каждый уровень чипа!
+Redeem Chips to increase their rarity!
+Right-Click to redeem!
+Shift Right-Click to redeem all!
+RARE GARDEN CHIP",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Evergreen_Chip,neu
 HYPERCHARGE_GARDEN_CHIP,HYPERCHARGE_GARDEN_CHIP,Hypercharge Chip,item,Skills,farming,1,RARE,minecraft:paper,Чип Сверхзаряд,TRANSLATED,"Garden Chip
 Ability: Hypercharge
 Temporary  Farming Fortune buffs
@@ -32,7 +54,14 @@ are 3% stronger per Chip Level!
 Redeem Chips to increase their rarity!
 Right-Click to redeem!
 Shift Right-Click to redeem all!
-RARE GARDEN CHIP",,TODO,https://hypixelskyblock.minecraft.wiki/w/Hypercharge_Chip,neu
+RARE GARDEN CHIP","Garden Chip
+Ability: Hypercharge
+Временные бонусы к  фермерской удаче усиливаются на 3%
+за каждый уровень чипа!
+Redeem Chips to increase their rarity!
+Right-Click to redeem!
+Shift Right-Click to redeem all!
+RARE GARDEN CHIP",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Hypercharge_Chip,neu
 MECHAMIND_GARDEN_CHIP,MECHAMIND_GARDEN_CHIP,Mechamind Chip,item,Skills,"farming,mining",1,RARE,minecraft:paper,Чип Мехамозг,TRANSLATED,"Garden Chip
 Ability: Mechamind
 Grants 1.5% more Farming Tool
@@ -40,7 +69,14 @@ Experience per Chip Level!
 Redeem Chips to increase their rarity!
 Right-Click to redeem!
 Shift Right-Click to redeem all!
-RARE GARDEN CHIP",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mechamind_Chip,neu
+RARE GARDEN CHIP","Garden Chip
+Ability: Mechamind
+Даёт на 1.5% больше опыта для фермерских
+иснтрументов за каждый уровень чипа!
+Redeem Chips to increase their rarity!
+Right-Click to redeem!
+Shift Right-Click to redeem all!
+RARE GARDEN CHIP",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Mechamind_Chip,neu
 OVERDRIVE_GARDEN_CHIP,OVERDRIVE_GARDEN_CHIP,Overdrive Chip,item,Skills,farming,1,RARE,minecraft:paper,Чип Нитро,TRANSLATED,"Garden Chip
 Ability: Overdrive
 Grants +5 Crop Fortune for the
@@ -49,7 +85,14 @@ Contest per Chip Level!
 Redeem Chips to increase their rarity!
 Right-Click to redeem!
 Shift Right-Click to redeem all!
-RARE GARDEN CHIP",,TODO,https://hypixelskyblock.minecraft.wiki/w/Overdrive_Chip,neu
+RARE GARDEN CHIP","Garden Chip
+Ability: Overdrive
+Даёт +5 удачи культур для активных культур на конкурсе Джейкоба за каждый уровень чипа.
+Contest per Chip Level!
+Redeem Chips to increase their rarity!
+Right-Click to redeem!
+Shift Right-Click to redeem all!
+RARE GARDEN CHIP",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Overdrive_Chip,neu
 QUICKDRAW_GARDEN_CHIP,QUICKDRAW_GARDEN_CHIP,Quickdraw Chip,item,Skills,farming,1,RARE,minecraft:paper,Чип Зазывала,TRANSLATED,"Garden Chip
 Ability: Quickdraw
 Decreases the time for Visitors to
@@ -58,10 +101,17 @@ appear when harvesting crops by
 Redeem Chips to increase their rarity!
 Right-Click to redeem!
 Shift Right-Click to redeem all!
-RARE GARDEN CHIP",,TODO,https://hypixelskyblock.minecraft.wiki/w/Quickdraw_Chip,neu
+RARE GARDEN CHIP","Garden Chip
+Ability: Quickdraw
+Сокращает время появления посетителей при сборе 
+культур на 1.5% за каждый уровень чипа!
+Redeem Chips to increase their rarity!
+Right-Click to redeem!
+Shift Right-Click to redeem all!
+RARE GARDEN CHIP",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Quickdraw_Chip,neu
 SKYBLOCK_RANDOM_SKILL_XP,SKYBLOCK_RANDOM_SKILL_XP,Random Skill XP,item,Skills,,1,,minecraft:dye,,NONE,"Used for NEU NPC-Shops
 a SPECIAL a",,TODO,,neu
-RAREFINDER_GARDEN_CHIP,RAREFINDER_GARDEN_CHIP,Rarefinder Chip,item,Skills,farming,1,RARE,minecraft:paper,Чип редкоцвет,TRANSLATED,"Garden Chip
+RAREFINDER_GARDEN_CHIP,RAREFINDER_GARDEN_CHIP,Rarefinder Chip,item,Skills,farming,1,RARE,minecraft:paper,Чип Пышноцвет,TRANSLATED,"Garden Chip
 Ability: Rarefinder
 Grants +1.5 Overbloom per Chip
 Level!
@@ -70,7 +120,7 @@ Right-Click to redeem!
 Shift Right-Click to redeem all!
 RARE GARDEN CHIP","Garden Chip
 Ability: Rarefinder
-Даёт +1.5 Overbloom per Chip
+Даёт +1.5 пышности за каждый уровень чипа!
 Level!
 Redeem Chips to increase their rarity!
 Right-Click to redeem!
@@ -98,7 +148,14 @@ Chip Level!
 Redeem Chips to increase their rarity!
 Right-Click to redeem!
 Shift Right-Click to redeem all!
-RARE GARDEN CHIP",,TODO,https://hypixelskyblock.minecraft.wiki/w/Synthesis_Chip,neu
+RARE GARDEN CHIP","Garden Chip
+Ability: Synthesis
+Анализ мутации в анализаторе культур даёт на 1%
+больше меди за каждый уровень чипа!
+Redeem Chips to increase their rarity!
+Right-Click to redeem!
+Shift Right-Click to redeem all!
+RARE GARDEN CHIP",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Synthesis_Chip,neu
 VERMIN_VAPORIZER_GARDEN_CHIP,VERMIN_VAPORIZER_GARDEN_CHIP,Vermin Vaporizer Chip,item,Skills,farming,1,RARE,minecraft:paper,Чип Испаритель вредителей,TRANSLATED,"Garden Chip
 Ability: Vermin Vaporizer
 Grants +3 Bonus Pest Chance per
@@ -106,4 +163,10 @@ Chip Level!
 Redeem Chips to increase their rarity!
 Right-Click to redeem!
 Shift Right-Click to redeem all!
-RARE GARDEN CHIP",,TODO,https://hypixelskyblock.minecraft.wiki/w/Vermin_Vaporizer_Chip,neu
+RARE GARDEN CHIP","Garden Chip
+Ability: Vermin Vaporizer
+Даёт +3 Шанса доп. вредителей за уровень чипа!
+Redeem Chips to increase their rarity!
+Right-Click to redeem!
+Shift Right-Click to redeem all!
+RARE GARDEN CHIP",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Vermin_Vaporizer_Chip,neu

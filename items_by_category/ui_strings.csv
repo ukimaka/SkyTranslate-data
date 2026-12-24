@@ -239,41 +239,41 @@ Right-click to send to Hunting Box!,ПКМ — отправить в ларец 
 ❣ Requires Hunting Skill {0}.,Требуется навык охоты {0}.,,предметов: 235; пример: ❣ Requires Hunting Skill 10.
 Gear Score: {0},Рейтинг снаряжения: {0},,предметов: 180; пример: Gear Score: 283
 Works while in Accessory Bag!,Работает пока находится в мешочке для аксессуаров!,,предметов: 165
-Applied To:,,,предметов: 156
-Collection Item,,,предметов: 155
-Combinable in Anvil,,,предметов: 155
-Right-click to equip!,,,предметов: 149
-Sources:,,,предметов: 142
-- Enchanting Level {0},,,предметов: 97; пример: - Enchanting Level 22
-Requirements:,,,предметов: 97
-Right-click to add this pet to your pet menu!,,,предметов: 86
-This item can be reforged!,,,предметов: 85
-Right-click to consume!,,,предметов: 79
-❣ Requires Mining Skill {0}.,,,предметов: 72; пример: ❣ Requires Mining Skill 24.
-X Rift-Transferable X,,,предметов: 65
-Right click to add to your Factory!,,,предметов: 60
-Gain +{0} Intelligence while on your head for each SkyBlock year you've been playing.,,,предметов: 55; пример: Gain +1 Intelligence while on your head for each SkyBlock year you've been playing.
-Obtained: {0},,,предметов: 55; пример: Obtained: 2023
-Click to consume!,,,предметов: 52
-Brewing Ingredient Collection Item,,,предметов: 44
-Furniture Holiday Cosmetic This exclusive Holiday cosmetic can be placed on your island or traded.,,,предметов: 42
-Furniture Halloween Cosmetic This exclusive Halloween cosmetic can be placed on your island or traded.,,,предметов: 40
-Furniture Summer Cosmetic This exclusive Summer cosmetic can be placed on your island or traded.,,,предметов: 39
-* Co-op Soulbound *,,,предметов: 38
-* Soulbound *,,,предметов: 35
-This item can be reforged! ❣ Requires Farming Skill {0}. ❣ Requires Garden Level {1}.,,,предметов: 33; пример: This item can be reforged! ❣ Requires Farming Skill 10. ❣ Requires Garden Level 7.
-This item can be reforged! ❣ Requires Heart of the Mountain Tier {0}.,,,предметов: 33; пример: This item can be reforged! ❣ Requires Heart of the Mountain Tier 5.
-Combat Pet,,,предметов: 31
-Furniture Easter Cosmetic This exclusive Easter cosmetic can be placed on your island or traded.,,,предметов: 30
-Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Backpacks.,,,предметов: 29
-- Armor,,,предметов: 26
-- Sword - Longsword - Gauntlet,,,предметов: 26
-Farming Tool,,,предметов: 25
-Level {0} -> {1} ({2}/{3}),,,предметов: 25; пример: Level 1 -> 2 (0/1k)
-At {0} Accessory Power:,,,предметов: 23; пример: At 250 Accessory Power:
-Consume this item to add its destination to your Fast Travel options.,,,предметов: 23
-This item can be reforged! ❣ Requires Foraging Skill {0}.,,,предметов: 23; пример: This item can be reforged! ❣ Requires Foraging Skill 12.
-Decoration Item,,,предметов: 22
+Applied To:,Накладывается на:,,предметов: 156
+Collection Item,Предмет коллекции,,предметов: 155
+Combinable in Anvil,Можно объединить на наковальне,,предметов: 155
+Right-click to equip!,ПКМ — экипировать!,,предметов: 149
+Sources:,Способы получения:,,предметов: 142
+- Enchanting Level {0},- Уровень чародейства {0},,предметов: 97; пример: - Enchanting Level 22
+Requirements:,Требования:,,предметов: 97
+Right-click to add this pet to your pet menu!,ПКМ — добавить в меню питомцев!,,предметов: 86
+This item can be reforged!,Предмет можно перековать!,,предметов: 85
+Right-click to consume!,ПКМ — использовать!,,предметов: 79
+❣ Requires Mining Skill {0}.,Требуется уровень шахтёрства {0},,предметов: 72; пример: ❣ Requires Mining Skill 24.
+X Rift-Transferable X,Переносится в/из Рифта,,предметов: 65
+Right click to add to your Factory!,ПКМ — добавить на твою фабрику!,,предметов: 60
+Gain +{0} Intelligence while on your head for each SkyBlock year you've been playing.,"Даёт +{0} к интеллекту, пока надето на голове, за каждый год игры в SkyBlock.",,предметов: 55; пример: Gain +1 Intelligence while on your head for each SkyBlock year you've been playing.
+Obtained: {0},Получено: {0},,предметов: 55; пример: Obtained: 2023
+Click to consume!,"Нажми, чтобы использовать!",,предметов: 52
+Brewing Ingredient Collection Item,Ингредиент для зельеварения (предмет коллекции),,предметов: 44
+Furniture Holiday Cosmetic This exclusive Holiday cosmetic can be placed on your island or traded.,Праздничная мебель (косметика). Эту эксклюзивную праздничную косметику можно разместить на своём острове или продать.,,предметов: 42
+Furniture Halloween Cosmetic This exclusive Halloween cosmetic can be placed on your island or traded.,Хэллоуинская мебель (косметика). Эту эксклюзивную хэллоуинскую косметику можно разместить на своём острове или продать.,,предметов: 40
+Furniture Summer Cosmetic This exclusive Summer cosmetic can be placed on your island or traded.,Летняя мебель (косметика). Эту эксклюзивную летнюю косметику можно разместить на своём острове или продать.,,предметов: 39
+* Co-op Soulbound *,* Привязано к коопу *,,предметов: 38
+* Soulbound *,* Привязано к профилю *,,предметов: 35
+This item can be reforged! ❣ Requires Farming Skill {0}. ❣ Requires Garden Level {1}.,"Предмет можно перековать! Требуется уровень фермерства {0}, Требуется уровень сада {1}.",,предметов: 33; пример: This item can be reforged! ❣ Requires Farming Skill 10. ❣ Requires Garden Level 7.
+This item can be reforged! ❣ Requires Heart of the Mountain Tier {0}.,Предмет можно перековать! ⛏ Требуется уровень Сердца горы {0}.,,предметов: 33; пример: This item can be reforged! ❣ Requires Heart of the Mountain Tier 5.
+Combat Pet,Боевой питомец,,предметов: 31
+Furniture Easter Cosmetic This exclusive Easter cosmetic can be placed on your island or traded.,Пасхальная мебель (косметика). Эту эксклюзивную пасхальную косметику можно разместить на своём острове или продать.,,предметов: 30
+Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Backpacks.,"Объединяется на наковальне. Скины предметов дают снаряжению свежий вид! Применяй их на наковальне так же, как книгу зачарований. Этот скин можно применить к рюкзакам.",,предметов: 29
+- Armor,- Броня,,предметов: 26
+- Sword - Longsword - Gauntlet,- Меч - Длинный меч - Перчатка,,предметов: 26
+Farming Tool,Фермерский инструмент,,предметов: 25
+Level {0} -> {1} ({2}/{3}),Уровень {0} -> {1} ({2}/{3}),,предметов: 25; пример: Level 1 -> 2 (0/1k)
+At {0} Accessory Power:,При {0} силе аксессуаров:,,предметов: 23; пример: At 250 Accessory Power:
+Consume this item to add its destination to your Fast Travel options.,"Используй этот предмет, чтобы добавить его точку назначения в варианты быстрого перемещения.",,предметов: 23
+This item can be reforged! ❣ Requires Foraging Skill {0}.,Предмет можно перековать! Требуется уровень лесорубства {0}.,,предметов: 23; пример: This item can be reforged! ❣ Requires Foraging Skill 12.
+Decoration Item,Декоративный предмет,,предметов: 22
 Hunting Tool,,,предметов: 22
 "Mob Types:  Aquatic,  Animal",,,предметов: 21
 - Farming Tool,,,предметов: 20
@@ -452,7 +452,7 @@ Lava Rod,,,предметов: 7
 Left-click to consume!,,,предметов: 7
 Loses motes value when crossing dimensions.,,,предметов: 7
 Vitality Cost: 25,,,предметов: 7
-X Rift-Exportable X,,,предметов: 7
+X Rift-Exportable X,Выносится из Рифта,,предметов: 7
 ☠ Requires Vampire Slayer {0}.,,,предметов: 7; пример: ☠ Requires Vampire Slayer 4.
 ☠ Requires Zombie Slayer {0}.,,,предметов: 7; пример: ☠ Requires Zombie Slayer 8.
 - Enchantment Table (I-V) - Fishing (VI) - Bazaar (VI),,,предметов: 6

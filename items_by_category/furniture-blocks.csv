@@ -955,9 +955,11 @@ ENCHANTED_SNOW_BLOCK,ENCHANTED_SNOW_BLOCK,Enchanted Snow Block,item,Furniture & 
 UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Snow_Block,neu
 ENCHANTED_WOOL,ENCHANTED_WOOL,Enchanted Wool,item,Furniture & Blocks,,1,UNCOMMON,minecraft:wool,,NONE,"Collection Item
 UNCOMMON",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanted_Wool,neu
-ENCHANTING_PLUS,ENCHANTING_PLUS,Enchanting Table+,item,Furniture & Blocks,,1,RARE,minecraft:skull,,NONE,"Furniture
+ENCHANTING_PLUS,ENCHANTING_PLUS,Enchanting Table+,item,Furniture & Blocks,,1,RARE,minecraft:skull,Стол зачаровывания+,TRANSLATED,"Furniture
 Opens the Enchantment Table!
-RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchanting_Table+,neu
+RARE","Мебель
+Открывает стол зачарования!
+RARE",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Enchanting_Table+,neu
 ENCHANTMENT_TABLE,ENCHANTMENT_TABLE,Enchantment Table,item,Furniture & Blocks,,1,,minecraft:enchanting_table,,NONE,COMMON,,TODO,https://hypixelskyblock.minecraft.wiki/w/Enchantment_Table,neu
 ENDSTONE_CHEST,ENDSTONE_CHEST,End Stone Chest+,item,Furniture & Blocks,mining,1,RARE,minecraft:skull,,NONE,"Furniture
 Storage

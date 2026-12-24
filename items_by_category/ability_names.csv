@@ -110,7 +110,7 @@ Creative Mind,Творческое мышление,PRECURSOR_DRONE;4,1,Creative
 Creeper Veil,Завеса криперов,WITHER_CLOAK,1,Ability: Creeper Veil  RIGHT CLICK
 Crimson,Багряная дань,KUUDRA;0;KUUDRA;1;KUUDRA;2;KUUDRA;3;KUUDRA;4,5,Crimson
 Critter Capturer,Ловец криттеров,EAGLE;0;EAGLE;1;EAGLE;2;EAGLE;3;EAGLE;4,5,Critter Capturer
-Cropshot,Кропшот,CROPSHOT_GARDEN_CHIP;TUTORIAL_GARDEN_CHIP,2,Ability: Cropshot
+Cropshot,Обстрел удачей,CROPSHOT_GARDEN_CHIP;TUTORIAL_GARDEN_CHIP,2,Ability: Cropshot
 Cube Fanatic,Кубомания,MAGMA_NECKLACE;VANQUISHED_MAGMA_NECKLACE,2,Ability: Cube Fanatic
 Death's Touch,Длань смерти,WITHER_SKELETON;4,1,Death's Touch
 Deep Sea Diver,Глубоководник,FLYING_FISH;4,1,Deep Sea Diver
@@ -140,7 +140,7 @@ Eggsecute,Яйца всмятку,MOSQUITO_BOW;SCORPION_BOW,2,Ability: Eggsecute
 Eggstra Loot,Яйцо в придачу,CHICKEN;2;CHICKEN;3;CHICKEN;4,3,Eggstra Loot
 Eight Legs,Восемь лап,TARANTULA;3;TARANTULA;4;TARANTULA;5,3,Eight Legs
 Empyrean Intuition,Чутьё эмпирея,GOLDEN_FLEECE,1,Ability: Empyrean Intuition
-Enchanting Wisdom Boost,Опыт зачарования,GUARDIAN;2;GUARDIAN;3;GUARDIAN;4;GUARDIAN;5,4,Enchanting Wisdom Boost
+Enchanting Wisdom Boost,Опыт чародейства,GUARDIAN;2;GUARDIAN;3;GUARDIAN;4;GUARDIAN;5,4,Enchanting Wisdom Boost
 End Strike,Удар по Энду,ENDER_DRAGON;3;ENDER_DRAGON;4,2,End Strike
 Ender Warp,Эндер телепорт *энд-рывок,ENDER_BOW,1,Ability: Ender Warp  LEFT CLICK
 Enderian,Эндерианец,ENDERMAN;0;ENDERMAN;1;ENDERMAN;2;ENDERMAN;3;ENDERMAN;4;ENDERMAN;5,6,Enderian
@@ -151,7 +151,7 @@ Ephemeral Stability,Зыбкая постоянность,SUBZERO_WISP;4,1,Ephem
 Eternal Coins,Вечные монеты,PHOENIX;8,1,Eternal Coins
 Ether Transmission,Эфирный скачок,ETHERWARP_CONDUIT,1,Ability: Ether Transmission  RIGHT CLICK
 Everburning Bonus: 5% extra speed on,Бонус неугасимого пламени: +5% скорости для,EVERBURNING_FLAME,1,Everburning Bonus: 5% extra speed on
-Evergreen,Вечнозелёный,EVERGREEN_GARDEN_CHIP,1,Ability: Evergreen
+Evergreen,Вечный рост,EVERGREEN_GARDEN_CHIP,1,Ability: Evergreen
 Evil Incarnate,Воплощение зла,REAPER_MASK,1,Ability: Evil Incarnate
 Evolved Axes,Эволюция топора,MONKEY;4,1,Evolved Axes
 Exanimate Blessing,Благословение мертвецов,ZOMBIE_MASK,1,Ability: Exanimate Blessing
@@ -328,7 +328,7 @@ Hunter,Охотник,BLACK_CAT;4;BLACK_CAT;5,2,Hunter
 Hunter's Insight,Чутьё охотника,HEDGEHOG;4,1,Hunter's Insight
 Hunting Enjoyer,Любитель охоты,FROG;4;FROG;5,2,Hunting Enjoyer
 Hydrate HOLD,Полить (УДЕРЖИВАТЬ),AQUAMASTER_HYDROMAX;AQUAMASTER_X;HYDRO_CAN_1000;HYDRO_CAN_TURBO_2000;HYDRO_CAN_ULTRA_3000,5,Ability: Hydrate  HOLD RIGHT CLICK
-Hypercharge,Гиперзаряд,HYPERCHARGE_GARDEN_CHIP,1,Ability: Hypercharge
+Hypercharge,Импульс удачи,HYPERCHARGE_GARDEN_CHIP,1,Ability: Hypercharge
 Ice Bolt,Ледяной снаряд,FROZEN_SCYTHE;GLACIAL_SCYTHE;STARRED_GLACIAL_SCYTHE,3,Ability: Ice Bolt  RIGHT CLICK
 Ice Spray,Ледяной залп,ICE_SPRAY_WAND;STARRED_ICE_SPRAY_WAND,2,Ability: Ice Spray  RIGHT CLICK
 Iceborn,Ледорождённый,GLACITE_GOLEM;2;GLACITE_GOLEM;3;GLACITE_GOLEM;4,3,Iceborn
@@ -377,7 +377,7 @@ Magic Bird,Жар-птица,PHOENIX;8,1,Magic Bird
 Magmatic Diver,Магмовый дайвер,FLYING_FISH;5,1,Magmatic Diver
 Magnetic,Магнетизм,SILVERFISH;0;SILVERFISH;1;SILVERFISH;2;SILVERFISH;3;SILVERFISH;4,5,Magnetic
 ME SMASH HEAD,Я ЛОМАТЬ БАШКА,EDIBLE_MACE,1,Ability: ME SMASH HEAD  RIGHT CLICK
-Mechamind,Мехамозг,MECHAMIND_GARDEN_CHIP,1,Ability: Mechamind
+Mechamind,Мехаопыт,MECHAMIND_GARDEN_CHIP,1,Ability: Mechamind
 Medium Heal,Средняя регенерация,WAND_OF_MENDING,1,Ability: Medium Heal  RIGHT CLICK
 Mega Frenzy,Безумная рубка,HELIX_CHOPPER,1,Ability: Mega Frenzy
 Meliora,Мелиора,RETIA_MELIORA,1,Ability: Meliora
@@ -407,7 +407,7 @@ Orbs are Fun,Сферы — это весело,RIFT_FERRET;3,1,Orbs are Fun
 Orchid Nectar,Нектар орхидеи,ORCHID_MANTIS;4,1,Orchid Nectar
 Organized Builder SNEAK,Аккуратный строитель ПРИСЕСТЬ,BUILDERS_RULER,1,Ability: Organized Builder  SNEAK RIGHT CLICK
 Ouch!,Ай!,SNOWMAN;5,1,Ouch!
-Overdrive,Форсаж,OVERDRIVE_GARDEN_CHIP,1,Ability: Overdrive
+Overdrive,Заезд на удачу,OVERDRIVE_GARDEN_CHIP,1,Ability: Overdrive
 Overflow Mana,Избыточная мана,SOULFLOW_BATTERY;SOULFLOW_PILE;SOULFLOW_SUPERCELL,3,Ability: Overflow Mana
 Overhaul,Мегахап,GIGANTIC_FISHING_NET,1,Ability: Overhaul
 Overheal,Избыток сил,SHEEP;2;SHEEP;3;SHEEP;4,3,Overheal
@@ -459,14 +459,14 @@ Puzzle,Головоломка,PUZZLE_CUBE,1,Ability: Puzzle  RIGHT CLICK
 Quantum Projection,Квантовая проекция,TIME_GUN,1,Ability: Quantum Projection  RIGHT CLICK
 Quick Hands,Ловкие руки,CROW;0;CROW;1;CROW;2;CROW;3;CROW;4,5,Quick Hands
 Quick Reel,Быстрая подмотка,FLYING_FISH;2;FLYING_FISH;3;FLYING_FISH;4;FLYING_FISH;5,4,Quick Reel
-Quickdraw,Наготове,QUICKDRAW_GARDEN_CHIP,1,Ability: Quickdraw
+Quickdraw,Дешёвая уловка,QUICKDRAW_GARDEN_CHIP,1,Ability: Quickdraw
 Radiant Scyphozoa,Лучезарная медуза,JELLYFISH;3;JELLYFISH;4,2,Radiant Scyphozoa
 Ragnarock,Рагнарёк,RAGNAROCK_AXE,1,Ability: Ragnarock  RIGHT CLICK
 Raise Souls,Воскрешение душ,NECROMANCER_SWORD;REAPER_SCYTHE;SUMMONING_RING,3,Ability: Raise Souls  RIGHT CLICK
 Rapid Decay,Стремительный распад,FLYING_FISH;5,1,Rapid Decay
 Rapid Fire,Шквал из стрел,MACHINE_GUN_BOW,1,Ability: Rapid Fire  RIGHT CLICK
 Rapid-fire,Скорострел,JERRY_STAFF,1,Ability: Rapid-fire  RIGHT CLICK
-Rarefinder,Поиск редкостей,RAREFINDER_GARDEN_CHIP,1,Ability: Rarefinder
+Rarefinder,Пышный джекпот,RAREFINDER_GARDEN_CHIP,1,Ability: Rarefinder
 Rat's Blessing,Крысиное благословение,RAT;4;RAT;5,2,Rat's Blessing
 Ray of Hope,Луч надежды,GENERALS_HOPE_OF_THE_RESISTANCE;HOPE_OF_THE_RESISTANCE;STAFF_OF_THE_RISING_MOON,3,Ability: Ray of Hope  RIGHT CLICK
 Reality Check,Проверка реальности,FROGGLES;FROGGLES_DIAMOND;FROGGLES_GOLD;FROGGLES_SILVER,4,Ability: Reality Check
@@ -577,7 +577,7 @@ Swift Sickles,Быстрые серпы,ORCHID_MANTIS;2;ORCHID_MANTIS;3;ORCHID_M
 Swift Slicer,Скоростной резак,CACTUS_KNIFE;CACTUS_KNIFE_2;CACTUS_KNIFE_3,3,Ability: Swift Slicer
 Swing,Замах,BONE_BOOMERANG;STARRED_BONE_BOOMERANG,2,Ability: Swing  RIGHT CLICK
 Symbiosis,Симбиоз,GOLDEN_DRAGON;4;JADE_DRAGON;4;ROSE_DRAGON;4,3,Symbiosis
-Synthesis,Синтез,SYNTHESIS_GARDEN_CHIP,1,Ability: Synthesis
+Synthesis,Мутализатор,SYNTHESIS_GARDEN_CHIP,1,Ability: Synthesis
 Telecommunications,Радиосвязь,BLAZETEKK_HAM_RADIO,1,Ability: Telecommunications
 Teleport Savvy,Мастер телепортов,ENDERMAN;2;ENDERMAN;3;ENDERMAN;4;ENDERMAN;5,4,Teleport Savvy
 Tempest,Буря,HURRICANE_BOW,1,Ability: Tempest
@@ -620,7 +620,7 @@ Unflippable,Неопрокидываемый,TURTLE;4,1,Unflippable
 Unyielding,Несгибаемый,ANKYLOSAURUS;4,1,Unyielding
 Vacuum HOLD,Пылесосить (УДЕРЖИВАТЬ),INFINI_VACUUM;INFINI_VACUUM_HOOVERIUS;SKYMART_HYPER_VACUUM;SKYMART_TURBO_VACUUM;SKYMART_VACUUM;TURBOMAX_VACUUM,6,Ability: Vacuum  HOLD RIGHT CLICK
 Venom Mold,Ядовитая закалка,ARACK,1,Ability: Venom Mold
-Vermin Vaporizer,Дезинсектор,VERMIN_VAPORIZER_GARDEN_CHIP,1,Ability: Vermin Vaporizer
+Vermin Vaporizer,Сауна для вредителей,VERMIN_VAPORIZER_GARDEN_CHIP,1,Ability: Vermin Vaporizer
 Vine Swing,Полёт на лианах,MONKEY;2;MONKEY;3;MONKEY;4,3,Vine Swing
 Vis Temperata,Сдержанная сила,APEX_PRAEDATOR;CURSUS_FERAE;NEX_TITANUM;SILVA_DOMINUS;VENATOR_GENESIS,5,Ability: Vis Temperata
 Walking Fortress,Ходячая крепость,ELEPHANT;2;ELEPHANT;3;ELEPHANT;4;ELEPHANT;5,4,Walking Fortress
