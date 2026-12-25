@@ -271,7 +271,7 @@ Combinable in Anvil Item skins give your gear a fresh new look! Apply them just 
 Farming Tool,Фермерский инструмент,,предметов: 25
 Level {0} -> {1} ({2}/{3}),Уровень {0} -> {1} ({2}/{3}),,предметов: 25; пример: Level 1 -> 2 (0/1k)
 At {0} Accessory Power:,При {0} силе аксессуаров:,,предметов: 23; пример: At 250 Accessory Power:
-Consume this item to add its destination to your Fast Travel options.,"Используй этот предмет, чтобы добавить его точку назначения в варианты быстрого перемещения.",,предметов: 23
+Consume this item to add its destination to your Fast Travel options.,"Используй этот свиток, чтобы добавить его точку назначения в варианты быстрого перемещения.",,предметов: 23
 This item can be reforged! ❣ Requires Foraging Skill {0}.,Предмет можно перековать! Требуется уровень лесорубства {0}.,,предметов: 23; пример: This item can be reforged! ❣ Requires Foraging Skill 12.
 Decoration Item,Декоративный предмет,,предметов: 22
 Hunting Tool,Охотничий инструмент,,предметов: 22
@@ -279,7 +279,7 @@ Hunting Tool,Охотничий инструмент,,предметов: 22
 - Farming Tool,- Фермерский инструмент,,предметов: 20
 "Every 1.5s, attacking a mob grants 1 stack of ҉ Fervor. Lose 1 stack after {0}s of not gaining a stack.","Каждые 1,5 сек. атака по мобу даёт 1 стак накала. Если не получать новый стак в течение {0} сек. теряется один.",,"предметов: 20; пример: Every 1.5s, attacking a mob grants 1 stack of ҉ Fervor. Lose 1 stack after 4s of not gaining a stack."
 Lose 1 stack after {0}s of not gaining a stack.,Если не получать новый стак в течение {0} сек. теряется один.,,предметов: 20; пример: Lose 1 stack after 4s of not gaining a stack.
-Spawns a wither minion every 30 seconds up to a maximum 1 wither. Your withers will travel to and explode on nearby enemies. This item can be reforged! ❣ Requires The Catacombs Floor VII Completion.,Каждые 30 сек. призывает миньюна-иссушителя (макс. 1). Твои иссушители летят к ближайшим врагам и взрываются. Предмет можно перековать! Требуется прохождение VII этажа Катакомб.,,предметов: 20
+Spawns a wither minion every 30 seconds up to a maximum 1 wither. Your withers will travel to and explode on nearby enemies. This item can be reforged! ❣ Requires The Catacombs Floor VII Completion.,Каждые 30 сек. призывает миньона-иссушителя (макс. 1). Твои иссушители летят к ближайшим врагам и взрываются. Предмет можно перековать! Требуется прохождение VII этажа Катакомб.,,предметов: 20
 A device that can be used to contact people! Click NPCs to add them to your contacts!,"Гаджет для связи с людьми! Нажми на NPC, чтобы добавить его в контакты!",,предметов: 19
 Bring to Alcina in the Hub to craft it into Stews! * Soulbound *,"Отнеси Альцине в Хабе, чтобы приготовить рагу! * Привязано к профилю *",,предметов: 19
 Drop Chance: {0}%,Шанс выпадения: {0}%,,предметов: 19; пример: Drop Chance: 5%
@@ -306,104 +306,104 @@ This item can be reforged! * Soulbound *,Предмет можно переко�
 - Jacob's Farming Contest (I) - Bazaar (I-V) - Turbo Gourd (VI) - Enchanted Turbo Gourd (VII),- Фермерский конкурс Джейкоба (I) - Базар (I–V) - Турбо-тыква (VI) - Зачарованная турбо-тыква (VII),,предметов: 13
 - Bow,- Лук,,предметов: 12
 "Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Radiant Power Orb, Mana Flux Power Orb, Overflux Power Orb, and Plasmaflux Power Orb. This skin is animated!","Объединяется на наковальне. Скины предметов придают снаряжению свежий вид! Применяй их на наковальне так же, как книгу зачарований. Этот скин можно применить к Сияющей сфере, Сфере потока маны, Сфере предельного потока и Сфере плазменного потока.",,предметов: 12
-Fishing Pet,,,предметов: 12
-Place this minion and it will start fishing. Requires water nearby. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and chopping acacia logs! Requires an open area to place trees. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and chopping birch logs! Requires an open area to place trees. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and chopping dark oak logs! Requires an open area to place trees. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and chopping jungle logs! Requires an open area to place trees. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and chopping oak logs! Requires an open area to place trees. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and chopping spruce logs! Requires an open area to place trees. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and harvesting cactus. Requires sand nearby so cacti can be planted. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and harvesting carrots. Requires dirt or soil nearby so carrots can be planted. Minions also work when you are offline!,,,предметов: 12
-"Place this minion and it will start generating and harvesting cocoa beans. Requires jungle logs nearby so cocoa can be placed, or air nearby so jungle logs can be placed. Minions also work when you are offline!",,,предметов: 12
-Place this minion and it will start generating and harvesting flowers. Requires grass nearby so flowers can be planted. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and harvesting lily pads. Requires water nearby. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and harvesting melons! Requires an open area to place melons. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and harvesting nether warts. Requires soul sand nearby so nether warts can be planted. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and harvesting potatoes. Requires dirt or soil nearby so potatoes can be planted. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and harvesting pumpkins! Requires an open area to place pumpkins. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and harvesting red and brown mushrooms! Requires an area that is suitable for mushrooms to be placed. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and harvesting sugar canes! Requires an area that is suitable for sugar cane to be placed. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and harvesting wheat. Requires dirt or soil nearby so wheat can be planted. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining Cobblestone! Requires an open area to place Cobblestone. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining Hard Stone! Requires an open area to place Hard Stone. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining clay! Requires an open area to place clay. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining coal ore! Requires an open area to place coal ore. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining diamond ore! Requires an open area to place diamond ore. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining emerald ore! Requires an open area to place emerald ore. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining glowstone! Requires an open area to place glowstone. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining gold ore! Requires an open area to place gold ore. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining ice! Requires an open area to place ice. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining iron ore! Requires an open area to place iron ore. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining lapis ore! Requires an open area to place lapis ore. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining mithril ore! Requires an open area to place mithril ore. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining mycelium! Requires an open area to place mycelium. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining obsidian! Requires an open area to place obsidian. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining quartz ore! Requires an open area to place quartz ore. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining red sand! Requires an open area to place red sand. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and mining redstone ore! Requires an open area to place redstone ore. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and shovelling snow! Requires an open area to place snow. Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and slaying Blazes! Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and slaying Chickens! Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and slaying Cows! Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and slaying Ghasts! BEWARE OF EXPLOSIONS! Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and slaying Magma Cubes! Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and slaying Pigs! Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and slaying Rabbits! Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and slaying Sheep! Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and squashing Tarantulas! Minions also work when you are offline!,,,предметов: 12
-Place this minion and it will start generating and struggling with Revenants! Minions also work when you are offline!,,,предметов: 12
-"Place this minion and it will start generating sunflowers during the day, and moonflowers at night. Minions also work when you are offline!",,,предметов: 12
-Reduces damage taken from  Mythological mobs by {0}%.,,,предметов: 12; пример: Reduces damage taken from  Mythological mobs by 0%.
-Selected Radius: {0},,,предметов: 12; пример: Selected Radius: 3
-Teleport: Spawn,,,предметов: 12
-You can Syphon this shard from your Hunting Box.,,,предметов: 12
-Applies a passive upgrade with part installed. Apply Drill Parts to this Drill by talking to a Drill Mechanic!,,,предметов: 11
-Consume this item to add its destination to your Fast Travel options. Requires MVP+ to consume!,,,предметов: 11
-Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Bee pets.,,,предметов: 11
-Drill Engine: Not Installed,,,предметов: 11
-Farming Pet,,,предметов: 11
-Fuel Tank: Not Installed,,,предметов: 11
-Fuel: {0}/{1},,,"предметов: 11; пример: Fuel: 3,000/3k"
-Garden Chip,,,предметов: 11
-Increases fuel capacity with part installed.,,,предметов: 11
-Increases  Mining Speed with part installed.,,,предметов: 11
-Mining Pet,,,предметов: 11
-Place this minion and it will start generating and mining end stone! Requires an open area to place end stone. Minions also work when you are offline!,,,предметов: 11
-Place this minion and it will start generating and mining gravel! Requires an open area to place gravel. Minions also work when you are offline!,,,предметов: 11
-Place this minion and it will start generating and mining sand! Requires an open area to place sand. Minions also work when you are offline!,,,предметов: 11
-Place this minion and it will start generating and slaying Cave Spiders! Minions also work when you are offline!,,,предметов: 11
-Place this minion and it will start generating and slaying Creepers! BEWARE OF EXPLOSIONS! Minions also work when you are offline!,,,предметов: 11
-Place this minion and it will start generating and slaying Endermen! Minions also work when you are offline!,,,предметов: 11
-Place this minion and it will start generating and slaying Infernals! Minions also work when you are offline!,,,предметов: 11
-Place this minion and it will start generating and slaying Skeletons! Minions also work when you are offline!,,,предметов: 11
-Place this minion and it will start generating and slaying Slimes! Minions also work when you are offline!,,,предметов: 11
-Place this minion and it will start generating and slaying Spiders! Minions also work when you are offline!,,,предметов: 11
-Place this minion and it will start generating and slaying Vampire Scions! Minions also work when you are offline!,,,предметов: 11
-Place this minion and it will start generating and slaying Voidlings! Minions also work when you are offline!,,,предметов: 11
-Place this minion and it will start generating and slaying Zombies! Minions also work when you are offline!,,,предметов: 11
+Fishing Pet,Рыболовный питомец,,предметов: 12
+Place this minion and it will start fishing. Requires water nearby. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт рыбачить. Нужна вода рядом. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and chopping acacia logs! Requires an open area to place trees. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт выращивать и рубить акацию! Требуется открытое пространство для посадки деревьев. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and chopping birch logs! Requires an open area to place trees. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт выращивать и рубить берёзу! Требуется открытое пространство для посадки деревьев. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and chopping dark oak logs! Requires an open area to place trees. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт выращивать и рубить тёмный дуб! Требуется открытое пространство для посадки деревьев. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and chopping jungle logs! Requires an open area to place trees. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт выращивать и рубить тропические деревья! Требуется открытое пространство для посадки деревьев. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and chopping oak logs! Requires an open area to place trees. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт выращивать и рубить дуб! Требуется открытое пространство для посадки деревьев. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and chopping spruce logs! Requires an open area to place trees. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт выращивать и рубить ель! Требуется открытое пространство для посадки деревьев. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and harvesting cactus. Requires sand nearby so cacti can be planted. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт выращивать и собирать кактусы. Нужен песок рядом, чтобы посадить кактусы. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and harvesting carrots. Requires dirt or soil nearby so carrots can be planted. Minions also work when you are offline!,"→ Поставь этого миньона, и он начнёт выращивать и собирать морковь. Нужна земля или почва рядом, чтобы посадить морковь. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+"Place this minion and it will start generating and harvesting cocoa beans. Requires jungle logs nearby so cocoa can be placed, or air nearby so jungle logs can be placed. Minions also work when you are offline!","Поставь этого миньона, и он начнёт выращивать и собирать какао-бобы. Нужны джунглевые брёвна рядом, чтобы посадить какао, или свободное место рядом, чтобы поставить джунглевые брёвна. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and harvesting flowers. Requires grass nearby so flowers can be planted. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт сажать и собирать цветы. Нужна трава рядом, чтобы посадить цветы. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and harvesting lily pads. Requires water nearby. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт создавать и собирать кувшинки. Нужна вода рядом. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and harvesting melons! Requires an open area to place melons. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт выращивать и собирать арбузы! Требуется открытое пространство для посадки арбузов. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and harvesting nether warts. Requires soul sand nearby so nether warts can be planted. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт выращивать и собирать адский нарост. Нужен песок душ рядом, чтобы посадить адский нарост. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and harvesting potatoes. Requires dirt or soil nearby so potatoes can be planted. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт выращивать и собирать картофель. Нужна земля или почва рядом, чтобы посадить картофель. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and harvesting pumpkins! Requires an open area to place pumpkins. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт выращивать и собирать тыквы! Требуется открытое пространство для посадки тыкв. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and harvesting red and brown mushrooms! Requires an area that is suitable for mushrooms to be placed. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт выращивать и собирать красные и коричневые грибы! Нужно подходящее место для посадки грибов. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and harvesting sugar canes! Requires an area that is suitable for sugar cane to be placed. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт выращивать и собирать сахарный тростник! Требуется подходящее место для сахарного тростника. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and harvesting wheat. Requires dirt or soil nearby so wheat can be planted. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт выращивать и собирать пшеницу. Нужна земля или почва рядом, чтобы посадить пшеницу. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining Cobblestone! Requires an open area to place Cobblestone. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать булыжник! Требуется открытое пространство, чтобы ставить булыжник. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining Hard Stone! Requires an open area to place Hard Stone. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать твёрдый камень! Требуется открытое пространство, чтобы ставить твёрдый камень. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining clay! Requires an open area to place clay. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать глину! Требуется открытое пространство, чтобы ставить глину. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining coal ore! Requires an open area to place coal ore. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать угольную руду! Требуется открытое пространство, чтобы ставить угольную руду. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining diamond ore! Requires an open area to place diamond ore. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать алмазную руду! Требуется открытое пространство, чтобы ставить алмазную руду. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining emerald ore! Requires an open area to place emerald ore. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать изумрудную руду! Требуется открытое пространство, чтобы ставить изумрудную руду. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining glowstone! Requires an open area to place glowstone. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать светокамень! Требуется открытое пространство, чтобы ставить светокамень. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining gold ore! Requires an open area to place gold ore. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать золотую руду! Требуется открытое пространство, чтобы ставить золотую руду. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining ice! Requires an open area to place ice. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать лёд! Требуется открытое пространство, чтобы ставить лёд. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining iron ore! Requires an open area to place iron ore. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать железную руду! Требуется открытое пространство, чтобы ставить железную руду. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining lapis ore! Requires an open area to place lapis ore. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать лазуритовую руду! Требуется открытое пространство, чтобы ставить лазуритовую руду. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining mithril ore! Requires an open area to place mithril ore. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать мифриловую руду! Требуется открытое пространство, чтобы ставить мифриловую руду. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining mycelium! Requires an open area to place mycelium. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать мицелий! Требуется открытое пространство, чтобы ставить мицелий. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining obsidian! Requires an open area to place obsidian. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать обсидиан! Требуется открытое пространство, чтобы ставить обсидиан. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining quartz ore! Requires an open area to place quartz ore. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать кварцевую руду! Требуется открытое пространство, чтобы ставить кварцевую руду. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining red sand! Requires an open area to place red sand. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать красный песок! Требуется открытое пространство, чтобы ставить красный песок. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and mining redstone ore! Requires an open area to place redstone ore. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать редстоуновую руду! Требуется открытое пространство, чтобы ставить редстоуновую руду. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and shovelling snow! Requires an open area to place snow. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и копать снег! Требуется открытое пространство, чтобы ставить снег. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and slaying Blazes! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать ифритов! Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and slaying Chickens! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать кур! Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and slaying Cows! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать коров! Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and slaying Ghasts! BEWARE OF EXPLOSIONS! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать гастов! Берегись взрывов! Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and slaying Magma Cubes! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать магмовых кубов! Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and slaying Pigs! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать свиней! Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and slaying Rabbits! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать кроликов! Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and slaying Sheep! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать овец! Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and squashing Tarantulas! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и расплющивать тарантулов! Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Place this minion and it will start generating and struggling with Revenants! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать ревенантов и с трудом сражаться с ними! Миньоны работают, даже когда ты не в сети!",,предметов: 12
+"Place this minion and it will start generating sunflowers during the day, and moonflowers at night. Minions also work when you are offline!","Поставь этого миньона, и он начнёт выращивать подсолнухи днём и луноцветы ночью. Миньоны работают, даже когда ты не в сети!",,предметов: 12
+Reduces damage taken from  Mythological mobs by {0}%.,Снижает получаемый урон от мифологических мобов на {0}%.,,предметов: 12; пример: Reduces damage taken from  Mythological mobs by 0%.
+Selected Radius: {0},Выбранный радиус: {0},,предметов: 12; пример: Selected Radius: 3
+Teleport: Spawn,Телепорт: Спавн,,предметов: 12
+You can Syphon this shard from your Hunting Box.,Ты можешь вкачать этот осколок в его атрибут прямо из ларца охотника.,,предметов: 12
+Applies a passive upgrade with part installed. Apply Drill Parts to this Drill by talking to a Drill Mechanic!,"Если установлена деталь, применяет пассивное улучшение. Детали можно установить у механика по бурам!",,предметов: 11
+Consume this item to add its destination to your Fast Travel options. Requires MVP+ to consume!,"Используй этот свиток, чтобы добавить его точку назначения в варианты быстрого перемещения. Требуется MVP+ для использования!",,предметов: 11
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Bee pets.,Расходуется при использовании. Скины питомцев меняют внешний вид и след из частиц. Активным может быть только один скин! Этот скин можно применить только к питомцам-пчёлам.,,предметов: 11
+Drill Engine: Not Installed,Двигатель бура: не установлен,,предметов: 11
+Farming Pet,Фермерский питомец,,предметов: 11
+Fuel Tank: Not Installed,Топливный бак: не установлен,,предметов: 11
+Fuel: {0}/{1},Топливо: {0}/{1},,"предметов: 11; пример: Fuel: 3,000/3k"
+Garden Chip,Садовый чип,,предметов: 11
+Increases fuel capacity with part installed.,При установленной детали увеличивает запас топлива.,,предметов: 11
+Increases  Mining Speed with part installed.,При установленной детали увеличивает скорость добычи.,,предметов: 11
+Mining Pet,Шахтёрский питомец,,предметов: 11
+Place this minion and it will start generating and mining end stone! Requires an open area to place end stone. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать эндерняк! Требуется открытое пространство, чтобы ставить эндерняк. Миньоны работают, даже когда ты не в сети!",,предметов: 11
+Place this minion and it will start generating and mining gravel! Requires an open area to place gravel. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать гравий! Требуется открытое пространство, чтобы ставить гравий. Миньоны работают, даже когда ты не в сети!",,предметов: 11
+Place this minion and it will start generating and mining sand! Requires an open area to place sand. Minions also work when you are offline!,"Поставь этого миньона, и он начнёт размещать и добывать песок! Требуется открытое пространство, чтобы ставить песок. Миньоны работают, даже когда ты не в сети!",,предметов: 11
+Place this minion and it will start generating and slaying Cave Spiders! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать пещерных пауков! Миньоны работают, даже когда ты не в сети!",,предметов: 11
+Place this minion and it will start generating and slaying Creepers! BEWARE OF EXPLOSIONS! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать криперов! Берегись взрывов! Миньоны работают, даже когда ты не в сети!",,предметов: 11
+Place this minion and it will start generating and slaying Endermen! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать эндерменов! Миньоны работают, даже когда ты не в сети!",,предметов: 11
+Place this minion and it will start generating and slaying Infernals! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать инферналов! Миньоны работают, даже когда ты не в сети!",,предметов: 11
+Place this minion and it will start generating and slaying Skeletons! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать скелетов! Миньоны работают, даже когда ты не в сети!",,предметов: 11
+Place this minion and it will start generating and slaying Slimes! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать слизней! Миньоны работают, даже когда ты не в сети!",,предметов: 11
+Place this minion and it will start generating and slaying Spiders! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать пауков! Миньоны работают, даже когда ты не в сети!",,предметов: 11
+Place this minion and it will start generating and slaying Vampire Scions! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать вампирских прислужников! Миньоны работают, даже когда ты не в сети!",,предметов: 11
+Place this minion and it will start generating and slaying Voidlings! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать Voidlings! Миньоны работают, даже когда ты не в сети!",,предметов: 11
+Place this minion and it will start generating and slaying Zombies! Minions also work when you are offline!,"Поставь этого миньона, и он начнёт призывать и убивать зомби! Миньоны работают, даже когда ты не в сети!",,предметов: 11
 Right-Click to redeem!,"ПКМ, чтобы активировать!",,предметов: 11
 Shift Right-Click to redeem all!,Shift+ПКМ — активировать все!,,предметов: 11
-Upgrade Module: Not Installed,,,предметов: 11
-"Archer: +{0} Crit Chance, +{1} Crit Damage",,,"предметов: 10; пример: Archer: +5 Crit Chance, +15 Crit Damage"
-Berserk: +{0} Strength,,,предметов: 10; пример: Berserk: +20 Strength
-Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Chicken pets.,,,предметов: 10
-Furniture Storage You can store three pages of items in this chest!,,,предметов: 10
-Mage: +{0} Intelligence,,,предметов: 10; пример: Mage: +50 Intelligence
-Mana Cost: {0}% of max,,,предметов: 10; пример: Mana Cost: 50% of max
-Minion Fuel Can be used as minion fuel exclusively in the Inferno minion for 24 hours! Replaces 4/5 of the regular minion production with a specialty item.,,,предметов: 10
-Right-click to toggle!,,,предметов: 10
-Shortbow: Instantly shoots!,,,предметов: 10
+Upgrade Module: Not Installed,Модуль улучшения: не установлен,,предметов: 11
+"Archer: +{0} Crit Chance, +{1} Crit Damage","Лучник: +{0} крит. шанса, +{1} крит. урона",,"предметов: 10; пример: Archer: +5 Crit Chance, +15 Crit Damage"
+Berserk: +{0} Strength,Берсерк: +{0} силы,,предметов: 10; пример: Berserk: +20 Strength
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Chicken pets.,Расходуется при использовании. Скины питомцев меняют внешний вид и след из частиц. Активным может быть только один скин! Этот скин можно применить только к питомцам-курам.,,предметов: 10
+Furniture Storage You can store three pages of items in this chest!,Мебель. Хранилище. В этом сундуке можно хранить три страницы предметов!,,тут строки со всего тултипа схлопнулись в 1 кашу. ОЧЕНЬ вероятно что много где ещё есть такая проблема нужно взять это на заметку
+Mage: +{0} Intelligence,Маг: +{0} интеллекта,,предметов: 10; пример: Mage: +50 Intelligence
+Mana Cost: {0}% of max,Затраты маны: {0}% от макс.,,предметов: 10; пример: Mana Cost: 50% of max
+Minion Fuel Can be used as minion fuel exclusively in the Inferno minion for 24 hours! Replaces 4/5 of the regular minion production with a specialty item.,Топливо для миньонов. Работает только в инферно миньоне в течение 24 часов! Заменяет 4/5 обычной добычи миньона на особый предмет.,,предметов: 10
+Right-click to toggle!,ПКМ — переключить!,,предметов: 10
+Shortbow: Instantly shoots!,Короткий лук: стреляет мгновенно!,,предметов: 10
 Shot Cooldown: {0}s,,,предметов: 10; пример: Shot Cooldown: 0.5s
-This item can be reforged! * Co-op Soulbound *,,,предметов: 10
-This item can be reforged! ☠ Requires Enderman Slayer {0}.,,,предметов: 10; пример: This item can be reforged! ☠ Requires Enderman Slayer 3.
-"When wearing the full set, grants the wearer with the ability to burst forward when sneaking in water.",,,предметов: 10
+This item can be reforged! * Co-op Soulbound *,Предмет можно перековать! * Привязано к коопу *,,предметов: 10
+This item can be reforged! ☠ Requires Enderman Slayer {0}.,Предмет можно перековать! Требуется уровень убийцы эндерменов {0}.,,предметов: 10; пример: This item can be reforged! ☠ Requires Enderman Slayer 3.
+"When wearing the full set, grants the wearer with the ability to burst forward when sneaking in water.",Если надеть полный комплект брони появляется способность совершать рывок вперёд при приседании в воде.,,предметов: 10
 (Requires active Booster Cookie),,,предметов: 9
 "Mob Types:  Aquatic,  Animal,  Elusive",,,предметов: 9
-Show your pride for SkyBlock's 5th Anniversary with a balloon!,,,предметов: 9
-Show your pride for SkyBlock's 6th Anniversary with a balloon!,,,предметов: 9
-Show your pride for SkyBlock's 7th Anniversary!,,,предметов: 9
+Show your pride for SkyBlock's 5th Anniversary with a balloon!,Покажи свою гордость за 5-летие SkyBlock с помощью воздушного шара!,,предметов: 9
+Show your pride for SkyBlock's 6th Anniversary with a balloon!,Покажи свою гордость за 6-летие SkyBlock с помощью воздушного шара!,,предметов: 9
+Show your pride for SkyBlock's 7th Anniversary!,Покажи свою гордость за 7-летие SkyBlock,,предметов: 9
 This item can be reforged! ❣ Requires The Catacombs Floor III Completion.,,,предметов: 9
 This item can be reforged! ❣ Requires The Catacombs Floor IV Completion.,,,предметов: 9
 This rod is broken and cannot be used to fish. Bring it to Roddy in the Backwater Bayou to convert it into a new rod! This item can be reforged! ❣ Requires Fishing Skill {0}.,,,предметов: 9; пример: This rod is broken and cannot be used to fish. Bring it to Roddy in the Backwater Bayou to convert it into a new rod! This item can be reforged! ❣ Requires Fishing Skill 5.
