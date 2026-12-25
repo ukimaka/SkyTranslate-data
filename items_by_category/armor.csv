@@ -1770,7 +1770,7 @@ Fortune.
 This item can be reforged!
 ❣ Requires Farming Skill 40.
 EPIC LEGGINGS",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fermento_Leggings,neu
-FERVOR_BOOTS,FERVOR_BOOTS,Fervor Boots,item,Armor,"kuudra,mining",1,LEGENDARY,minecraft:leather_boots,,NONE,"Health: +160
+FERVOR_BOOTS,FERVOR_BOOTS,Fervor Boots,item,Armor,"kuudra,mining",1,LEGENDARY,minecraft:leather_boots,Раскалённые ботинки,TRANSLATED,"Health: +160
 Defense: +85
 True Defense: +5
 Intelligence: +5
@@ -1791,7 +1791,7 @@ This item can be reforged!
 ❣ Requires Combat Skill 22.
 ❣ Requires Kuudra Basic Tier Completion.
 LEGENDARY BOOTS",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fervor_Boots,neu
-FERVOR_HELMET,FERVOR_HELMET,Fervor Helmet,item,Armor,"kuudra,mining",1,LEGENDARY,minecraft:skull,,NONE,"Health: +180
+FERVOR_HELMET,FERVOR_HELMET,Fervor Helmet,item,Armor,"kuudra,mining",1,LEGENDARY,minecraft:skull,Раскалённый шлем,TRANSLATED,"Health: +180
 Defense: +100
 True Defense: +5
 Intelligence: +15
@@ -1812,7 +1812,7 @@ This item can be reforged!
 ❣ Requires Combat Skill 22.
 ❣ Requires Kuudra Basic Tier Completion.
 LEGENDARY HELMET",,TODO,https://hypixelskyblock.minecraft.wiki/w/Fervor_Helmet,neu
-FERVOR_LEGGINGS,FERVOR_LEGGINGS,Fervor Leggings,item,Armor,"kuudra,mining",1,LEGENDARY,minecraft:leather_leggings,,NONE,"Health: +214.2
+FERVOR_LEGGINGS,FERVOR_LEGGINGS,Fervor Leggings,item,Armor,"kuudra,mining",1,LEGENDARY,minecraft:leather_leggings,Раскалённые поножи,TRANSLATED,"Health: +214.2
 Defense: +117.3
 True Defense: +5.1
 Intelligence: +5.1

@@ -261,8 +261,8 @@ Furniture Halloween Cosmetic This exclusive Halloween cosmetic can be placed on 
 Furniture Summer Cosmetic This exclusive Summer cosmetic can be placed on your island or traded.,Летняя мебель (косметика). Эту эксклюзивную летнюю косметику можно разместить на своём острове или продать.,,предметов: 39
 * Co-op Soulbound *,* Привязано к коопу *,,предметов: 38
 * Soulbound *,* Привязано к профилю *,,предметов: 35
-This item can be reforged! ❣ Requires Farming Skill {0}. ❣ Requires Garden Level {1}.,"Предмет можно перековать! Требуется уровень фермерства {0}, Требуется уровень сада {1}.",,предметов: 33; пример: This item can be reforged! ❣ Requires Farming Skill 10. ❣ Requires Garden Level 7.
-This item can be reforged! ❣ Requires Heart of the Mountain Tier {0}.,Предмет можно перековать! ⛏ Требуется уровень Сердца горы {0}.,,предметов: 33; пример: This item can be reforged! ❣ Requires Heart of the Mountain Tier 5.
+This item can be reforged! ❣ Requires Farming Skill {0}. ❣ Requires Garden Level {1}.,"Предмет можно перековать! Требуется уровень фермерства {0}, требуется уровень сада {1}.",,предметов: 33; пример: This item can be reforged! ❣ Requires Farming Skill 10. ❣ Requires Garden Level 7.
+This item can be reforged! ❣ Requires Heart of the Mountain Tier {0}.,Предмет можно перековать! Требуется уровень Сердца горы {0}.,,предметов: 33; пример: This item can be reforged! ❣ Requires Heart of the Mountain Tier 5.
 Combat Pet,Боевой питомец,,предметов: 31
 Furniture Easter Cosmetic This exclusive Easter cosmetic can be placed on your island or traded.,Пасхальная мебель (косметика). Эту эксклюзивную пасхальную косметику можно разместить на своём острове или продать.,,предметов: 30
 Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Backpacks.,"Объединяется на наковальне. Скины предметов дают снаряжению свежий вид! Применяй их на наковальне так же, как книгу зачарований. Этот скин можно применить к рюкзакам.",,предметов: 29
@@ -274,38 +274,38 @@ At {0} Accessory Power:,При {0} силе аксессуаров:,,предм�
 Consume this item to add its destination to your Fast Travel options.,"Используй этот предмет, чтобы добавить его точку назначения в варианты быстрого перемещения.",,предметов: 23
 This item can be reforged! ❣ Requires Foraging Skill {0}.,Предмет можно перековать! Требуется уровень лесорубства {0}.,,предметов: 23; пример: This item can be reforged! ❣ Requires Foraging Skill 12.
 Decoration Item,Декоративный предмет,,предметов: 22
-Hunting Tool,,,предметов: 22
-"Mob Types:  Aquatic,  Animal",,,предметов: 21
-- Farming Tool,,,предметов: 20
-"Every 1.5s, attacking a mob grants 1 stack of ҉ Fervor. Lose 1 stack after {0}s of not gaining a stack.",,,"предметов: 20; пример: Every 1.5s, attacking a mob grants 1 stack of ҉ Fervor. Lose 1 stack after 4s of not gaining a stack."
-Lose 1 stack after {0}s of not gaining a stack.,,,предметов: 20; пример: Lose 1 stack after 4s of not gaining a stack.
-Spawns a wither minion every 30 seconds up to a maximum 1 wither. Your withers will travel to and explode on nearby enemies. This item can be reforged! ❣ Requires The Catacombs Floor VII Completion.,,,предметов: 20
-A device that can be used to contact people! Click NPCs to add them to your contacts!,,,предметов: 19
-Bring to Alcina in the Hub to craft it into Stews! * Soulbound *,,,предметов: 19
-Drop Chance: {0}%,,,предметов: 19; пример: Drop Chance: 5%
-Features:,,,предметов: 19
-Maximum Contacts: {0},,,предметов: 19; пример: Maximum Contacts: 13
-Obtained in Year {0}.,,,предметов: 19; пример: Obtained in Year 500.
-Decorate your island with this eco-friendly lamp!,,,предметов: 18
-Next Upgrade: +20 ({0}/{1}),,,предметов: 18; пример: Next Upgrade: +20 (0/50)
-Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Sheep pets.,,,предметов: 17
-Duration: {0}h {1}m,,,предметов: 16; пример: Duration: 36h 0m
-Gain immunity to Sea Creatures but they are immune to you and you can no longer catch them.,,,предметов: 16
-Grants +{0} Trophy Chance.,,,предметов: 16; пример: Grants +0 Trophy Chance.
-Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Rat pets.,,,предметов: 15
-Maximum Discs: {0},,,предметов: 15; пример: Maximum Discs: 25
-Speed multiplier: {0}x,,,предметов: 15; пример: Speed multiplier: 20x
-The duration of Mixins can be stacked!,,,предметов: 15
-This item can be reforged! ❣ Requires Fishing Skill {0}.,,,предметов: 15; пример: This item can be reforged! ❣ Requires Fishing Skill 13.
-- Fishing Rod,,,предметов: 14
-Brewing Ingredient,,,предметов: 14
-Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Elephant pets.,,,предметов: 14
-Source:,,,предметов: 14
-This item can be reforged! * Soulbound *,,,предметов: 14
-- Catacombs (I-V) - Bazaar (I-V),,,предметов: 13
-- Jacob's Farming Contest (I) - Bazaar (I-V) - Turbo Gourd (VI) - Enchanted Turbo Gourd (VII),,,предметов: 13
-- Bow,,,предметов: 12
-"Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Radiant Power Orb, Mana Flux Power Orb, Overflux Power Orb, and Plasmaflux Power Orb. This skin is animated!",,,предметов: 12
+Hunting Tool,Охотничий инструмент,,предметов: 22
+"Mob Types:  Aquatic,  Animal",Типы мобов: водные и животные,,предметов: 21
+- Farming Tool,- Фермерский инструмент,,предметов: 20
+"Every 1.5s, attacking a mob grants 1 stack of ҉ Fervor. Lose 1 stack after {0}s of not gaining a stack.","Каждые 1,5 сек. атака по мобу даёт 1 стак накала. Если не получать новый стак в течение {0} сек. теряется один.",,"предметов: 20; пример: Every 1.5s, attacking a mob grants 1 stack of ҉ Fervor. Lose 1 stack after 4s of not gaining a stack."
+Lose 1 stack after {0}s of not gaining a stack.,Если не получать новый стак в течение {0} сек. теряется один.,,предметов: 20; пример: Lose 1 stack after 4s of not gaining a stack.
+Spawns a wither minion every 30 seconds up to a maximum 1 wither. Your withers will travel to and explode on nearby enemies. This item can be reforged! ❣ Requires The Catacombs Floor VII Completion.,Каждые 30 сек. призывает миньюна-иссушителя (макс. 1). Твои иссушители летят к ближайшим врагам и взрываются. Предмет можно перековать! Требуется прохождение VII этажа Катакомб.,,предметов: 20
+A device that can be used to contact people! Click NPCs to add them to your contacts!,"Гаджет для связи с людьми! Нажми на NPC, чтобы добавить его в контакты!",,предметов: 19
+Bring to Alcina in the Hub to craft it into Stews! * Soulbound *,"Отнеси Альцине в Хабе, чтобы приготовить рагу! * Привязано к профилю *",,предметов: 19
+Drop Chance: {0}%,Шанс выпадения: {0}%,,предметов: 19; пример: Drop Chance: 5%
+Features:,Особенности:,,предметов: 19
+Maximum Contacts: {0},Макс. контактов: {0},,предметов: 19; пример: Maximum Contacts: 13
+Obtained in Year {0}.,Получено в {0} году.,,предметов: 19; пример: Obtained in Year 500.
+Decorate your island with this eco-friendly lamp!,Укрась свой остров этой экологичной лампой!,,предметов: 18
+Next Upgrade: +20 ({0}/{1}),Следующее улучшение: +20 ({0}/{1}),,предметов: 18; пример: Next Upgrade: +20 (0/50)
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Sheep pets.,Расходуется при использовании. Скины питомцев меняют внешний вид и след из частиц. Активным может быть только один скин! Этот скин можно применить только к питомцам-овцам.,,предметов: 17
+Duration: {0}h {1}m,Длительность: {0} ч {1} мин,,предметов: 16; пример: Duration: 36h 0m
+Gain immunity to Sea Creatures but they are immune to you and you can no longer catch them.,"Даёт иммунитет к морским существам, но они тоже становятся неуязвимы для тебя, и ты больше не можешь их ловить.",,предметов: 16
+Grants +{0} Trophy Chance.,Даёт +{0} к шансу трофея.,,предметов: 16; пример: Grants +0 Trophy Chance.
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Rat pets.,Расходуется при использовании. Скины питомцев меняют внешний вид и след из частиц. Активным может быть только один скин! Этот скин можно применить только к питомцам-крысам.,,предметов: 15
+Maximum Discs: {0},Максимум дисков: {0},,предметов: 15; пример: Maximum Discs: 25
+Speed multiplier: {0}x,Множитель скорости: {0}x,,предметов: 15; пример: Speed multiplier: 20x
+The duration of Mixins can be stacked!,Длительность миксов суммируется!,,предметов: 15
+This item can be reforged! ❣ Requires Fishing Skill {0}.,Предмет можно перековать! Требуется уровень рыбалки {0}.,,предметов: 15; пример: This item can be reforged! ❣ Requires Fishing Skill 13.
+- Fishing Rod,- Удочка,,предметов: 14
+Brewing Ingredient,Ингредиент для зельеварения,,предметов: 14
+Consumed on use Pet skins change the look and particle trail of your pet but only one skin can be active at a time! This skin can only be applied to Elephant pets., Расходуется при использовании. Скины питомцев меняют внешний вид и след из частиц. Активным может быть только один скин! Этот скин можно применить только к питомцам-слонам.,,предметов: 14
+Source:,Способ получения:,,предметов: 14
+This item can be reforged! * Soulbound *,Предмет можно перековать! * Привязано к профилю *,,предметов: 14
+- Catacombs (I-V) - Bazaar (I-V), - Катакомбы (I–V) - Базар (I–V),,предметов: 13
+- Jacob's Farming Contest (I) - Bazaar (I-V) - Turbo Gourd (VI) - Enchanted Turbo Gourd (VII),- Фермерский конкурс Джейкоба (I) - Базар (I–V) - Турбо-тыква (VI) - Зачарованная турбо-тыква (VII),,предметов: 13
+- Bow,- Лук,,предметов: 12
+"Combinable in Anvil Item skins give your gear a fresh new look! Apply them just like an enchant book using the anvil. This skin can be applied to Radiant Power Orb, Mana Flux Power Orb, Overflux Power Orb, and Plasmaflux Power Orb. This skin is animated!","Объединяется на наковальне. Скины предметов придают снаряжению свежий вид! Применяй их на наковальне так же, как книгу зачарований. Этот скин можно применить к Сияющей сфере, Сфере потока маны, Сфере предельного потока и Сфере плазменного потока.",,предметов: 12
 Fishing Pet,,,предметов: 12
 Place this minion and it will start fishing. Requires water nearby. Minions also work when you are offline!,,,предметов: 12
 Place this minion and it will start generating and chopping acacia logs! Requires an open area to place trees. Minions also work when you are offline!,,,предметов: 12

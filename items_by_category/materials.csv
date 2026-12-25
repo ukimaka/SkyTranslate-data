@@ -1387,7 +1387,7 @@ about 50mA of current. Professor
 Selta is currently in a mental asylum.
 Right-click to view recipes!
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Orb_of_Energy,neu
-OVERFLUX_CAPACITOR,OVERFLUX_CAPACITOR,Overflux Capacitor,material,Materials,,1,EPIC,minecraft:quartz,,TODO,"Right-click to view recipes!
+OVERFLUX_CAPACITOR,OVERFLUX_CAPACITOR,Overflux Capacitor,material,Materials,,1,EPIC,minecraft:quartz,Потоковый конденсатор,TRANSLATED,"Right-click to view recipes!
 EPIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Overflux_Capacitor,neu
 PACKED_ICE,PACKED_ICE,Packed Ice,material,Materials,,1,,minecraft:packed_ice,Плотный лёд,TRANSLATED,"Collection Item
 COMMON BLOCK",,TODO,https://hypixelskyblock.minecraft.wiki/w/Packed_Ice,neu
@@ -1413,11 +1413,15 @@ PLASMA_BUCKET,PLASMA_BUCKET,Plasma Bucket,material,Materials,minion,1,MYTHIC,min
 Increases the speed of your minion
 by 35%. Unlimited Duration!
 MYTHIC",,TODO,https://hypixelskyblock.minecraft.wiki/w/Plasma_Bucket,neu
-PLASMA_NUCLEUS,PLASMA_NUCLEUS,Plasma Nucleus,material,Materials,,1,LEGENDARY,minecraft:dye,,TODO,"Combine with an Overflux Power Orb
+PLASMA_NUCLEUS,PLASMA_NUCLEUS,Plasma Nucleus,material,Materials,,1,LEGENDARY,minecraft:dye,Плазменное ядро,TRANSLATED,"Combine with an Overflux Power Orb
 to increase its strength and create
 a Plasmaflux Power Orb.
 Right-click to view recipes!
-LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Plasma_Nucleus,neu
+LEGENDARY","объединяется со сферой предельного потока, чтобы
+усилить её и создать сферу плазменного потока.
+a Plasmaflux Power Orb.
+Right-click to view recipes!
+LEGENDARY",TRANSLATED,https://hypixelskyblock.minecraft.wiki/w/Plasma_Nucleus,neu
 RIFT_BUCKET,RIFT_BUCKET,Plumber's Bucket,material,Materials,rift,1,UNCOMMON,minecraft:water_bucket,,TODO,"Instructions:
 1. Empty water bucket.
 2. Do it again because it's infinite.

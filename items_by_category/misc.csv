@@ -3381,7 +3381,7 @@ Applies ᛃ on wands or deployables,
 reducing their mana cost by 1%. Can
 be applied up to 10 times.
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Mana_Disintegrator,neu
-MANA_FLUX_POWER_ORB,MANA_FLUX_POWER_ORB,Mana Flux Power Orb,item,Misc,slayer,1,RARE,minecraft:skull,,NONE,"Ability: Deploy  RIGHT CLICK
+MANA_FLUX_POWER_ORB,MANA_FLUX_POWER_ORB,Mana Flux Power Orb,item,Misc,slayer,1,RARE,minecraft:skull,Сфера потока маны,TRANSLATED,"Ability: Deploy  RIGHT CLICK
 Place an orb for 1m buffing up to 5
 players within 18 blocks.
 Mana Cost: 50% of max
@@ -4078,7 +4078,7 @@ level of a Farming Tool by +1.
 Can be applied up to 10 times.
 Requires tool level 40+ to apply.
 LEGENDARY",,TODO,https://hypixelskyblock.minecraft.wiki/w/Overclocker_3000,neu
-OVERFLUX_POWER_ORB,OVERFLUX_POWER_ORB,Overflux Power Orb,item,Misc,slayer,1,EPIC,minecraft:skull,,NONE,"Ability: Deploy  RIGHT CLICK
+OVERFLUX_POWER_ORB,OVERFLUX_POWER_ORB,Overflux Power Orb,item,Misc,slayer,1,EPIC,minecraft:skull,Сфера предельного потока,TRANSLATED,"Ability: Deploy  RIGHT CLICK
 Place an orb for 1m buffing up to 5
 players within 18 blocks.
 Mana Cost: 50% of max
@@ -4283,7 +4283,7 @@ PLASMA,PLASMA,Plasma,item,Misc,,1,RARE,minecraft:paper,,NONE,"Stable magnetic fi
 caution.
 Right-click to view recipes!
 RARE",,TODO,https://hypixelskyblock.minecraft.wiki/w/Plasma,neu
-PLASMAFLUX_POWER_ORB,PLASMAFLUX_POWER_ORB,Plasmaflux Power Orb,item,Misc,slayer,1,LEGENDARY,minecraft:skull,,NONE,"Ability: Deploy  RIGHT CLICK
+PLASMAFLUX_POWER_ORB,PLASMAFLUX_POWER_ORB,Plasmaflux Power Orb,item,Misc,slayer,1,LEGENDARY,minecraft:skull,Сфера плазменного потока,TRANSLATED,"Ability: Deploy  RIGHT CLICK
 Place an orb for 1m buffing up to 5
 players within 20 blocks.
 Mana Cost: 50% of max
@@ -4844,7 +4844,7 @@ I...cam't get enoumgh of it! It's the
 bemst, the absolutme bemst!
 My...chomlate...
 SPECIAL",,TODO,https://hypixelskyblock.minecraft.wiki/w/Rabbit_the_Fish,neu
-RADIANT_POWER_ORB,RADIANT_POWER_ORB,Radiant Power Orb,item,Misc,slayer,1,UNCOMMON,minecraft:skull,,NONE,"Ability: Deploy  RIGHT CLICK
+RADIANT_POWER_ORB,RADIANT_POWER_ORB,Radiant Power Orb,item,Misc,slayer,1,UNCOMMON,minecraft:skull,Сияющая сфера,TRANSLATED,"Ability: Deploy  RIGHT CLICK
 Place an orb for 1m buffing up to 5
 players within 18 blocks.
 Mana Cost: 50% of max
